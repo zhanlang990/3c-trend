@@ -1,24 +1,42 @@
 /* Auto-loaded by index.html so the page works under file:// without a server. */
 window.__NEWS_DATA__ = {
-  "generated_at": "2026-11-30 05:00:35",
-  "total": 20,
+  "generated_at": "2026-12-01 12:52:19",
+  "total": 22,
   "source_count": 9,
   "items": [
     {
-      "title": "奥地利将从 2027 年夏季学期开始禁止在学校佩戴智能眼镜",
-      "url": "https://www.ithome.com/1/034/303.htm",
+      "title": "英伟达联合供应链伙伴扩大美国制造：计划在美生产 5000 亿美元算力基础设施，提供超 30 万个岗位",
+      "url": "https://www.ithome.com/1/035/218.htm",
       "source": "IT之家",
       "sources": [
         "IT之家"
       ],
-      "publish_date": "2026-11-30",
+      "publish_date": "2026-12-01",
+      "category": "媒体新闻",
+      "category_id": "cnc",
+      "summary": "IT之家 12 月 1 日消息，当地时间 12 月 1 日，英伟达在 GTC 大会上宣布，将与多家供应链合作伙伴扩大美国计算系统及零部件生产，计划在当地生产价值最高 5,000 亿美元 （IT之家注：现汇率约合 3.33 万亿元人民币） 的先进计算基础设施，预计 2026 年美国数据中心投资可支持超过 30 万个美国制造业岗位。 英伟达宣布，正与多家合作伙伴扩大美国制造业产能，以满足加速计算...",
+      "matched_keywords": [
+        "制造业"
+      ],
+      "info_brief": "英伟达联合供应链伙伴扩大美国制造：计划在美生产 5000 亿美元算力基础设施，提供超 30 万个岗位。",
+      "opportunity_insight": "资本动作释放扩张信号，建议密切关注该品牌后续渠道与营销投入节奏。",
+      "procurement_insight": "该品牌资本动作释放扩张信号，建议密切关注其后续渠道与营销投入节奏。"
+    },
+    {
+      "title": "民众抵制声浪持续，英国政府考虑限制智能眼镜销售",
+      "url": "https://www.ithome.com/1/035/188.htm",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "publish_date": "2026-12-01",
       "category": "媒体新闻",
       "category_id": "ai-glasses",
-      "summary": "IT之家 11 月 30 日消息，据奥地利当地媒体 OÖNachrichten、Kronen Zeitung 本月 28 日报道，奥地利教育部长 Christoph Wiederkehr 表示，该国将从 2027 年夏季学期开始 禁止在学校佩戴智能眼镜 。 Christoph Wiederkehr 表示，“ 智能眼镜在我们的学校里没有立足之地 ”，“学校必须是一个受保护的地方，让儿童、青少年...",
+      "summary": "IT之家 12 月 1 日消息，据科技媒体 9To5Mac 昨天报道，英国政府正考虑是否限制智能眼镜销售。越来越多民众担心，这类设备可能会让有心之人在不知情的情况下拍摄自己。 Meta Ray-Ban 是首批引发广泛关注的智能眼镜产品之一，它集成了 AI 功能、音频通知，以及免提拍照和 POV 视频录制功能。后来一些厌女男性利用这类眼镜在街头偷拍女性，引发广泛争议。一些人开始在网络上，给这类...",
       "matched_keywords": [
         "智能眼镜"
       ],
-      "info_brief": "奥地利将从 2027 年夏季学期开始禁止在学校佩戴智能眼镜。",
+      "info_brief": "民众抵制声浪持续，英国政府考虑限制智能眼镜销售。",
       "opportunity_insight": "智能化升级驱动品类结构变化，具备AI/IoT能力的SKU将吃到结构性红利。",
       "procurement_insight": "智能化保险柜需求持续升温，建议增加指纹/智能锁SKU占比，匹配中高端家庭客群。"
     },
@@ -41,331 +59,350 @@ window.__NEWS_DATA__ = {
       "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
     },
     {
-      "title": "A Complete Guide to the Global Crackdown on Meta Smart Glasses",
-      "url": "https://www.wired.com/story/a-complete-guide-to-the-global-crackdown-on-meta-smart-glasses/",
-      "source": "Wired",
-      "sources": [
-        "Wired"
-      ],
-      "publish_date": "2026-11-29",
-      "category": "媒体新闻",
-      "category_id": "ai-glasses",
-      "summary": "Don’t want some creep filming you with smart glasses? You’re not alone. From the US to Australia, businesses and other institutions are restricting the use of smart glasses like Ray-Ban Meta specs.",
-      "matched_keywords": [
-        "Ray-Ban Meta"
-      ],
-      "info_brief": "A Complete Guide to the Global Crackdown on Meta Smart Glasses。",
-      "opportunity_insight": "关注该品牌在该品类的后续动态，评估其对价格带与流量节奏的边际影响。",
-      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
-    },
-    {
-      "title": "斗战者官宣锋 7000 锐龙版台式整机高配版：9800X3D + 9070 XT",
-      "url": "https://www.ithome.com/1/034/367.htm",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "publish_date": "2026-11-30",
-      "category": "媒体新闻",
-      "category_id": "ai-pc",
-      "summary": "IT之家 11 月 30 日消息，联想 (Lenovo) 来酷 (Lecoo) 斗战者 (BELLATOR) 今日宣布锋 7000 锐龙版台式整机 AMD 锐龙 7 9700X + NVIDIA 显卡配置上市 时也预告了接下来的高配版本。 这一目前处于“敬请期待”状态的配置结合了 AMD 锐龙 7 9800X3D 处理器、AMD Radeon RX 9070 XT 独立显卡、48GB DDR...",
-      "matched_keywords": [
-        "处理器"
-      ],
-      "info_brief": "斗战者官宣锋 7000 锐龙版台式整机高配版：9800X3D + 9070 XT。",
-      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
-      "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
-    },
-    {
-      "title": "魏建军称车企竞争激烈，董明珠：有些产业害虫该灭就灭；英伟达暂停向东南亚四国出货服务器；腾讯、小红书都在招人加码个人智能体",
-      "url": "https://www.leiphone.com/category/zaobao/VrpGC0c4wtt3NcEi.html",
+      "title": "TRAE个人开发助理2.0发布：上线移动端和云端电脑，自动化任务主动接管",
+      "url": "https://www.leiphone.com/category/industrynews/IIqY1nQBwRTDSkWU.html",
       "source": "雷峰网",
       "sources": [
         "雷峰网"
       ],
-      "publish_date": "2026-11-27",
+      "publish_date": "2026-12-01",
       "category": "媒体新闻",
       "category_id": "ai-pc",
-      "summary": "要闻提示 1.突发断供！英伟达暂停向东南亚四国出货服务器，戴尔、超微电脑已通知买家 2.魏建军称车企竞争激烈，董明珠：有些产业害虫该灭就灭 3.腾讯、小红书都在招人加码个人智能体 4.阿里加码北美招聘，Qwen团队今年已吸纳数百名AI人才 5.平头哥冲刺IPO之际，马云闪现办公区与员工亲切合影 6.腾讯被曝全公司推混元 HY4 模型，12 月起非技术岗外部模型额度降至 10% 7.离职秒变百...",
+      "summary": "11 月 30 日，字节跳动旗下 AI 开发工具 TRAE 内置个人开发助理 “TRAE 宝”升级为 2.0 版本。新版本将任务执行从本地电脑扩展到云端，用户可以在手机上交办任务、查看产物并继续沟通，交给云端电脑执行的任务，在本地电脑关机后仍可继续运行。 目前，TRAE宝 2.0 版本正在灰度中，11 月 30 日 0 点至 12 月 2 日 0 点，会员可限时免费体验开发小助理 TRAE ...",
       "matched_keywords": [
         "电脑"
       ],
-      "info_brief": "魏建军称车企竞争激烈，董明珠：有些产业害虫该灭就灭；英伟达暂停向东南亚四国出货服务器；腾讯、小红书都在招人加码个人智能体。",
-      "opportunity_insight": "智能化升级驱动品类结构变化，具备AI/IoT能力的SKU将吃到结构性红利。",
-      "procurement_insight": "智能化保险柜需求持续升温，建议增加指纹/智能锁SKU占比，匹配中高端家庭客群。"
-    },
-    {
-      "title": "曝荣耀 700 系列手机首销三天销量约 13.4 万台，属今年安卓线下中端品类表现最好",
-      "url": "https://www.ithome.com/1/034/376.htm",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "publish_date": "2026-11-30",
-      "category": "媒体新闻",
-      "category_id": "ai-phone",
-      "summary": "IT之家 11 月 30 日消息，数码博主 @RD观测 今日分享了 荣耀 700 系列手机首销 3 天的数据： 荣耀 700 系列 SO 约 13.4 万（11.27-11.29）， 是近几代首销表现最好的荣耀数字系列 ，也是今年安卓线下中端品类首销表现最好的系列。 据IT之家此前报道，11 月 27 日，荣耀终端股份有限公司 CEO 李健宣布，荣耀 700 系列今天 10:08 开售以来，...",
-      "matched_keywords": [
-        "手机"
-      ],
-      "info_brief": "曝荣耀 700 系列手机首销三天销量约 13.4 万台，属今年安卓线下中端品类表现最好。",
-      "opportunity_insight": "关注该品牌在该品类的后续动态，评估其对价格带与流量节奏的边际影响。",
-      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
-    },
-    {
-      "title": "联想旗下 FCNT 发布为老年人打造的 Rakuraku F-53G 手机：5.4 英寸 OLED 屏 + 卫星通信 + 健康传感器",
-      "url": "https://www.ithome.com/1/034/300.htm",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "publish_date": "2026-11-30",
-      "category": "媒体新闻",
-      "category_id": "ai-phone",
-      "summary": "IT之家 11 月 30 日消息，联想旗下的 FCNT 在日本发布了 Rakuraku Smartphone F-53G，这款面向老年人的紧凑型安卓手机配备 5.4 英寸 OLED 屏幕，支持卫星通信，并且带有专用健康传感器，内置诈骗检测功能。 据IT之家了解，Rakuraku Smartphone F-53G 是 2025 年 1 月亮相的 F-53E 的继任者。FCNT 表示，Rakur...",
-      "matched_keywords": [
-        "手机"
-      ],
-      "info_brief": "联想旗下 FCNT 发布为老年人打造的 Rakuraku F-53G 手机：5.4 英寸 OLED 屏 + 卫星通信 + 健康传感器。",
+      "info_brief": "TRAE个人开发助理2.0发布：上线移动端和云端电脑，自动化任务主动接管。",
       "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
       "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
     },
     {
-      "title": "酷派锋尚 60Lite 手机上架：6.56 英寸 HD+ 90Hz 面板、4000mAh 电池，569 元起",
-      "url": "https://www.ithome.com/1/034/297.htm",
+      "title": "PICO Space Pro 头显渲染图与规格曝光：采用独立计算单元设计、搭骁龙 8 Elite Gen 5 处理器",
+      "url": "https://www.ithome.com/1/035/287.htm",
       "source": "IT之家",
       "sources": [
         "IT之家"
       ],
-      "publish_date": "2026-11-30",
+      "publish_date": "2026-12-01",
       "category": "媒体新闻",
-      "category_id": "ai-phone",
-      "summary": "IT之家 11 月 30 日消息，酷派现已在京东上架锋尚 60Lite 手机，该机提供，IT之家整理价格如下： 4GB+64GB：569 元 6GB+128GB：669 元 京东 酷派锋尚 60Lite 手机 569 元起 直达链接 该机提供三种配色可选，正面配备一块 6.56 英寸 HD+ 90Hz LCD 面板（峰值亮度 350 尼特），匹配 13Mp 主摄。手机搭载联发科芯片（具体型号...",
+      "category_id": "ai-pc",
+      "summary": "IT之家 12 月 1 日消息，PICO 下一代 VR 头显 Space Pro 将于明天发布，目前这款产品的更多渲染图及规格信息已被消息源 Nori 曝光，来源是 Muse Design Awards 多领域设计竞赛中一份公开展示的参赛资料。 具体来看，这些渲染图主要重点展示了 Space Pro 的紧凑机身设计。这主要得益于设备采用的超薄 Pancake 光学镜片以及外接计算单元，后者能...",
       "matched_keywords": [
-        "手机"
+        "处理器"
       ],
-      "info_brief": "酷派锋尚 60Lite 手机上架：6.56 英寸 HD+ 90Hz 面板、4000mAh 电池，569 元起。",
-      "opportunity_insight": "价格竞争加剧，关注头部品牌促销节奏，适时调整引流款与利润款组合。",
-      "procurement_insight": "认证合规成消费决策核心因素，详情页应强化国标/3C资质曝光，淘汰非标低质SKU。"
-    },
-    {
-      "title": "曝小米 18 Fold 中折叠手机最新销量约 12.61 万台：首搭玄戒 O3、后置徕卡三摄，10999 元起",
-      "url": "https://www.ithome.com/1/034/287.htm",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "publish_date": "2026-11-30",
-      "category": "媒体新闻",
-      "category_id": "ai-phone",
-      "summary": "IT之家 11 月 30 日消息，据长期关注国内手机市场份额的数码博主 @RD观测 爆料，截至 2026 年第 46 周（11 月 9 日-11 月 15 日）， 小米 18 Fold 中折叠手机的销量约 12.61 万台 。 IT之家注意到，在 9 月 23 日的小米秋季新品发布会上，小米集团合伙人 / 总裁、手机部总裁、小米品牌总经理卢伟冰宣布， 小米 18 Fold 中折叠手机首销零售...",
-      "matched_keywords": [
-        "手机"
-      ],
-      "info_brief": "曝小米 18 Fold 中折叠手机最新销量约 12.61 万台：首搭玄戒 O3、后置徕卡三摄，10999 元起。",
+      "info_brief": "PICO Space Pro 头显渲染图与规格曝光：采用独立计算单元设计、搭骁龙 8 Elite Gen 5 处理器。",
       "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
-      "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
-    },
-    {
-      "title": "鸿蒙一亿感恩有礼活动被不法分子盯上，博主曝光“积分兑华为手机手表”骗局",
-      "url": "https://www.ithome.com/1/034/365.htm",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "publish_date": "2026-11-30",
-      "category": "媒体新闻",
-      "category_id": "ai-phone",
-      "summary": "IT之家 11 月 30 日消息，在 11 月 24 日的 HUAWEI Mate X8 及全场景新品发布会上，华为常务董事、产品投资评审委员会主任、终端 BG 董事长余承东宣布推出“鸿蒙一亿感恩有礼”活动 —— 鸿蒙设备使用 1 天 = 100 积分 = 1 元。 博主 @RuryRen 今日发文， 曝光了一条不法分子冒名华为活动实施诈骗的短信 。 最近华为积分也引来了一波诈骗，大家务必要...",
-      "matched_keywords": [
-        "手机"
-      ],
-      "info_brief": "鸿蒙一亿感恩有礼活动被不法分子盯上，博主曝光“积分兑华为手机手表”骗局。",
-      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
-      "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
-    },
-    {
-      "title": "“完全影像怪物”：曝 vivo X500 Ultra 手机定版超级长焦 200MP 1/1.12\" 85mm 镜头",
-      "url": "https://www.ithome.com/1/034/304.htm",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "publish_date": "2026-11-30",
-      "category": "媒体新闻",
-      "category_id": "ai-phone",
-      "summary": "IT之家 11 月 30 日消息，博主 @数码闲聊站 今日发文曝光了某厂 Ultra 超大杯新机影像配置。结合评论区讨论及博主微博文末暗示表情符号来看，新机预计为 vivo X500 Ultra。 Ultra 超大杯定版超级长焦 200Mp 1/1.12\" 85mm ，再叠加 50Mp 1/1.28\" 超广角 +50Mp 1/1.28\" 35mm 主摄，大概可以想象大圆 Deco 有多凸了，...",
-      "matched_keywords": [
-        "手机"
-      ],
-      "info_brief": "“完全影像怪物”：曝 vivo X500 Ultra 手机定版超级长焦 200MP 1/1.12\" 85mm 镜头。",
-      "opportunity_insight": "关注该品牌在该品类的后续动态，评估其对价格带与流量节奏的边际影响。",
       "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
     },
     {
-      "title": "红果的下一块屏：2亿日活能复制进客厅吗",
-      "url": "https://www.tmtpost.com/8221060.html",
+      "title": "AI“掏空”消费电子",
+      "url": "https://www.tmtpost.com/8223875.html",
       "source": "钛媒体",
       "sources": [
         "钛媒体"
       ],
-      "publish_date": "2026-11-30",
+      "publish_date": "2026-12-01",
+      "category": "媒体新闻",
+      "category_id": "ai-pc",
+      "summary": "手机、电脑、智能影像和投影仪，谁最受伤？",
+      "matched_keywords": [
+        "电脑"
+      ],
+      "info_brief": "AI“掏空”消费电子。",
+      "opportunity_insight": "智能化升级驱动品类结构变化，具备AI/IoT能力的SKU将吃到结构性红利。",
+      "procurement_insight": "智能化保险柜需求持续升温，建议增加指纹/智能锁SKU占比，匹配中高端家庭客群。"
+    },
+    {
+      "title": "少年AI终端：在儿童手表和智能手机间劈开全新赛道",
+      "url": "https://www.leiphone.com/category/industrynews/Khyc7evyhxY4fdqn.html",
+      "source": "雷峰网",
+      "sources": [
+        "雷峰网"
+      ],
+      "publish_date": "2026-12-01",
       "category": "媒体新闻",
       "category_id": "ai-phone",
-      "summary": "红果短剧布局大屏，其手机端模式难直接复用。",
+      "summary": "《扩大消费“十五五”规划》明确将智能穿戴列入扩大数字产品消费、增加新一代智能终端有效供给的重点领域。IDC数据显示，国内一季度穿戴设备出货1814万台，其中，儿童手表出货量442万台，同比上涨22.4%。市场开始对青少年等人群做精细化、场景化设计。 （豆小宝智能科技创始人 王炜） 近日，全球化智能可穿戴设备品牌“豆小宝”（全称：广东横琴豆小宝智能科技有限公司）发布了其自主研发的首款Pocke...",
+      "matched_keywords": [
+        "手机",
+        "智能手机"
+      ],
+      "info_brief": "少年AI终端：在儿童手表和智能手机间劈开全新赛道。",
+      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
+      "procurement_insight": "智能化保险柜需求持续升温，建议增加指纹/智能锁SKU占比，匹配中高端家庭客群。"
+    },
+    {
+      "title": "三星 Galaxy 机型新功能曝光：检测到手机进水时，提醒用户及时备份文件",
+      "url": "https://www.ithome.com/1/035/298.htm",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "publish_date": "2026-12-01",
+      "category": "媒体新闻",
+      "category_id": "ai-phone",
+      "summary": "IT之家 12 月 1 日消息，据科技媒体 SammyGuru 今天报道，此前曾有传闻称三星正在为 Galaxy 系列手机开发新功能，当手机跌落时自动向用户推荐 Samsung Care+ 服务。如今三星似乎又在为进水场景准备类似功能，但这次的重点不是推销，而是保护手机内的数据。 据报道，三星云（Samsung Cloud）应用程序近期多出了 Risk Alert（IT之家注：风险提醒）相关...",
       "matched_keywords": [
         "手机"
       ],
-      "info_brief": "红果的下一块屏：2亿日活能复制进客厅吗。",
-      "opportunity_insight": "关注该品牌在该品类的后续动态，评估其对价格带与流量节奏的边际影响。",
+      "info_brief": "三星 Galaxy 机型新功能曝光：检测到手机进水时，提醒用户及时备份文件。",
+      "opportunity_insight": "品类边界正在被重构，跨场景组合销售与生态联动成为新增长点。",
       "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
     },
     {
-      "title": "消息称高通下一代旗舰芯片 SM8A75 内存规格倒退：不再支持 LPDDR6",
-      "url": "https://www.ithome.com/1/034/360.htm",
+      "title": "卢伟冰暗示小米 18 标准版手机发布将近：“好饭不怕晚”，快了",
+      "url": "https://www.ithome.com/1/035/222.htm",
       "source": "IT之家",
       "sources": [
         "IT之家"
       ],
-      "publish_date": "2026-11-30",
+      "publish_date": "2026-12-01",
       "category": "媒体新闻",
       "category_id": "ai-phone",
-      "summary": "IT之家 11 月 30 日消息，据 Notebookcheck 报道，高通下一代旗舰手机芯片在一项关键规格上出现倒退。 爆料人透露，SM8A75 作为第六代骁龙 8 超级至尊版（Snapdragon 8 Elite Extreme Gen 6，SM8975）的继任型号，将不再支持 LPDDR6 内存，该芯片及其衍生版本标注为“仅支持 5.3GHz LPDDR5X”。第六代骁龙 8 超级至尊...",
+      "summary": "IT之家 12 月 1 日消息，小米集团合伙人 / 总裁、手机部总裁、小米品牌总经理卢伟冰今日发文，回应了小米 18 标准版机型何时发布这一问题。他表示：“ ‘好饭不怕晚’，快了。 ” 博主 @数码闲聊站 则透露， 小米 18 标准版新机的量产机升配了 ，称“比预期更值得等”。 综合IT之家此前报道，目前小米 18 系列共推出了三款机型，分别是小米 18 Fold、小米 18 Pro Max...",
       "matched_keywords": [
         "手机"
       ],
-      "info_brief": "消息称高通下一代旗舰芯片 SM8A75 内存规格倒退：不再支持 LPDDR6。",
-      "opportunity_insight": "关注该品牌在该品类的后续动态，评估其对价格带与流量节奏的边际影响。",
-      "procurement_insight": "高端保险柜需求扩张，建议提升5000+价位段SKU深度并联动家装类目运营。"
-    },
-    {
-      "title": "虽有辟谣然风声不止：传联发科技天玑 9700 芯片将复用 9600 Pro 的 SoC Die",
-      "url": "https://www.ithome.com/1/034/310.htm",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "publish_date": "2026-11-30",
-      "category": "媒体新闻",
-      "category_id": "ai-phone",
-      "summary": "IT之家 11 月 30 日消息，联发科技 (MediaTek) 上周五通过台媒《电子时报》(DIGITIMES) 表示， 天玑系列的旗舰手机 SoC 新品开发未中断 ，2027 年仍会照原定计划推出旗舰手机 SoC。 然而，有关天玑 9000 系列明年无法按此前规律迭代的风声并未就此停歇：另一家台媒《工商时报》今日援引晶圆代工业者消息报道称， 拟议的天玑 9700 芯片将沿用天玑 9600...",
-      "matched_keywords": [
-        "手机"
-      ],
-      "info_brief": "虽有辟谣然风声不止：传联发科技天玑 9700 芯片将复用 9600 Pro 的 SoC Die。",
+      "info_brief": "卢伟冰暗示小米 18 标准版手机发布将近：“好饭不怕晚”，快了。",
       "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
       "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
     },
     {
-      "title": "荣耀 X90 Pro Max 新机入网：消息称采用大屏 + 超大电池组合，12 月下旬发布",
-      "url": "https://www.ithome.com/1/034/294.htm",
-      "source": "IT之家",
+      "title": "AI“掏空”消费电子",
+      "url": "https://www.tmtpost.com/8223875.html",
+      "source": "钛媒体",
       "sources": [
-        "IT之家"
+        "钛媒体"
       ],
-      "publish_date": "2026-11-30",
+      "publish_date": "2026-12-01",
       "category": "媒体新闻",
       "category_id": "ai-phone",
-      "summary": "IT之家 11 月 30 日消息， 荣耀 X90 Pro Max 已三证齐全 。博主 @旺仔百事通 今日发文透露，新机代号 Odinson， 主打大屏超大电池组合 。 博主还透露，荣耀 X90 Pro Max 新机支持 90W 充电，同时配有 13XXXmAh 容量电池，是荣耀 2026 年最后一台手机， 预计会在 12 月下旬发布 。 据IT之家 11 月 16 日报道，博主 @数码闲聊站...",
+      "summary": "手机、电脑、智能影像和投影仪，谁最受伤？",
       "matched_keywords": [
         "手机"
       ],
-      "info_brief": "荣耀 X90 Pro Max 新机入网：消息称采用大屏 + 超大电池组合，12 月下旬发布。",
+      "info_brief": "AI“掏空”消费电子。",
+      "opportunity_insight": "智能化升级驱动品类结构变化，具备AI/IoT能力的SKU将吃到结构性红利。",
+      "procurement_insight": "智能化保险柜需求持续升温，建议增加指纹/智能锁SKU占比，匹配中高端家庭客群。"
+    },
+    {
+      "title": "TRAE个人开发助理2.0发布：上线移动端和云端电脑，自动化任务主动接管",
+      "url": "https://www.leiphone.com/category/industrynews/IIqY1nQBwRTDSkWU.html",
+      "source": "雷峰网",
+      "sources": [
+        "雷峰网"
+      ],
+      "publish_date": "2026-12-01",
+      "category": "媒体新闻",
+      "category_id": "ai-phone",
+      "summary": "11 月 30 日，字节跳动旗下 AI 开发工具 TRAE 内置个人开发助理 “TRAE 宝”升级为 2.0 版本。新版本将任务执行从本地电脑扩展到云端，用户可以在手机上交办任务、查看产物并继续沟通，交给云端电脑执行的任务，在本地电脑关机后仍可继续运行。 目前，TRAE宝 2.0 版本正在灰度中，11 月 30 日 0 点至 12 月 2 日 0 点，会员可限时免费体验开发小助理 TRAE ...",
+      "matched_keywords": [
+        "手机"
+      ],
+      "info_brief": "TRAE个人开发助理2.0发布：上线移动端和云端电脑，自动化任务主动接管。",
       "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
       "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
     },
     {
-      "title": "联想推出 Lenovo Watch Sport 2 智能手表：支持 eSIM 及双频定位，1199 元",
-      "url": "https://www.ithome.com/1/034/319.htm",
+      "title": "阿里的 Qwen4-Max 能当我们的炒股搭子吗？我们真金白银做了一场测试",
+      "url": "https://www.leiphone.com/category/yanxishe/h6FZKAt9ssx3vNvZ.html",
+      "source": "雷峰网",
+      "sources": [
+        "雷峰网"
+      ],
+      "publish_date": "2026-12-01",
+      "category": "媒体新闻",
+      "category_id": "ai-phone",
+      "summary": "让四家国产大模型同样的金融分析任务：只有 Qwen4-Max 默认档的 Excel 打开重算无错误值，DeepSeek 最便宜，Kimi 最慢也最贵。 作者丨 Rhea 编辑丨李娜 岑峰 11 月 16 日下午，我们的一位编辑在手机银行里买了 2,000 块钱的黄金，成交价 828.44 元一克，到手 2.4142 克。 今年黄金市场的行情并不太好。上海黄金交易所的 Au99.99 从 1 ...",
+      "matched_keywords": [
+        "手机"
+      ],
+      "info_brief": "阿里的 Qwen4-Max 能当我们的炒股搭子吗？我们真金白银做了一场测试。",
+      "opportunity_insight": "关注该品牌在该品类的后续动态，评估其对价格带与流量节奏的边际影响。",
+      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
+    },
+    {
+      "title": "低过连续包年：QQ 音乐豪华绿钻 144 元 / 年、12 元 / 月官方再返场",
+      "url": "https://www.ithome.com/1/035/161.htm",
       "source": "IT之家",
       "sources": [
         "IT之家"
       ],
-      "publish_date": "2026-11-30",
+      "publish_date": "2026-12-01",
       "category": "媒体新闻",
-      "category_id": "smart-watch",
-      "summary": "IT之家 11 月 30 日消息，联想现已在京东上架 Lenovo Watch Sport 2 智能手表，定价为 1199 元。 京东 联想智能手表 Sport 2 运动手表 1199 元 直达链接 该产品具备 IP68 认证，采用曜石黑配色，尺寸 47.8mm、重 40g，配 1.43 英寸 466×466 分辨率 AMOLED 面板，外覆康宁大猩猩 3 代玻璃，同时配备 9H 纳米陶瓷表...",
+      "category_id": "ai-phone",
+      "summary": "QQ 音乐豪华绿钻会员年卡官方售价为 240 元，日常连续包年大促价 158 元（第二年自动续费价 180 元）。 今日下单到手仅需 144 元，折合 12 元 / 月： 天猫 QQ 音乐 豪华绿钻年卡 折合 12 元 / 月 折后 144 元 直达链接 充值需填写 QQ 号或提前绑定 QQ 音乐账号的手机号，不支持直接填写微信号和第三方账号充值。 * 微信与 QQ 为不同登录端口，权益不互...",
       "matched_keywords": [
-        "智能手表",
-        "手表",
-        "运动手表"
+        "手机"
       ],
-      "info_brief": "联想推出 Lenovo Watch Sport 2 智能手表：支持 eSIM 及双频定位，1199 元。",
+      "info_brief": "低过连续包年：QQ 音乐豪华绿钻 144 元 / 年、12 元 / 月官方再返场。",
+      "opportunity_insight": "关注该品牌在该品类的后续动态，评估其对价格带与流量节奏的边际影响。",
+      "procurement_insight": "大促节点临近，建议提前锁定品牌坑位、配置满减券组合并备好低价引流款。"
+    },
+    {
+      "title": "AI“掏空”消费电子",
+      "url": "https://www.tmtpost.com/8223875.html",
+      "source": "钛媒体",
+      "sources": [
+        "钛媒体"
+      ],
+      "publish_date": "2026-12-01",
+      "category": "媒体新闻",
+      "category_id": "4k-projector",
+      "summary": "手机、电脑、智能影像和投影仪，谁最受伤？",
+      "matched_keywords": [
+        "投影仪"
+      ],
+      "info_brief": "AI“掏空”消费电子。",
+      "opportunity_insight": "智能化升级驱动品类结构变化，具备AI/IoT能力的SKU将吃到结构性红利。",
+      "procurement_insight": "智能化保险柜需求持续升温，建议增加指纹/智能锁SKU占比，匹配中高端家庭客群。"
+    },
+    {
+      "title": "华为鸿蒙 HarmonyOS 开发者套件 26.0.1 Release 发布，新增支持外设 VoIP 通话控制等",
+      "url": "https://www.ithome.com/1/035/289.htm",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "publish_date": "2026-12-01",
+      "category": "媒体新闻",
+      "category_id": "gaming-peripherals",
+      "summary": "IT之家 12 月 1 日消息，华为鸿蒙 HarmonyOS 开发者套件 26.0.1 Release 版本今日正式发布， 该版本是 26.0.0 的增量版本，仅供对新增特性有需求的开发者尝鲜使用 。 26.0.1 在 26.0.0 的基础上，开发能力进一步增强：Ability Kit 新增子进程信息查询能力；ArkTS 容器集 Map 类新增多个更新 Map 映射关系的接口；ArkUI 新...",
+      "matched_keywords": [
+        "外设"
+      ],
+      "info_brief": "华为鸿蒙 HarmonyOS 开发者套件 26.0.1 Release 发布，新增支持外设 VoIP 通话控制等。",
+      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
+      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
+    },
+    {
+      "title": "CHERRY XTRFY 鼠标新品 M42V2 PRO 预热：支持 8kHz 回报率 UWB 连接",
+      "url": "https://www.ithome.com/1/035/203.htm",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "publish_date": "2026-12-01",
+      "category": "媒体新闻",
+      "category_id": "gaming-peripherals",
+      "summary": "IT之家 12 月 1 日消息，CHERRY（樱桃）昨日确认，旗下电竞外设品牌 CHERRY XTRFY 将推出 M42V2 PRO 鼠标。 IT之家注意到，这一型号 支持 8kHz 回报率 UWB（超宽带）连接 ， 拥有可更换的后盖 。 CHERRY XTRFY 在今年 8 月的 gamescom 科隆游戏展上推出了 非 PRO 的 M42V2 鼠标 。那款产品采用兼顾舒适与操作的经典对称...",
+      "matched_keywords": [
+        "电竞外设",
+        "电竞",
+        "外设"
+      ],
+      "info_brief": "CHERRY XTRFY 鼠标新品 M42V2 PRO 预热：支持 8kHz 回报率 UWB 连接。",
       "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
       "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
     },
     {
-      "title": "鸿蒙一亿感恩有礼活动被不法分子盯上，博主曝光“积分兑华为手机手表”骗局",
-      "url": "https://www.ithome.com/1/034/365.htm",
+      "title": "【IT之家开箱】机械革命翼龙 15 Air 图赏：“薄肌版”电竞本，颜值依旧在线",
+      "url": "https://www.ithome.com/1/035/196.htm",
       "source": "IT之家",
       "sources": [
         "IT之家"
       ],
-      "publish_date": "2026-11-30",
+      "publish_date": "2026-12-01",
+      "category": "媒体新闻",
+      "category_id": "gaming-peripherals",
+      "summary": "今年 8 月 30 日，继耀世 15 Air 发售一个半月之后，机械革命再次推出了主打轻薄便携和高颜值设计的翼龙 15 Air，IT之家最近拿到了这款机器，接下来就给大家带来它的开箱图赏。 翼龙 15 Air 依旧采用 15.3 英寸的小巧机身，IT之家拿到的是“云杉青”配色，浅绿色的涂装搭配 A 面的简约 MECHREVO Logo，视觉上非常清新。机身表面采用光滑涂层处理，边角整体都做了...",
+      "matched_keywords": [
+        "电竞"
+      ],
+      "info_brief": "【IT之家开箱】机械革命翼龙 15 Air 图赏：“薄肌版”电竞本，颜值依旧在线。",
+      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
+      "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
+    },
+    {
+      "title": "机械革命翼龙 15 Air 上手体验：让“轻薄”与“性能”二者兼得",
+      "url": "https://www.ithome.com/1/035/194.htm",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "publish_date": "2026-12-01",
+      "category": "媒体新闻",
+      "category_id": "gaming-peripherals",
+      "summary": "机械革命今年推出了一款全新的 Air 系列轻薄电竞本，凭借小巧精致的机身、小清新配色以及不妥协的性能表现，巧妙地解决了“轻薄”与“性能”不可兼得的矛盾。 最新搭载 AMD 锐龙 7 H 449 的翼龙 15 Air，有着“薄肌”游戏本的体验。1.6kg 的航空级镁合金机身，薄至 18.75mm，却拥有 170W 性能释放和 15.3 英寸的小巧机身，这样一台“轻薄不妥协”的翼龙 15 Air...",
+      "matched_keywords": [
+        "电竞"
+      ],
+      "info_brief": "机械革命翼龙 15 Air 上手体验：让“轻薄”与“性能”二者兼得。",
+      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
+      "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
+    },
+    {
+      "title": "少年AI终端：在儿童手表和智能手机间劈开全新赛道",
+      "url": "https://www.leiphone.com/category/industrynews/Khyc7evyhxY4fdqn.html",
+      "source": "雷峰网",
+      "sources": [
+        "雷峰网"
+      ],
+      "publish_date": "2026-12-01",
       "category": "媒体新闻",
       "category_id": "smart-watch",
-      "summary": "IT之家 11 月 30 日消息，在 11 月 24 日的 HUAWEI Mate X8 及全场景新品发布会上，华为常务董事、产品投资评审委员会主任、终端 BG 董事长余承东宣布推出“鸿蒙一亿感恩有礼”活动 —— 鸿蒙设备使用 1 天 = 100 积分 = 1 元。 博主 @RuryRen 今日发文， 曝光了一条不法分子冒名华为活动实施诈骗的短信 。 最近华为积分也引来了一波诈骗，大家务必要...",
+      "summary": "《扩大消费“十五五”规划》明确将智能穿戴列入扩大数字产品消费、增加新一代智能终端有效供给的重点领域。IDC数据显示，国内一季度穿戴设备出货1814万台，其中，儿童手表出货量442万台，同比上涨22.4%。市场开始对青少年等人群做精细化、场景化设计。 （豆小宝智能科技创始人 王炜） 近日，全球化智能可穿戴设备品牌“豆小宝”（全称：广东横琴豆小宝智能科技有限公司）发布了其自主研发的首款Pocke...",
       "matched_keywords": [
         "手表"
       ],
-      "info_brief": "鸿蒙一亿感恩有礼活动被不法分子盯上，博主曝光“积分兑华为手机手表”骗局。",
+      "info_brief": "少年AI终端：在儿童手表和智能手机间劈开全新赛道。",
       "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
-      "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
+      "procurement_insight": "智能化保险柜需求持续升温，建议增加指纹/智能锁SKU占比，匹配中高端家庭客群。"
     },
     {
-      "title": "韩国“满分状元”作弊全过程曝光：微型摄像头拍题、生成式 AI 解题，衣服上还有微型显示屏看答案",
-      "url": "https://www.ithome.com/1/034/385.htm",
+      "title": "韩国考生涉嫌用微型摄像头参加大学入学考试作弊，警方已申请逮捕令",
+      "url": "https://www.ithome.com/1/035/309.htm",
       "source": "IT之家",
       "sources": [
         "IT之家"
       ],
-      "publish_date": "2026-11-30",
+      "publish_date": "2026-12-01",
       "category": "媒体新闻",
       "category_id": "surveillance",
-      "summary": "IT之家 11 月 30 日消息，今年韩国税务师资格考试中，一个名叫韩元锡的考生，在税法概论、会计学概论和商法三门科目中， 均取得了满分 100 分的成绩 ，而税法概论考生的平均分仅为 30.18 分。 由于考试分数高得异常，后续有网友怀疑他是否利用 AI 设备作弊。而面对压力，韩元锡前往首尔警察局自首， 承认作弊并公开道歉 。 央视新闻今日报道曝光了这位“满分状元”作弊的全过程。根据韩元锡...",
+      "summary": "IT之家 12 月 1 日消息，据央视新闻今日报道，韩国一名 20 多岁考生涉嫌在汉阳大学入学论述考试中使用微型摄像头等电子设备作弊。首尔城东区警方今日对该考生申请逮捕令。 据韩联社报道，这名考生于 11 月 29 日参加汉阳大学 2027 学年度随时招生论述考试时，因考试期间前往洗手间的行为异常，引起监考人员注意。随后，校方检查发现了涉嫌用于作弊的电子设备，并向警方报案。 警方调查发现，该...",
       "matched_keywords": [
         "摄像头"
       ],
-      "info_brief": "韩国“满分状元”作弊全过程曝光：微型摄像头拍题、生成式 AI 解题，衣服上还有微型显示屏看答案。",
+      "info_brief": "韩国考生涉嫌用微型摄像头参加大学入学考试作弊，警方已申请逮捕令。",
       "opportunity_insight": "关注该品牌在该品类的后续动态，评估其对价格带与流量节奏的边际影响。",
       "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
     },
     {
-      "title": "鸿蒙智行问界新 M7 旗舰 SUV 设计细节公布：全新迎宾电动踏板、HUAWEI Sound 音响系统等",
-      "url": "https://www.ithome.com/1/034/317.htm",
+      "title": "上海交警启用摄像头查处“使用辅助驾驶时双手脱离方向盘”行为，部分车主称被罚 200 元、扣 3 分",
+      "url": "https://www.ithome.com/1/035/247.htm",
       "source": "IT之家",
       "sources": [
         "IT之家"
       ],
-      "publish_date": "2026-11-30",
+      "publish_date": "2026-12-01",
+      "category": "媒体新闻",
+      "category_id": "surveillance",
+      "summary": "IT之家 12 月 1 日消息，近期有不少网友称上海交警开始利用摄像头查处“使用辅助驾驶时双手脱离方向盘”行为，例如一位网友称自己被罚款 200 元、扣 3 分，交警向其“当面提供了龙门架摄像头拍摄的照片证据”。 IT之家注意到，此前最高法发布指导性案例，明确车载辅助驾驶系统不能代替驾驶人成为驾驶主体，驾驶人激活车载辅助驾驶功能后，仍是实际执行驾驶任务的人，负有确保行车安全的责任。开车时使用...",
+      "matched_keywords": [
+        "摄像头"
+      ],
+      "info_brief": "上海交警启用摄像头查处“使用辅助驾驶时双手脱离方向盘”行为，部分车主称被罚 200 元、扣 3 分。",
+      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
+      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
+    },
+    {
+      "title": "宜家推出全新蓝牙音箱 Kulturell，造型奇特",
+      "url": "https://www.ithome.com/1/035/240.htm",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "publish_date": "2026-12-01",
       "category": "媒体新闻",
       "category_id": "speaker",
-      "summary": "IT之家 11 月 30 日消息，鸿蒙智行问界汽车今日公开了问界新 M7 旗舰 SUV 的设计细节。官方预热图显示， 问界新 M7 旗舰 SUV 拥有全新迎宾电动踏板、HUAWEI Sound 音响系统等 ，并延续了家族鲲鹏展翼设计。 据IT之家此前报道，鸿蒙智行问界新 M7 旗舰 SUV 已于 11 月 23 日官宣登场，带来了「翡冷翠」和「暖阳金」两款新配色，并升级了面向 L3 的全域冗...",
+      "summary": "IT之家 12 月 1 日消息，宜家现已在海外市场推出全新蓝牙音箱 Kulturell，造型十分奇特， 售价 79.99 美元 （IT之家注：现汇率约合 533.3 元人民币） 。该产品外观看起来像一个倒着的问号，或是一道拱起的波浪。 据介绍，这款蓝牙音箱内置一枚 15W 全频扬声器单元和高音单元，腔体的低音反射孔可增强低频表现。其最大声压级为 81.4 分贝，足以让声音覆盖整个房间。 同时...",
       "matched_keywords": [
-        "音响"
+        "音箱",
+        "蓝牙音箱"
       ],
-      "info_brief": "鸿蒙智行问界新 M7 旗舰 SUV 设计细节公布：全新迎宾电动踏板、HUAWEI Sound 音响系统等。",
-      "opportunity_insight": "关注该品牌在该品类的后续动态，评估其对价格带与流量节奏的边际影响。",
-      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
-    },
-    {
-      "title": "电动自行车充电器新国标 12 月 1 日实施，首次纳入无线充电技术要求",
-      "url": "https://www.ithome.com/1/034/316.htm",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "publish_date": "2026-11-30",
-      "category": "媒体新闻",
-      "category_id": "magnetic-accessories",
-      "summary": "IT之家 11 月 30 日消息，由国家市场监督管理总局、国家标准化管理委员会发布的《 电动自行车用充电器通用技术规范 》（GB/T 36944—2026）将于 2026 年 12 月 1 日起正式实施，全面替代 2018 年版《电动自行车用充电器技术要求》（GB/T 36944—2018）。相较于 2018 版，新国标 首次纳入“无线充电”技术要求，强化“有线充电”接口与通信规范，并新增多...",
-      "matched_keywords": [
-        "无线充电",
-        "充电器"
-      ],
-      "info_brief": "电动自行车充电器新国标 12 月 1 日实施，首次纳入无线充电技术要求。",
+      "info_brief": "宜家推出全新蓝牙音箱 Kulturell，造型奇特。",
       "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
-      "procurement_insight": "认证合规成消费决策核心因素，详情页应强化国标/3C资质曝光，淘汰非标低质SKU。"
+      "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
     }
   ]
 };
