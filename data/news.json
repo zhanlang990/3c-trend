@@ -1,134 +1,99 @@
 {
-  "generated_at": "2026-12-03 22:45:24",
-  "total": 14,
+  "generated_at": "2026-12-04 12:02:25",
+  "total": 16,
   "source_count": 9,
   "items": [
     {
-      "title": "罗小黑诉拓竹MakerWorld案一审宣判：模型平台胜诉",
-      "url": "https://www.leiphone.com/category/industrynews/SVg08XHDUhOI1OKQ.html",
-      "source": "雷峰网",
+      "title": "聚焦 AI 与机器人等领域：我国新增 16 个国家先进制造业集群，上海、深广韶 AI 集群在列",
+      "url": "https://www.ithome.com/1/037/122.htm",
+      "source": "IT之家",
       "sources": [
-        "雷峰网"
+        "IT之家"
       ],
-      "publish_date": "2026-12-03",
+      "publish_date": "2026-12-04",
       "category": "媒体新闻",
-      "category_id": "3d-printing",
-      "summary": "据雷峰网获悉，备受关注的“罗小黑”动漫形象著作权纠纷案迎来一审结果。据悉，法院驳回了原告全部诉求，认定包括深圳创客世界科技有限公司（拓竹MakerWorld平台运营主体）在内的三被告未侵害原告著作权。 专家分析认为，3D打印技术本身具有中立属性，经营者作为网络服务的提供方，没有直接提供侵权作品。此外，由于MakerWorld等模型平台采取的是开放式分享模式，面对海量的用户投稿，尤其是“黑猫”...",
+      "category_id": "cnc",
+      "summary": "IT之家 12 月 4 日消息，工业和信息化部今日公布 2026 年国家先进制造业集群名单，上海人工智能集群、深广韶人工智能集群、杭甬人工智能集群等 16 个集群位列其中。 此次公布的名单覆盖多个前沿与关键制造领域。其中，人工智能领域包含上海、深广韶（IT之家注：即深圳、广州、韶关）、杭甬集群；机器人领域包含杭甬绍台、宁苏常锡、深莞佛集群。 智能网联新能源汽车领域包含芜合安宣、成渝地区集群；...",
       "matched_keywords": [
-        "3D打印"
+        "制造业"
       ],
-      "info_brief": "罗小黑诉拓竹MakerWorld案一审宣判：模型平台胜诉。",
-      "opportunity_insight": "关注该品牌在该品类的后续动态，评估其对价格带与流量节奏的边际影响。",
-      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
-    },
-    {
-      "title": "智谱GLM-5.4上架百度词元所",
-      "url": "https://www.leiphone.com/category/industrynews/5CS8sYHGwUr85fgi.html",
-      "source": "雷峰网",
-      "sources": [
-        "雷峰网"
-      ],
-      "publish_date": "2026-12-03",
-      "category": "媒体新闻",
-      "category_id": "3d-printing",
-      "summary": "12月2日，智谱新一代旗舰模型GLM-5.4已正式上线百度词元所模型市场。据百度智能云官方消息，词元所已与智谱展开深度合作，开发者在词元所上接入GLM原厂供应资源，享受可信、可靠的模型服务。 GLM-5.4是智谱首款采用Loop Transformer架构的旗舰模型，新增视觉理解能力，并将编程拓展到视频制作、游戏开发、3D建模和机械设计。该模型在视觉Coding、视觉复刻和长程任务中表现突出...",
-      "matched_keywords": [
-        "3D建模"
-      ],
-      "info_brief": "智谱GLM-5.4上架百度词元所。",
+      "info_brief": "聚焦 AI 与机器人等领域：我国新增 16 个国家先进制造业集群，上海、深广韶 AI 集群在列。",
       "opportunity_insight": "智能化升级驱动品类结构变化，具备AI/IoT能力的SKU将吃到结构性红利。",
       "procurement_insight": "智能化保险柜需求持续升温，建议增加指纹/智能锁SKU占比，匹配中高端家庭客群。"
     },
     {
-      "title": "绿联 NAS 私有云官宣接入华为鸿蒙生态，适配 HarmonyOS 6.1.1 (24) 及以上系统",
-      "url": "https://www.ithome.com/1/036/668.htm",
+      "title": "12999 元：联想来酷斗战者战 7000P 锐龙版 2026 笔记本开售，搭锐龙 8940HX、RTX 5070",
+      "url": "https://www.ithome.com/1/037/236.htm",
       "source": "IT之家",
       "sources": [
         "IT之家"
       ],
-      "publish_date": "2026-12-03",
+      "publish_date": "2026-12-04",
       "category": "媒体新闻",
-      "category_id": "ai-nas",
-      "summary": "IT之家 12 月 3 日消息，UGREEN 绿联官方今日宣布， 绿联 NAS 私有云正式接入鸿蒙生态，移动端 & 电脑端均可搜索下载「绿联云」应用 ，适配 HarmonyOS NEXT 6.1.1 (24) 及以上系统。 绿联官方表示： HarmonyOS NEXT 被称为“纯血鸿蒙”，从内核到应用框架均为自研 。其他生态的应用要在其中运行的话，需要面向鸿蒙体系重新开发，或是采用过渡方案，...",
+      "category_id": "ai-pc",
+      "summary": "IT之家 12 月 4 日消息，联想来酷斗战者今日宣布，斗战者战 7000P 锐龙版 2026 笔记本开售， 售价 12999 元 ，国补到手价 11499 元。 这款笔记本电脑搭载 AMD 锐龙 9 8940HX 移动处理器，采用 5nm 工艺制程，拥有 16 大核 32 线程全大核架构，性能释放约 120W；配备英伟达 RTX 5070 笔记本电脑 GPU，搭载 8GB 128bit G...",
       "matched_keywords": [
-        "NAS",
-        "私有云"
+        "笔记本",
+        "电脑",
+        "处理器"
       ],
-      "info_brief": "绿联 NAS 私有云官宣接入华为鸿蒙生态，适配 HarmonyOS 6.1.1 (24) 及以上系统。",
-      "opportunity_insight": "品类边界正在被重构，跨场景组合销售与生态联动成为新增长点。",
-      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
+      "info_brief": "12999 元：联想来酷斗战者战 7000P 锐龙版 2026 笔记本开售，搭锐龙 8940HX、RTX 5070。",
+      "opportunity_insight": "政策补贴窗口打开，补贴合规SKU将获得流量倾斜，建议优先上架补贴目录商品。",
+      "procurement_insight": "认证合规成消费决策核心因素，详情页应强化国标/3C资质曝光，淘汰非标低质SKU。"
     },
     {
-      "title": "OWC 推出 ThunderBay Dual 双盘位雷电 5 RAID 硬盘盒，最高可扩容 64TB",
-      "url": "https://www.ithome.com/1/036/631.htm",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "publish_date": "2026-12-03",
-      "category": "媒体新闻",
-      "category_id": "ai-nas",
-      "summary": "IT之家 12 月 3 日消息，OWC（Other World Computing）今日宣布推出 ThunderBay Dual 硬盘盒，该产品采用双盘位设计，带有雷电 5 接口。 据介绍，这款产品配备两个 3.5 英寸 SATA 机械硬盘位， 目前最高支持 64TB 容量 。用户可通过机箱背部的开关选择数据保护或性能模式，无需额外安装软件。在 RAID 1 模式下，两块硬盘会自动镜像存储数...",
-      "matched_keywords": [
-        "硬盘"
-      ],
-      "info_brief": "OWC 推出 ThunderBay Dual 双盘位雷电 5 RAID 硬盘盒，最高可扩容 64TB。",
-      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
-      "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
-    },
-    {
-      "title": "ACM MM 2026最佳论文DesignAsCode：重新定义 AI 海报设计 | GAIR Paper 153",
-      "url": "https://www.leiphone.com/category/private/bFwC0SIB8pA52T8b.html",
+      "title": "即梦上线全新桌面客户端，提供一站式 AI 创作体验",
+      "url": "https://www.leiphone.com/category/industrynews/w6xYSxHw91tx0Ixj.html",
       "source": "雷峰网",
       "sources": [
         "雷峰网"
       ],
-      "publish_date": "2026-12-02",
-      "category": "媒体新闻",
-      "category_id": "ai-nas",
-      "summary": "模型先将一句设计需求拆解为版式、文字和素材规划，再将设计实现为可编辑的 HTML/CSS 代码，并根据实际渲染效果不断修正。 作者丨 张岂萍 编辑丨 张 驰 AI生成一张海报，看起来已经不算难。真正麻烦的是，生成之后还要修改。 问题在于，现有的生成方法各有短板。文生图模型生成的通常是一张完整的图片，文字、背景和装饰元素融合在一起， 缺少可以单独修改的结构 。而传统布局生成方法虽然保留了文字和...",
-      "matched_keywords": [
-        "NAS"
-      ],
-      "info_brief": "ACM MM 2026最佳论文DesignAsCode：重新定义 AI 海报设计 | GAIR Paper 153。",
-      "opportunity_insight": "品类边界正在被重构，跨场景组合销售与生态联动成为新增长点。",
-      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
-    },
-    {
-      "title": "小米 AI 眼镜 Pro 外观曝光：新增眼动识别，有望 12 月 10 日发布",
-      "url": "https://www.ithome.com/1/036/621.htm",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "publish_date": "2026-12-03",
-      "category": "媒体新闻",
-      "category_id": "ai-glasses",
-      "summary": "IT之家 12 月 3 日消息，据微信公众号“XR Vision”今日爆料，小米 AI 眼镜二代将于 12 月 10 日发布，定名为小米 AI 眼镜 Pro，外观与一代产品差别不大。 据介绍，该产品支持 4 阵列麦克风 + 骨传导麦克风，采用 USB Type-C 接口充电。 结合该公众号此前爆料，这款智能眼镜的升级核心是影像能力提升，搭载眼动追踪及 5000 万像素的摄像头。主控芯片或为 ...",
-      "matched_keywords": [
-        "智能眼镜"
-      ],
-      "info_brief": "小米 AI 眼镜 Pro 外观曝光：新增眼动识别，有望 12 月 10 日发布。",
-      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
-      "procurement_insight": "智能化保险柜需求持续升温，建议增加指纹/智能锁SKU占比，匹配中高端家庭客群。"
-    },
-    {
-      "title": "绿联 NAS 私有云官宣接入华为鸿蒙生态，适配 HarmonyOS 6.1.1 (24) 及以上系统",
-      "url": "https://www.ithome.com/1/036/668.htm",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "publish_date": "2026-12-03",
+      "publish_date": "2026-12-04",
       "category": "媒体新闻",
       "category_id": "ai-pc",
-      "summary": "IT之家 12 月 3 日消息，UGREEN 绿联官方今日宣布， 绿联 NAS 私有云正式接入鸿蒙生态，移动端 & 电脑端均可搜索下载「绿联云」应用 ，适配 HarmonyOS NEXT 6.1.1 (24) 及以上系统。 绿联官方表示： HarmonyOS NEXT 被称为“纯血鸿蒙”，从内核到应用框架均为自研 。其他生态的应用要在其中运行的话，需要面向鸿蒙体系重新开发，或是采用过渡方案，...",
+      "summary": "12月3日，即梦AI正式上线全新桌面客户端，面向专业视频创作者，构建一站式AI创作工作台，提供大屏高清创作、工程化项目管理、多任务批量生成能力。 全新桌面端可联动飞书、百度网盘、ComfyUI、Blender等工具，支持操作电脑浏览器搜索灵感参考、批量执行任务，大幅降低复杂任务执行门槛。用户不仅可以一键导入本地素材，秒级呈现图片、视频和音频，也能将画布、生成流和工作室的新产物，以原始格式与质...",
       "matched_keywords": [
         "电脑"
       ],
-      "info_brief": "绿联 NAS 私有云官宣接入华为鸿蒙生态，适配 HarmonyOS 6.1.1 (24) 及以上系统。",
-      "opportunity_insight": "品类边界正在被重构，跨场景组合销售与生态联动成为新增长点。",
+      "info_brief": "即梦上线全新桌面客户端，提供一站式 AI 创作体验。",
+      "opportunity_insight": "关注该品牌在该品类的后续动态，评估其对价格带与流量节奏的边际影响。",
       "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
+    },
+    {
+      "title": "两颗新星相遇之地：华擎展示幻影电竞 Z990 Nova WiFi 主板",
+      "url": "https://www.ithome.com/1/037/232.htm",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "publish_date": "2026-12-04",
+      "category": "媒体新闻",
+      "category_id": "ai-pc",
+      "summary": "IT之家 12 月 4 日消息，Intel（英特尔）将于明年推出第 4 代酷睿 Ultra \"Nova Lake\" 处理器，而华擎 (ASRock) 的主板产品线中正好有 Phantom Gaming Nova 这一等级。 果不其然， 华擎今日以幻影电竞 Z990 Nova WiFi 启动了其英特尔 Z990 主板产品线的预热 。该型号延续了家族式美术风格，配备 2L-ILM 双杠杆固定结构...",
+      "matched_keywords": [
+        "处理器"
+      ],
+      "info_brief": "两颗新星相遇之地：华擎展示幻影电竞 Z990 Nova WiFi 主板。",
+      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
+      "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
+    },
+    {
+      "title": "传三星 Galaxy S27 系列智能手机 2027 年 2 月发布，希腊市场起价 1149 欧元",
+      "url": "https://www.ithome.com/1/037/072.htm",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "publish_date": "2026-12-04",
+      "category": "媒体新闻",
+      "category_id": "ai-pc",
+      "summary": "IT之家 12 月 4 日消息，希腊媒体 Techmaniacs 当地时间 3 日报道称， 三星电子将于 2027 年 2 月发布 Galaxy S27 系列智能手机 ，开售时间则是同月下旬。 对于希腊市场，Galaxy S27 Ultra 将搭载高通骁龙 8 Elite Extreme Gen 6 处理器，起始配置售价为 1,650 欧元 （IT之家注：现汇率约合 11,908 元人民币）...",
+      "matched_keywords": [
+        "处理器"
+      ],
+      "info_brief": "传三星 Galaxy S27 系列智能手机 2027 年 2 月发布，希腊市场起价 1149 欧元。",
+      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
+      "procurement_insight": "智能化保险柜需求持续升温，建议增加指纹/智能锁SKU占比，匹配中高端家庭客群。"
     },
     {
       "title": "AMD launches new Ryzen 8000 APUs for the AM5 socket",
@@ -149,114 +114,188 @@
       "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
     },
     {
-      "title": "从一只手机壳看东南亚3C消费：Shopee卖家如何找到品类机会？",
-      "url": "https://www.leiphone.com/category/industrynews/YwNCXYKa5txM54k8.html",
-      "source": "雷峰网",
-      "sources": [
-        "雷峰网"
-      ],
-      "publish_date": "2026-12-02",
-      "category": "媒体新闻",
-      "category_id": "ai-phone",
-      "summary": "早高峰的地铁上，有人用手机导航，有人回消息，还有人举起手机记录街景。手机早已不只是通讯工具，而是工作、购物、娱乐和社交的随身入口。手机壳也不再只是防刮防摔的“保护套”：它既要合手、耐用，也要能表达审美，甚至满足支架、磁吸等具体使用需求。 对在Shopee经营东南亚市场的卖家来说，这个小配件背后连接着多种消费期待：手机使用场景越来越丰富，消费者对配件的要求更加细分；线上购物让商品更容易被发现，...",
-      "matched_keywords": [
-        "手机"
-      ],
-      "info_brief": "从一只手机壳看东南亚3C消费：Shopee卖家如何找到品类机会。",
-      "opportunity_insight": "合规门槛提升将加速行业出清，已获认证的品牌有望抢占份额真空。",
-      "procurement_insight": "认证合规成消费决策核心因素，详情页应强化国标/3C资质曝光，淘汰非标低质SKU。"
-    },
-    {
-      "title": "华为 WATCH 6 系列智能手表推 HarmonyOS 7.0.0.115 升级，支持表端接听 / 挂断微信来电",
-      "url": "https://www.ithome.com/1/036/646.htm",
+      "title": "传三星 Galaxy S27 系列智能手机 2027 年 2 月发布，希腊市场起价 1149 欧元",
+      "url": "https://www.ithome.com/1/037/072.htm",
       "source": "IT之家",
       "sources": [
         "IT之家"
       ],
-      "publish_date": "2026-12-03",
+      "publish_date": "2026-12-04",
       "category": "媒体新闻",
       "category_id": "ai-phone",
-      "summary": "IT之家 12 月 3 日消息，华为 WATCH 6 系列智能手表已开启鸿蒙 HarmonyOS 7.0.0.115 SP15 版本升级推送，系统包大小约 704.88MB，带来了表端接听 / 挂断微信来电等功能。 IT之家附华为 WATCH 6 系列智能手表本次更新内容如下： 新增 1.配对 HarmonyOS 7.0.0.115 及以上版本的手机， 手表支持微信来电接听和挂断 （请将华为...",
+      "summary": "IT之家 12 月 4 日消息，希腊媒体 Techmaniacs 当地时间 3 日报道称， 三星电子将于 2027 年 2 月发布 Galaxy S27 系列智能手机 ，开售时间则是同月下旬。 对于希腊市场，Galaxy S27 Ultra 将搭载高通骁龙 8 Elite Extreme Gen 6 处理器，起始配置售价为 1,650 欧元 （IT之家注：现汇率约合 11,908 元人民币）...",
       "matched_keywords": [
-        "手机"
+        "手机",
+        "智能手机"
       ],
-      "info_brief": "华为 WATCH 6 系列智能手表推 HarmonyOS 7.0.0.115 升级，支持表端接听 / 挂断微信来电。",
-      "opportunity_insight": "智能化升级驱动品类结构变化，具备AI/IoT能力的SKU将吃到结构性红利。",
+      "info_brief": "传三星 Galaxy S27 系列智能手机 2027 年 2 月发布，希腊市场起价 1149 欧元。",
+      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
       "procurement_insight": "智能化保险柜需求持续升温，建议增加指纹/智能锁SKU占比，匹配中高端家庭客群。"
     },
     {
-      "title": "华为 WATCH 6 系列智能手表推 HarmonyOS 7.0.0.115 升级，支持表端接听 / 挂断微信来电",
-      "url": "https://www.ithome.com/1/036/646.htm",
+      "title": "消息称 iQOO Z12 Turbo 手机“年后见”，搭载风扇散热",
+      "url": "https://www.ithome.com/1/037/084.htm",
       "source": "IT之家",
       "sources": [
         "IT之家"
       ],
-      "publish_date": "2026-12-03",
+      "publish_date": "2026-12-04",
       "category": "媒体新闻",
-      "category_id": "smart-watch",
-      "summary": "IT之家 12 月 3 日消息，华为 WATCH 6 系列智能手表已开启鸿蒙 HarmonyOS 7.0.0.115 SP15 版本升级推送，系统包大小约 704.88MB，带来了表端接听 / 挂断微信来电等功能。 IT之家附华为 WATCH 6 系列智能手表本次更新内容如下： 新增 1.配对 HarmonyOS 7.0.0.115 及以上版本的手机， 手表支持微信来电接听和挂断 （请将华为...",
+      "category_id": "ai-phone",
+      "summary": "IT之家 12 月 4 日消息，博主 @数码闲聊站 今日爆料，iQOO Z12 Turbo 手机“年后见”，这也是 Z 系列首个上风扇散热的性能机，核心体验相当 Turbo。 目前尚不清楚该机的具体规格。IT之家注意到， iQOO 于 1 月 15 日发布了 iQOO Z11 Turbo 手机 ，售价 2699 元起，首销期立减后售 2399 元起，国补到手价 2039.15 元起。 ▲ i...",
       "matched_keywords": [
-        "智能手表",
-        "手表"
+        "手机"
       ],
-      "info_brief": "华为 WATCH 6 系列智能手表推 HarmonyOS 7.0.0.115 升级，支持表端接听 / 挂断微信来电。",
-      "opportunity_insight": "智能化升级驱动品类结构变化，具备AI/IoT能力的SKU将吃到结构性红利。",
+      "info_brief": "消息称 iQOO Z12 Turbo 手机“年后见”，搭载风扇散热。",
+      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
+      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
+    },
+    {
+      "title": "vivo S70 系列手机官宣 12 月 14 日发布：田曦薇代言，提供闪光人像专业套装",
+      "url": "https://www.ithome.com/1/037/071.htm",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "publish_date": "2026-12-04",
+      "category": "媒体新闻",
+      "category_id": "ai-phone",
+      "summary": "IT之家 12 月 4 日消息，vivo 今日官宣 S70 系列手机定档 12 月 14 日 19:00 发布，官方海报显示，新机由田曦薇担任 S70 系列美学大使，提供闪光人像专业套装（需单独购买）。 据IT之家此前报道， vivo S70 系列手机已在各大电商平台开启预约 ， 分为 vivo S70、S70 旗舰版两款机型 。消息称 vivo S70 系列将提供专门的「闪光人像专业套装」...",
+      "matched_keywords": [
+        "手机"
+      ],
+      "info_brief": "vivo S70 系列手机官宣 12 月 14 日发布：田曦薇代言，提供闪光人像专业套装。",
+      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
+      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
+    },
+    {
+      "title": "早报｜防范量子计算破解密码，八家巨头呼吁升级标准/MiniMax M4发布，跑通国产算力训推/曝Meta考虑重新做手机",
+      "url": "https://www.ifanr.com/1698418?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "sources": [
+        "爱范儿"
+      ],
+      "publish_date": "2026-12-04",
+      "category": "媒体新闻",
+      "category_id": "ai-phone",
+      "summary": "· 比特币跌破 5.3 万美元，17 年前的 200 枚 BTC 突然转移 · OPPO 与阿里巴巴深化 AI 合作，将探索个人智能体跨应用协作 · 全球 NAND 闪存营收单季创新高，出货容量环比只增 6% #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "matched_keywords": [
+        "手机"
+      ],
+      "info_brief": "早报｜防范量子计算破解密码，八家巨头呼吁升级标准/MiniMax M4发布，跑通国产算力训推/曝Meta考虑重新做手机。",
+      "opportunity_insight": "品类增长信号明确，建议提前锁定头部品牌坑位与促销资源，抢占增量窗口。",
       "procurement_insight": "智能化保险柜需求持续升温，建议增加指纹/智能锁SKU占比，匹配中高端家庭客群。"
     },
     {
-      "title": "小米旗舰智能手表开启全渠道预定，预计近期上市",
-      "url": "https://www.ithome.com/1/036/640.htm",
+      "title": "两颗新星相遇之地：华擎展示幻影电竞 Z990 Nova WiFi 主板",
+      "url": "https://www.ithome.com/1/037/232.htm",
       "source": "IT之家",
       "sources": [
         "IT之家"
       ],
-      "publish_date": "2026-12-03",
+      "publish_date": "2026-12-04",
       "category": "媒体新闻",
-      "category_id": "smart-watch",
-      "summary": "IT之家 12 月 3 日消息，小米智能生态今日宣布，小米旗舰智能手表新品现已开启全渠道预定，用户可前往「小米商城」App 或者微信搜索「小米 Lite」小程序参与预定。 博主 @数码闲聊站 上个月曾在微博发文称，Xiaomi Watch6 大概率和小米 18 标准版一同登场，这是一款 eSIM 全智能手表，有灰色 / 绿色 / 蓝色等配色，目前这几个产品已经完成备案。 IT之家了解到， 小...",
+      "category_id": "gaming-peripherals",
+      "summary": "IT之家 12 月 4 日消息，Intel（英特尔）将于明年推出第 4 代酷睿 Ultra \"Nova Lake\" 处理器，而华擎 (ASRock) 的主板产品线中正好有 Phantom Gaming Nova 这一等级。 果不其然， 华擎今日以幻影电竞 Z990 Nova WiFi 启动了其英特尔 Z990 主板产品线的预热 。该型号延续了家族式美术风格，配备 2L-ILM 双杠杆固定结构...",
       "matched_keywords": [
-        "智能手表",
-        "手表"
+        "电竞"
       ],
-      "info_brief": "小米旗舰智能手表开启全渠道预定，预计近期上市。",
+      "info_brief": "两颗新星相遇之地：华擎展示幻影电竞 Z990 Nova WiFi 主板。",
       "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
       "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
     },
     {
-      "title": "小米 AI 眼镜 Pro 外观曝光：新增眼动识别，有望 12 月 10 日发布",
-      "url": "https://www.ithome.com/1/036/621.htm",
+      "title": "米哈游推出《崩坏：星穹铁道》砂金 · 戏浪机械 / 磁轴键盘，758 元",
+      "url": "https://www.ithome.com/1/037/242.htm",
       "source": "IT之家",
       "sources": [
         "IT之家"
       ],
-      "publish_date": "2026-12-03",
+      "publish_date": "2026-12-04",
       "category": "媒体新闻",
-      "category_id": "surveillance",
-      "summary": "IT之家 12 月 3 日消息，据微信公众号“XR Vision”今日爆料，小米 AI 眼镜二代将于 12 月 10 日发布，定名为小米 AI 眼镜 Pro，外观与一代产品差别不大。 据介绍，该产品支持 4 阵列麦克风 + 骨传导麦克风，采用 USB Type-C 接口充电。 结合该公众号此前爆料，这款智能眼镜的升级核心是影像能力提升，搭载眼动追踪及 5000 万像素的摄像头。主控芯片或为 ...",
+      "category_id": "gaming-peripherals",
+      "summary": "IT之家 12 月 4 日消息，米哈游新上架了一款《崩坏：星穹铁道》砂金 · 戏浪主题的游戏键盘，提供两种机械轴和闪钻磁轴可选，价格显示为 758 元，12 月 9 日开售。 天猫 【米哈游 / 崩坏：星穹铁道】砂金 · 戏浪机械键盘 miHoYo 758 元 直达链接 《崩坏：星穹铁道》砂金 · 戏浪机械键盘采用 83 键布局，提供白玉轴 / 轻玉轴版本可选，键盘尺寸 350×144×43...",
       "matched_keywords": [
-        "摄像头"
+        "机械键盘"
       ],
-      "info_brief": "小米 AI 眼镜 Pro 外观曝光：新增眼动识别，有望 12 月 10 日发布。",
+      "info_brief": "米哈游推出《崩坏：星穹铁道》砂金 · 戏浪机械 / 磁轴键盘，758 元。",
       "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
+      "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
+    },
+    {
+      "title": "迈从 K99 V3 旗舰客制化键盘新增“桃啵啵”“芋啵啵”配色，首发 359 元",
+      "url": "https://www.ithome.com/1/037/115.htm",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "publish_date": "2026-12-04",
+      "category": "媒体新闻",
+      "category_id": "gaming-peripherals",
+      "summary": "IT之家 12 月 4 日消息，迈从 K99 V3 全场景旗舰客制化键盘「桃啵啵」&「芋啵啵」双新色今日登场，12 月 5 日 0:00 全平台开售，日常价 399 元，首发到手价 359 元。 迈从去年 12 月推出了客制化机械键盘 K99 V3，其采用 98 键配列，轴体为琉光冰淇淋轴，采用 Gasket 结构，支持三模连接（IT之家注：Type-C 有线 / 2.4G / 蓝牙）。这款...",
+      "matched_keywords": [
+        "机械键盘"
+      ],
+      "info_brief": "迈从 K99 V3 旗舰客制化键盘新增“桃啵啵”“芋啵啵”配色，首发 359 元。",
+      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
+      "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
+    },
+    {
+      "title": "狼蛛 GS8 GT 歌词字幕音箱发布：10.1 英寸显示屏、六喇叭发声单元，到手价 339 元",
+      "url": "https://www.ithome.com/1/037/101.htm",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "publish_date": "2026-12-04",
+      "category": "媒体新闻",
+      "category_id": "gaming-peripherals",
+      "summary": "IT之家 12 月 4 日消息，狼蛛今日推出 GS8 GT 全场景旗舰桌面音箱，提供白色、黑色、青色、粉色四款配色，12 月 9 日 20:00 开售，售价 399 元，首发直降 20 元、领取平台优惠再减 40 元， 到手价 339 元 。 IT之家从官方介绍获悉，该音箱采用电竞级 C-Media 声学方案，配备硬件级独立声卡方案，支持 3.5mm 耳机输出；音效为 7.1 环绕声场音效，...",
+      "matched_keywords": [
+        "电竞"
+      ],
+      "info_brief": "狼蛛 GS8 GT 歌词字幕音箱发布：10.1 英寸显示屏、六喇叭发声单元，到手价 339 元。",
+      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
+      "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
+    },
+    {
+      "title": "华为全新手表系列首销新纪录：消息称 WATCH Air 首销半日破 3 万台",
+      "url": "https://www.ithome.com/1/037/126.htm",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "publish_date": "2026-12-04",
+      "category": "媒体新闻",
+      "category_id": "smart-watch",
+      "summary": "IT之家 12 月 4 日消息，华为旗下超薄智能手表华为 WATCH Air 今天 10:08 正式发售，售价 2499 元起（国补后 2124.2 元起）。 博主 @数码闲聊站 透露，华为超薄表卖爆了！ WATCH Air 首销半日破 3 万台 ，创华为全新手表系列的首销新纪录： 数据截至 14:00， 3 万台是华为手表新系列中首销成绩最猛的一款 ，同时也是华为手表全新系列开局最强的一次...",
+      "matched_keywords": [
+        "手表",
+        "智能手表",
+        "华为手表"
+      ],
+      "info_brief": "华为全新手表系列首销新纪录：消息称 WATCH Air 首销半日破 3 万台。",
+      "opportunity_insight": "智能化升级驱动品类结构变化，具备AI/IoT能力的SKU将吃到结构性红利。",
       "procurement_insight": "智能化保险柜需求持续升温，建议增加指纹/智能锁SKU占比，匹配中高端家庭客群。"
     },
     {
-      "title": "从一只手机壳看东南亚3C消费：Shopee卖家如何找到品类机会？",
-      "url": "https://www.leiphone.com/category/industrynews/YwNCXYKa5txM54k8.html",
-      "source": "雷峰网",
+      "title": "狼蛛 GS8 GT 歌词字幕音箱发布：10.1 英寸显示屏、六喇叭发声单元，到手价 339 元",
+      "url": "https://www.ithome.com/1/037/101.htm",
+      "source": "IT之家",
       "sources": [
-        "雷峰网"
+        "IT之家"
       ],
-      "publish_date": "2026-12-02",
+      "publish_date": "2026-12-04",
       "category": "媒体新闻",
-      "category_id": "magnetic-accessories",
-      "summary": "早高峰的地铁上，有人用手机导航，有人回消息，还有人举起手机记录街景。手机早已不只是通讯工具，而是工作、购物、娱乐和社交的随身入口。手机壳也不再只是防刮防摔的“保护套”：它既要合手、耐用，也要能表达审美，甚至满足支架、磁吸等具体使用需求。 对在Shopee经营东南亚市场的卖家来说，这个小配件背后连接着多种消费期待：手机使用场景越来越丰富，消费者对配件的要求更加细分；线上购物让商品更容易被发现，...",
+      "category_id": "speaker",
+      "summary": "IT之家 12 月 4 日消息，狼蛛今日推出 GS8 GT 全场景旗舰桌面音箱，提供白色、黑色、青色、粉色四款配色，12 月 9 日 20:00 开售，售价 399 元，首发直降 20 元、领取平台优惠再减 40 元， 到手价 339 元 。 IT之家从官方介绍获悉，该音箱采用电竞级 C-Media 声学方案，配备硬件级独立声卡方案，支持 3.5mm 耳机输出；音效为 7.1 环绕声场音效，...",
       "matched_keywords": [
-        "磁吸"
+        "音箱",
+        "桌面音箱"
       ],
-      "info_brief": "从一只手机壳看东南亚3C消费：Shopee卖家如何找到品类机会。",
-      "opportunity_insight": "合规门槛提升将加速行业出清，已获认证的品牌有望抢占份额真空。",
-      "procurement_insight": "认证合规成消费决策核心因素，详情页应强化国标/3C资质曝光，淘汰非标低质SKU。"
+      "info_brief": "狼蛛 GS8 GT 歌词字幕音箱发布：10.1 英寸显示屏、六喇叭发声单元，到手价 339 元。",
+      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
+      "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
     }
   ]
 }
