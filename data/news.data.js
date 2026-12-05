@@ -1,46 +1,100 @@
 /* Auto-loaded by index.html so the page works under file:// without a server. */
 window.__NEWS_DATA__ = {
-  "generated_at": "2026-12-04 12:02:25",
-  "total": 16,
+  "generated_at": "2026-12-05 05:06:57",
+  "total": 14,
   "source_count": 9,
   "items": [
     {
-      "title": "聚焦 AI 与机器人等领域：我国新增 16 个国家先进制造业集群，上海、深广韶 AI 集群在列",
-      "url": "https://www.ithome.com/1/037/122.htm",
+      "title": "《GTA 6》开发档案入藏法国国家图书馆",
+      "url": "https://www.ithome.com/1/037/380.htm",
       "source": "IT之家",
       "sources": [
         "IT之家"
       ],
-      "publish_date": "2026-12-04",
+      "publish_date": "2026-12-05",
       "category": "媒体新闻",
-      "category_id": "cnc",
-      "summary": "IT之家 12 月 4 日消息，工业和信息化部今日公布 2026 年国家先进制造业集群名单，上海人工智能集群、深广韶人工智能集群、杭甬人工智能集群等 16 个集群位列其中。 此次公布的名单覆盖多个前沿与关键制造领域。其中，人工智能领域包含上海、深广韶（IT之家注：即深圳、广州、韶关）、杭甬集群；机器人领域包含杭甬绍台、宁苏常锡、深莞佛集群。 智能网联新能源汽车领域包含芜合安宣、成渝地区集群；...",
+      "category_id": "ai-nas",
+      "summary": "IT之家 12 月 5 日消息，《巴黎圣母院》作者维克多 · 雨果、荒诞派作家阿尔贝 · 加缪和《GTA 6》开发商 Rockstar，原本看起来毫无关联。而在 R 星向法国国家图书馆捐赠一批此前从未公开的《GTA 6》开发档案后，三者有了交集。 据法国《巴黎人报》报道，R 星捐赠了一块存有《GTA 6》开发档案的硬盘，内容包括工作室内部文件、草图以及记录游戏创作过程的其他资料，均是此前从未...",
       "matched_keywords": [
-        "制造业"
+        "硬盘"
       ],
-      "info_brief": "聚焦 AI 与机器人等领域：我国新增 16 个国家先进制造业集群，上海、深广韶 AI 集群在列。",
-      "opportunity_insight": "智能化升级驱动品类结构变化，具备AI/IoT能力的SKU将吃到结构性红利。",
-      "procurement_insight": "智能化保险柜需求持续升温，建议增加指纹/智能锁SKU占比，匹配中高端家庭客群。"
+      "info_brief": "《GTA 6》开发档案入藏法国国家图书馆。",
+      "opportunity_insight": "关注该品牌在该品类的后续动态，评估其对价格带与流量节奏的边际影响。",
+      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
     },
     {
-      "title": "12999 元：联想来酷斗战者战 7000P 锐龙版 2026 笔记本开售，搭锐龙 8940HX、RTX 5070",
-      "url": "https://www.ithome.com/1/037/236.htm",
+      "title": "目标本地运行 1000 亿参数模型，高通正为手机 / 平板酝酿专用 AI 协处理器",
+      "url": "https://www.ithome.com/1/037/356.htm",
       "source": "IT之家",
       "sources": [
         "IT之家"
       ],
-      "publish_date": "2026-12-04",
+      "publish_date": "2026-12-05",
       "category": "媒体新闻",
       "category_id": "ai-pc",
-      "summary": "IT之家 12 月 4 日消息，联想来酷斗战者今日宣布，斗战者战 7000P 锐龙版 2026 笔记本开售， 售价 12999 元 ，国补到手价 11499 元。 这款笔记本电脑搭载 AMD 锐龙 9 8940HX 移动处理器，采用 5nm 工艺制程，拥有 16 大核 32 线程全大核架构，性能释放约 120W；配备英伟达 RTX 5070 笔记本电脑 GPU，搭载 8GB 128bit G...",
+      "summary": "IT之家 12 月 5 日消息，科技媒体 Android Headline 昨日（12 月 4 日）发布博文，报道称高通有望在明年 3 月召开的世界移动通信大会（MWC 2027）上，面向手机和平板电脑推出专用 AI 协处理器。 IT之家援引博文介绍，在瑞银全球科技与人工智能大会上，高通首席执行官克里斯蒂亚诺 · 阿蒙（Cristiano Amon）表示，公司希望到 2028 年， 手机可在...",
       "matched_keywords": [
-        "笔记本",
-        "电脑",
+        "处理器",
+        "电脑"
+      ],
+      "info_brief": "目标本地运行 1000 亿参数模型，高通正为手机 / 平板酝酿专用 AI 协处理器。",
+      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
+      "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
+    },
+    {
+      "title": "曝英特尔 Nova Lake-S 单 Tile 处理器明年 2 月集中发布，覆盖 6~28 核型号",
+      "url": "https://www.ithome.com/1/037/342.htm",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "publish_date": "2026-12-05",
+      "category": "媒体新闻",
+      "category_id": "ai-pc",
+      "summary": "IT之家 12 月 5 日消息，消息源 @jaykihn0 昨日（12 月 4 日）在 X 平台发布推文， 爆料称英特尔有望将于 2027 年 2 月集中发布单 Tile 桌面处理器 Nova Lake-S，覆盖 6 核至 28 核型号。 发布节奏方面，不同于此前分批发布的传闻，@jaykihn0 表示英特尔会集中发布全系单 Tile 桌面处理器 Nova Lake-S，且发布日期不会选择明...",
+      "matched_keywords": [
         "处理器"
       ],
-      "info_brief": "12999 元：联想来酷斗战者战 7000P 锐龙版 2026 笔记本开售，搭锐龙 8940HX、RTX 5070。",
-      "opportunity_insight": "政策补贴窗口打开，补贴合规SKU将获得流量倾斜，建议优先上架补贴目录商品。",
-      "procurement_insight": "认证合规成消费决策核心因素，详情页应强化国标/3C资质曝光，淘汰非标低质SKU。"
+      "info_brief": "曝英特尔 Nova Lake-S 单 Tile 处理器明年 2 月集中发布，覆盖 6~28 核型号。",
+      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
+      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
+    },
+    {
+      "title": "马斯克确认将为特斯拉引入车载投屏功能，暂不为汽车推出独立 App 应用商店",
+      "url": "https://www.ithome.com/1/037/349.htm",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "publish_date": "2026-12-05",
+      "category": "媒体新闻",
+      "category_id": "ai-pc",
+      "summary": "IT之家 12 月 5 日消息，特斯拉 CEO 埃隆 · 马斯克在当地时间周四举行的 2026 年年度股东大会上承诺，公司将推进特斯拉汽车集成车载投屏功能，用户后续能够轻松地把笔记本电脑或手机屏幕投射到汽车中控屏幕上。 事实上，早在一年前就有消息称特斯拉可能最终妥协，为旗下车型提供苹果 CarPlay 支持。根据此前披露的信息，特斯拉原生 CarPlay 可能会采用窗口化应用的形式运行，与特...",
+      "matched_keywords": [
+        "笔记本",
+        "电脑"
+      ],
+      "info_brief": "马斯克确认将为特斯拉引入车载投屏功能，暂不为汽车推出独立 App 应用商店。",
+      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
+      "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
+    },
+    {
+      "title": "每天不到一块给 AI 钱单独开个工位，终于不用和它抢鼠标了",
+      "url": "https://www.ifanr.com/1698821?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "sources": [
+        "爱范儿"
+      ],
+      "publish_date": "2026-12-05",
+      "category": "媒体新闻",
+      "category_id": "ai-pc",
+      "summary": "给每个人都配一台「云端真电脑」，国内最像Muse的居然是中国电信的Agent #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "matched_keywords": [
+        "电脑"
+      ],
+      "info_brief": "每天不到一块给 AI 钱单独开个工位，终于不用和它抢鼠标了。",
+      "opportunity_insight": "关注该品牌在该品类的后续动态，评估其对价格带与流量节奏的边际影响。",
+      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
     },
     {
       "title": "即梦上线全新桌面客户端，提供一站式 AI 创作体验",
@@ -61,42 +115,6 @@ window.__NEWS_DATA__ = {
       "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
     },
     {
-      "title": "两颗新星相遇之地：华擎展示幻影电竞 Z990 Nova WiFi 主板",
-      "url": "https://www.ithome.com/1/037/232.htm",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "publish_date": "2026-12-04",
-      "category": "媒体新闻",
-      "category_id": "ai-pc",
-      "summary": "IT之家 12 月 4 日消息，Intel（英特尔）将于明年推出第 4 代酷睿 Ultra \"Nova Lake\" 处理器，而华擎 (ASRock) 的主板产品线中正好有 Phantom Gaming Nova 这一等级。 果不其然， 华擎今日以幻影电竞 Z990 Nova WiFi 启动了其英特尔 Z990 主板产品线的预热 。该型号延续了家族式美术风格，配备 2L-ILM 双杠杆固定结构...",
-      "matched_keywords": [
-        "处理器"
-      ],
-      "info_brief": "两颗新星相遇之地：华擎展示幻影电竞 Z990 Nova WiFi 主板。",
-      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
-      "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
-    },
-    {
-      "title": "传三星 Galaxy S27 系列智能手机 2027 年 2 月发布，希腊市场起价 1149 欧元",
-      "url": "https://www.ithome.com/1/037/072.htm",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "publish_date": "2026-12-04",
-      "category": "媒体新闻",
-      "category_id": "ai-pc",
-      "summary": "IT之家 12 月 4 日消息，希腊媒体 Techmaniacs 当地时间 3 日报道称， 三星电子将于 2027 年 2 月发布 Galaxy S27 系列智能手机 ，开售时间则是同月下旬。 对于希腊市场，Galaxy S27 Ultra 将搭载高通骁龙 8 Elite Extreme Gen 6 处理器，起始配置售价为 1,650 欧元 （IT之家注：现汇率约合 11,908 元人民币）...",
-      "matched_keywords": [
-        "处理器"
-      ],
-      "info_brief": "传三星 Galaxy S27 系列智能手机 2027 年 2 月发布，希腊市场起价 1149 欧元。",
-      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
-      "procurement_insight": "智能化保险柜需求持续升温，建议增加指纹/智能锁SKU占比，匹配中高端家庭客群。"
-    },
-    {
       "title": "AMD launches new Ryzen 8000 APUs for the AM5 socket",
       "url": "https://www.tomshardware.com/pc-components/cpus/amd-launches-new-ryzen-8000-apus-for-the-am5-socket-ryzen-7-8695g-includes-eight-zen-4-cores-radeon-780m-igpu-and-npu",
       "source": "Tom's Hardware",
@@ -115,45 +133,44 @@ window.__NEWS_DATA__ = {
       "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
     },
     {
-      "title": "传三星 Galaxy S27 系列智能手机 2027 年 2 月发布，希腊市场起价 1149 欧元",
-      "url": "https://www.ithome.com/1/037/072.htm",
+      "title": "目标本地运行 1000 亿参数模型，高通正为手机 / 平板酝酿专用 AI 协处理器",
+      "url": "https://www.ithome.com/1/037/356.htm",
       "source": "IT之家",
       "sources": [
         "IT之家"
       ],
-      "publish_date": "2026-12-04",
+      "publish_date": "2026-12-05",
       "category": "媒体新闻",
       "category_id": "ai-phone",
-      "summary": "IT之家 12 月 4 日消息，希腊媒体 Techmaniacs 当地时间 3 日报道称， 三星电子将于 2027 年 2 月发布 Galaxy S27 系列智能手机 ，开售时间则是同月下旬。 对于希腊市场，Galaxy S27 Ultra 将搭载高通骁龙 8 Elite Extreme Gen 6 处理器，起始配置售价为 1,650 欧元 （IT之家注：现汇率约合 11,908 元人民币）...",
-      "matched_keywords": [
-        "手机",
-        "智能手机"
-      ],
-      "info_brief": "传三星 Galaxy S27 系列智能手机 2027 年 2 月发布，希腊市场起价 1149 欧元。",
-      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
-      "procurement_insight": "智能化保险柜需求持续升温，建议增加指纹/智能锁SKU占比，匹配中高端家庭客群。"
-    },
-    {
-      "title": "消息称 iQOO Z12 Turbo 手机“年后见”，搭载风扇散热",
-      "url": "https://www.ithome.com/1/037/084.htm",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "publish_date": "2026-12-04",
-      "category": "媒体新闻",
-      "category_id": "ai-phone",
-      "summary": "IT之家 12 月 4 日消息，博主 @数码闲聊站 今日爆料，iQOO Z12 Turbo 手机“年后见”，这也是 Z 系列首个上风扇散热的性能机，核心体验相当 Turbo。 目前尚不清楚该机的具体规格。IT之家注意到， iQOO 于 1 月 15 日发布了 iQOO Z11 Turbo 手机 ，售价 2699 元起，首销期立减后售 2399 元起，国补到手价 2039.15 元起。 ▲ i...",
+      "summary": "IT之家 12 月 5 日消息，科技媒体 Android Headline 昨日（12 月 4 日）发布博文，报道称高通有望在明年 3 月召开的世界移动通信大会（MWC 2027）上，面向手机和平板电脑推出专用 AI 协处理器。 IT之家援引博文介绍，在瑞银全球科技与人工智能大会上，高通首席执行官克里斯蒂亚诺 · 阿蒙（Cristiano Amon）表示，公司希望到 2028 年， 手机可在...",
       "matched_keywords": [
         "手机"
       ],
-      "info_brief": "消息称 iQOO Z12 Turbo 手机“年后见”，搭载风扇散热。",
+      "info_brief": "目标本地运行 1000 亿参数模型，高通正为手机 / 平板酝酿专用 AI 协处理器。",
+      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
+      "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
+    },
+    {
+      "title": "告别 Pixel 独占：谷歌向小米 18 Pro 系列、OPPO Find X10 系列等手机开放“轻触分享”",
+      "url": "https://www.ithome.com/1/037/337.htm",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "publish_date": "2026-12-05",
+      "category": "媒体新闻",
+      "category_id": "ai-phone",
+      "summary": "IT之家 12 月 5 日消息，科技媒体 Android Central 昨日（12 月 4 日）发布博文，报道称在 12 月推送的 Android Drop 功能更新中，谷歌进一步推广“轻触分享”（Tap to Share）功能，告别 Pixel 手机独占，扩展到小米 17、小米 18 Pro 系列， OPPO Find X10 系列以及摩托罗拉 Signature 27 手机。 该媒体称...",
+      "matched_keywords": [
+        "手机"
+      ],
+      "info_brief": "告别 Pixel 独占：谷歌向小米 18 Pro 系列、OPPO Find X10 系列等手机开放“轻触分享”。",
       "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
       "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
     },
     {
-      "title": "vivo S70 系列手机官宣 12 月 14 日发布：田曦薇代言，提供闪光人像专业套装",
-      "url": "https://www.ithome.com/1/037/071.htm",
+      "title": "iQOO 16s 手机首秀“矢量”设计语言：流光背板主打钛金属质感",
+      "url": "https://www.ithome.com/1/037/332.htm",
       "source": "IT之家",
       "sources": [
         "IT之家"
@@ -161,11 +178,11 @@ window.__NEWS_DATA__ = {
       "publish_date": "2026-12-04",
       "category": "媒体新闻",
       "category_id": "ai-phone",
-      "summary": "IT之家 12 月 4 日消息，vivo 今日官宣 S70 系列手机定档 12 月 14 日 19:00 发布，官方海报显示，新机由田曦薇担任 S70 系列美学大使，提供闪光人像专业套装（需单独购买）。 据IT之家此前报道， vivo S70 系列手机已在各大电商平台开启预约 ， 分为 vivo S70、S70 旗舰版两款机型 。消息称 vivo S70 系列将提供专门的「闪光人像专业套装」...",
+      "summary": "IT之家 12 月 5 日消息，科技媒体 smartprix 昨日（12 月 4 日）发布博文， 报道称 iQOO 16s 手机将引入名为“Vector”（矢量）的全新设计语言，关键词是精准、细节与独特性。 根据曝光的渲染图，iQOO 16s 手机采用浅银色机身，背部布满几何图案，摄像头模组位于左上角。 工艺方面，iQOO 16s 手机为了提升耐用性， 背板采用一整块冷雕玻璃，历经 33 道...",
       "matched_keywords": [
         "手机"
       ],
-      "info_brief": "vivo S70 系列手机官宣 12 月 14 日发布：田曦薇代言，提供闪光人像专业套装。",
+      "info_brief": "iQOO 16s 手机首秀“矢量”设计语言：流光背板主打钛金属质感。",
       "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
       "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
     },
@@ -188,115 +205,58 @@ window.__NEWS_DATA__ = {
       "procurement_insight": "智能化保险柜需求持续升温，建议增加指纹/智能锁SKU占比，匹配中高端家庭客群。"
     },
     {
-      "title": "两颗新星相遇之地：华擎展示幻影电竞 Z990 Nova WiFi 主板",
-      "url": "https://www.ithome.com/1/037/232.htm",
+      "title": "马斯克确认将为特斯拉引入车载投屏功能，暂不为汽车推出独立 App 应用商店",
+      "url": "https://www.ithome.com/1/037/349.htm",
       "source": "IT之家",
       "sources": [
         "IT之家"
       ],
-      "publish_date": "2026-12-04",
+      "publish_date": "2026-12-05",
       "category": "媒体新闻",
-      "category_id": "gaming-peripherals",
-      "summary": "IT之家 12 月 4 日消息，Intel（英特尔）将于明年推出第 4 代酷睿 Ultra \"Nova Lake\" 处理器，而华擎 (ASRock) 的主板产品线中正好有 Phantom Gaming Nova 这一等级。 果不其然， 华擎今日以幻影电竞 Z990 Nova WiFi 启动了其英特尔 Z990 主板产品线的预热 。该型号延续了家族式美术风格，配备 2L-ILM 双杠杆固定结构...",
+      "category_id": "ai-phone",
+      "summary": "IT之家 12 月 5 日消息，特斯拉 CEO 埃隆 · 马斯克在当地时间周四举行的 2026 年年度股东大会上承诺，公司将推进特斯拉汽车集成车载投屏功能，用户后续能够轻松地把笔记本电脑或手机屏幕投射到汽车中控屏幕上。 事实上，早在一年前就有消息称特斯拉可能最终妥协，为旗下车型提供苹果 CarPlay 支持。根据此前披露的信息，特斯拉原生 CarPlay 可能会采用窗口化应用的形式运行，与特...",
       "matched_keywords": [
-        "电竞"
+        "手机"
       ],
-      "info_brief": "两颗新星相遇之地：华擎展示幻影电竞 Z990 Nova WiFi 主板。",
+      "info_brief": "马斯克确认将为特斯拉引入车载投屏功能，暂不为汽车推出独立 App 应用商店。",
       "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
       "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
     },
     {
-      "title": "米哈游推出《崩坏：星穹铁道》砂金 · 戏浪机械 / 磁轴键盘，758 元",
-      "url": "https://www.ithome.com/1/037/242.htm",
+      "title": "苹果联合 LG 为 Apple Home Collection 新增三款智能家居配件：含智能温控器、泛光灯摄像头等",
+      "url": "https://www.ithome.com/1/037/329.htm",
       "source": "IT之家",
       "sources": [
         "IT之家"
       ],
       "publish_date": "2026-12-04",
       "category": "媒体新闻",
-      "category_id": "gaming-peripherals",
-      "summary": "IT之家 12 月 4 日消息，米哈游新上架了一款《崩坏：星穹铁道》砂金 · 戏浪主题的游戏键盘，提供两种机械轴和闪钻磁轴可选，价格显示为 758 元，12 月 9 日开售。 天猫 【米哈游 / 崩坏：星穹铁道】砂金 · 戏浪机械键盘 miHoYo 758 元 直达链接 《崩坏：星穹铁道》砂金 · 戏浪机械键盘采用 83 键布局，提供白玉轴 / 轻玉轴版本可选，键盘尺寸 350×144×43...",
+      "category_id": "surveillance",
+      "summary": "IT之家 12 月 5 日消息，苹果今年 10 月宣布推出 Apple Home Collection 智能家居配件系列，该系列由苹果联合 LG 和施耐德电气共同开发，旨在为用户提供经过筛选和整合的智能家居产品，如今又有三款新品正式上架。 具体来看，这三款 LG 智能家居配件分别为智能温控器、泛光灯摄像头和温度传感器。其中，LG 智能温控器售价 199.95 美元 （IT之家注：现汇率约合 ...",
       "matched_keywords": [
-        "机械键盘"
+        "摄像头"
       ],
-      "info_brief": "米哈游推出《崩坏：星穹铁道》砂金 · 戏浪机械 / 磁轴键盘，758 元。",
+      "info_brief": "苹果联合 LG 为 Apple Home Collection 新增三款智能家居配件：含智能温控器、泛光灯摄像头等。",
       "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
       "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
     },
     {
-      "title": "迈从 K99 V3 旗舰客制化键盘新增“桃啵啵”“芋啵啵”配色，首发 359 元",
-      "url": "https://www.ithome.com/1/037/115.htm",
+      "title": "iQOO 16s 手机首秀“矢量”设计语言：流光背板主打钛金属质感",
+      "url": "https://www.ithome.com/1/037/332.htm",
       "source": "IT之家",
       "sources": [
         "IT之家"
       ],
       "publish_date": "2026-12-04",
       "category": "媒体新闻",
-      "category_id": "gaming-peripherals",
-      "summary": "IT之家 12 月 4 日消息，迈从 K99 V3 全场景旗舰客制化键盘「桃啵啵」&「芋啵啵」双新色今日登场，12 月 5 日 0:00 全平台开售，日常价 399 元，首发到手价 359 元。 迈从去年 12 月推出了客制化机械键盘 K99 V3，其采用 98 键配列，轴体为琉光冰淇淋轴，采用 Gasket 结构，支持三模连接（IT之家注：Type-C 有线 / 2.4G / 蓝牙）。这款...",
+      "category_id": "surveillance",
+      "summary": "IT之家 12 月 5 日消息，科技媒体 smartprix 昨日（12 月 4 日）发布博文， 报道称 iQOO 16s 手机将引入名为“Vector”（矢量）的全新设计语言，关键词是精准、细节与独特性。 根据曝光的渲染图，iQOO 16s 手机采用浅银色机身，背部布满几何图案，摄像头模组位于左上角。 工艺方面，iQOO 16s 手机为了提升耐用性， 背板采用一整块冷雕玻璃，历经 33 道...",
       "matched_keywords": [
-        "机械键盘"
+        "摄像头"
       ],
-      "info_brief": "迈从 K99 V3 旗舰客制化键盘新增“桃啵啵”“芋啵啵”配色，首发 359 元。",
+      "info_brief": "iQOO 16s 手机首秀“矢量”设计语言：流光背板主打钛金属质感。",
       "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
-      "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
-    },
-    {
-      "title": "狼蛛 GS8 GT 歌词字幕音箱发布：10.1 英寸显示屏、六喇叭发声单元，到手价 339 元",
-      "url": "https://www.ithome.com/1/037/101.htm",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "publish_date": "2026-12-04",
-      "category": "媒体新闻",
-      "category_id": "gaming-peripherals",
-      "summary": "IT之家 12 月 4 日消息，狼蛛今日推出 GS8 GT 全场景旗舰桌面音箱，提供白色、黑色、青色、粉色四款配色，12 月 9 日 20:00 开售，售价 399 元，首发直降 20 元、领取平台优惠再减 40 元， 到手价 339 元 。 IT之家从官方介绍获悉，该音箱采用电竞级 C-Media 声学方案，配备硬件级独立声卡方案，支持 3.5mm 耳机输出；音效为 7.1 环绕声场音效，...",
-      "matched_keywords": [
-        "电竞"
-      ],
-      "info_brief": "狼蛛 GS8 GT 歌词字幕音箱发布：10.1 英寸显示屏、六喇叭发声单元，到手价 339 元。",
-      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
-      "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
-    },
-    {
-      "title": "华为全新手表系列首销新纪录：消息称 WATCH Air 首销半日破 3 万台",
-      "url": "https://www.ithome.com/1/037/126.htm",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "publish_date": "2026-12-04",
-      "category": "媒体新闻",
-      "category_id": "smart-watch",
-      "summary": "IT之家 12 月 4 日消息，华为旗下超薄智能手表华为 WATCH Air 今天 10:08 正式发售，售价 2499 元起（国补后 2124.2 元起）。 博主 @数码闲聊站 透露，华为超薄表卖爆了！ WATCH Air 首销半日破 3 万台 ，创华为全新手表系列的首销新纪录： 数据截至 14:00， 3 万台是华为手表新系列中首销成绩最猛的一款 ，同时也是华为手表全新系列开局最强的一次...",
-      "matched_keywords": [
-        "手表",
-        "智能手表",
-        "华为手表"
-      ],
-      "info_brief": "华为全新手表系列首销新纪录：消息称 WATCH Air 首销半日破 3 万台。",
-      "opportunity_insight": "智能化升级驱动品类结构变化，具备AI/IoT能力的SKU将吃到结构性红利。",
-      "procurement_insight": "智能化保险柜需求持续升温，建议增加指纹/智能锁SKU占比，匹配中高端家庭客群。"
-    },
-    {
-      "title": "狼蛛 GS8 GT 歌词字幕音箱发布：10.1 英寸显示屏、六喇叭发声单元，到手价 339 元",
-      "url": "https://www.ithome.com/1/037/101.htm",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "publish_date": "2026-12-04",
-      "category": "媒体新闻",
-      "category_id": "speaker",
-      "summary": "IT之家 12 月 4 日消息，狼蛛今日推出 GS8 GT 全场景旗舰桌面音箱，提供白色、黑色、青色、粉色四款配色，12 月 9 日 20:00 开售，售价 399 元，首发直降 20 元、领取平台优惠再减 40 元， 到手价 339 元 。 IT之家从官方介绍获悉，该音箱采用电竞级 C-Media 声学方案，配备硬件级独立声卡方案，支持 3.5mm 耳机输出；音效为 7.1 环绕声场音效，...",
-      "matched_keywords": [
-        "音箱",
-        "桌面音箱"
-      ],
-      "info_brief": "狼蛛 GS8 GT 歌词字幕音箱发布：10.1 英寸显示屏、六喇叭发声单元，到手价 339 元。",
-      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
-      "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
+      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
     }
   ]
 };
