@@ -1,9 +1,27 @@
 /* Auto-loaded by index.html so the page works under file:// without a server. */
 window.__NEWS_DATA__ = {
-  "generated_at": "2026-12-08 09:03:32",
-  "total": 21,
+  "generated_at": "2026-12-09 08:28:24",
+  "total": 23,
   "source_count": 9,
   "items": [
+    {
+      "title": "能装下约 1.2 万部 1080P 电影：AI 找出新配方，单块硬盘有望飙到 60TB 级",
+      "url": "https://www.ithome.com/1/039/167.htm",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "publish_date": "2026-12-09",
+      "category": "媒体新闻",
+      "category_id": "ai-nas",
+      "summary": "IT之家 12 月 9 日消息，科技媒体 Tom's Hardware 于 12 月 7 日发布博文，报道称日本国立材料科学研究所（NIMS）的研究人员利用机器学习， 从 480 种可能的工艺组合中，筛选出适用于 60TB 级大容量硬盘的磁性介质制备方案。 相关成果已发表于《npj Computational Materials》期刊。如果按照十进制计算，60TB 约为 6 万 GB。每张 ...",
+      "matched_keywords": [
+        "硬盘"
+      ],
+      "info_brief": "能装下约 1.2 万部 1080P 电影：AI 找出新配方，单块硬盘有望飙到 60TB 级。",
+      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
+      "procurement_insight": "认证合规成消费决策核心因素，详情页应强化国标/3C资质曝光，淘汰非标低质SKU。"
+    },
     {
       "title": "NASA's Roman telescope opens its eyes to an infinitude of galactic wonders",
       "url": "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/",
@@ -41,22 +59,22 @@ window.__NEWS_DATA__ = {
       "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
     },
     {
-      "title": "The first images from the Nancy Grace Roman Space Telescope are incredible",
-      "url": "https://www.engadget.com/2338864/the-first-images-from-the-nancy-grace-roman-space-telescope-are-incredible/",
-      "source": "Engadget",
+      "title": "担忧偷拍风险，澳大利亚人口第一大州禁止在公立学校使用智能眼镜",
+      "url": "https://www.ithome.com/1/039/151.htm",
+      "source": "IT之家",
       "sources": [
-        "Engadget"
+        "IT之家"
       ],
-      "publish_date": "2026-12-08",
+      "publish_date": "2026-12-09",
       "category": "媒体新闻",
-      "category_id": "ai-nas",
-      "summary": "NASA originally said that there likely wouldn't be images to share until 2027, so today's release is a welcome surprise.",
+      "category_id": "ai-glasses",
+      "summary": "IT之家 12 月 9 日消息，据路透社报道，澳大利亚人口最多的州新南威尔士州当地时间周三宣布，将在公立学校禁止使用智能眼镜，称这项技术具有“隐蔽性”，会对教职工和学生构成风险。 此前，西澳大利亚州和维多利亚州也采取了类似措施。人们越来越担心，这些设备可被用于在未经他人同意的情况下进行秘密录音和拍照。 IT之家注意到，这项针对悉尼所在州的禁令将从 2027 学年开始实施。若基于医疗或残疾原因...",
       "matched_keywords": [
-        "NAS"
+        "智能眼镜"
       ],
-      "info_brief": "The first images from the Nancy Grace Roman Space Telescope are incredible。",
-      "opportunity_insight": "关注该品牌在该品类的后续动态，评估其对价格带与流量节奏的边际影响。",
-      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
+      "info_brief": "担忧偷拍风险，澳大利亚人口第一大州禁止在公立学校使用智能眼镜。",
+      "opportunity_insight": "智能化升级驱动品类结构变化，具备AI/IoT能力的SKU将吃到结构性红利。",
+      "procurement_insight": "智能化保险柜需求持续升温，建议增加指纹/智能锁SKU占比，匹配中高端家庭客群。"
     },
     {
       "title": "雷鸟创新完成数亿元 C 轮融资，全球出货量破 100 万台",
@@ -77,22 +95,78 @@ window.__NEWS_DATA__ = {
       "procurement_insight": "智能化保险柜需求持续升温，建议增加指纹/智能锁SKU占比，匹配中高端家庭客群。"
     },
     {
-      "title": "任天堂为 Nintendo Music 音乐 App 推出 2026 年度回顾，用户可将自己最常收听的十大歌曲保存为歌单",
-      "url": "https://www.ithome.com/1/038/560.htm",
-      "source": "IT之家",
+      "title": "Intel Core Ultra 9 4950K shows off its large NPU in Geekbench AI leak",
+      "url": "https://www.tomshardware.com/pc-components/cpus/intel-core-ultra-9-4950k-shows-off-its-large-npu-in-geekbench-ai-leak-28-core-nova-lake-cpu-surfaces-in-benchmark-rankings-ahead-of-release",
+      "source": "Tom's Hardware",
       "sources": [
-        "IT之家"
+        "Tom's Hardware"
       ],
       "publish_date": "2026-12-08",
       "category": "媒体新闻",
       "category_id": "ai-pc",
-      "summary": "IT之家 12 月 8 日消息，任天堂今日推出“Nintendo Music 2026 年度回顾”，玩家可以查看自己今年在 Nintendo Music App 中的累计收听时长、播放次数最多的曲目及歌单，还能将播放次数排名前 10 的歌曲直接保存为歌单。 本次年度回顾支持通过手机、平板电脑或电脑查看，开放时间截至北京时间 2027 年 1 月 7 日 8:59。统计范围为 2026 年 1...",
+      "summary": "Intel's upcoming Core Ultra 9 4950K from the Nova Lake family has popped up on Geekbench, showing an NPU that's multiple times faster than Arrow Lake.",
+      "matched_keywords": [
+        "NPU"
+      ],
+      "info_brief": "Intel Core Ultra 9 4950K shows off its large NPU in Geekbench AI leak。",
+      "opportunity_insight": "关注该品牌在该品类的后续动态，评估其对价格带与流量节奏的边际影响。",
+      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
+    },
+    {
+      "title": "微软高管：不该让企业为了 Win11 流畅而被迫买高配电脑",
+      "url": "https://www.ithome.com/1/039/131.htm",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "publish_date": "2026-12-09",
+      "category": "媒体新闻",
+      "category_id": "ai-pc",
+      "summary": "IT之家 12 月 9 日消息，在 11 月召开的 Ignite 专场活动中，微软高管公开回应表示， 不该让企业为 Windows 11 流畅体验被迫升级硬件。 本次专场活动由罗宾 · 塞勒（Robin Seiler）和伊恩 · 勒格罗（Ian LeGrow）主持，其中塞勒负责收集企业客户反馈，而勒格罗是 Core OS 企业副总裁，他的团队负责内核、驱动程序、内存管理等 Windows 底...",
       "matched_keywords": [
         "电脑"
       ],
-      "info_brief": "任天堂为 Nintendo Music 音乐 App 推出 2026 年度回顾，用户可将自己最常收听的十大歌曲保存为歌单。",
-      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
-      "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
+      "info_brief": "微软高管：不该让企业为了 Win11 流畅而被迫买高配电脑。",
+      "opportunity_insight": "关注该品牌在该品类的后续动态，评估其对价格带与流量节奏的边际影响。",
+      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
+    },
+    {
+      "title": "Raspberry Pi 5 系列即将支持“挂起到 RAM”：介于开机和待机之间，可快速恢复",
+      "url": "https://www.ithome.com/1/039/182.htm",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "publish_date": "2026-12-09",
+      "category": "媒体新闻",
+      "category_id": "ai-pc",
+      "summary": "IT之家 12 月 9 日消息，Raspberry Pi（树莓派）官方当地时间 7 日宣布面向 Raspberry Pi 5 / Compute Module 5 / 500 / 500+ 提供预览版的“挂起到 RAM”功能。 “挂起到 RAM”是一种介于开机和待机之间的状态， 在降低系统空闲运行功耗的同时能快速恢复工作 ，已被笔记本电脑等大量设备应用。 在这一模式下，内核会使所有驱动程序静...",
+      "matched_keywords": [
+        "笔记本",
+        "电脑"
+      ],
+      "info_brief": "Raspberry Pi 5 系列即将支持“挂起到 RAM”：介于开机和待机之间，可快速恢复。",
+      "opportunity_insight": "关注该品牌在该品类的后续动态，评估其对价格带与流量节奏的边际影响。",
+      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
+    },
+    {
+      "title": "英特尔酷睿 Ultra 9 4950K 早期 CPU 跑分曝光：单核已超越 285K",
+      "url": "https://www.ithome.com/1/039/166.htm",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "publish_date": "2026-12-09",
+      "category": "媒体新闻",
+      "category_id": "ai-pc",
+      "summary": "IT之家 12 月 9 日消息，英特尔酷睿 Ultra 9 4950K 的早期跑分数据陆续曝光。继 NPU AI 跑分之后，Geekbench CPU 跑分也已经被挖出。 这款旗舰处理器采用 Nova Lake-S 架构、拥有 28 颗物理核心，在 Geekbench 4 中单核得分为 11557 分，多核得分为 98889 分；在 Geekbench 5 中，单核得分为 2643 分，多核...",
+      "matched_keywords": [
+        "处理器",
+        "NPU"
+      ],
+      "info_brief": "英特尔酷睿 Ultra 9 4950K 早期 CPU 跑分曝光：单核已超越 285K。",
+      "opportunity_insight": "关注该品牌在该品类的后续动态，评估其对价格带与流量节奏的边际影响。",
+      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
     },
     {
       "title": "Dev revamps 45-year-old DOS and Windows 3.1 with drivers that support modern audio, disks, and USB",
@@ -113,113 +187,40 @@ window.__NEWS_DATA__ = {
       "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
     },
     {
-      "title": "每天不到一块给 AI 钱单独开个工位，终于不用和它抢鼠标了",
-      "url": "https://www.ifanr.com/1698821?utm_source=rss&utm_medium=rss&utm_campaign",
-      "source": "爱范儿",
+      "title": "vivo S70 系列手机人像套装官宣上线，支持「4K 闪光原相机」创作拍摄",
+      "url": "https://www.ithome.com/1/039/155.htm",
+      "source": "IT之家",
       "sources": [
-        "爱范儿"
+        "IT之家"
       ],
-      "publish_date": "2026-12-05",
+      "publish_date": "2026-12-09",
       "category": "媒体新闻",
-      "category_id": "ai-pc",
-      "summary": "给每个人都配一台「云端真电脑」，国内最像Muse的居然是中国电信的Agent #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "category_id": "ai-phone",
+      "summary": "IT之家 12 月 9 日消息， vivo 官方今日官宣 S70 系列手机的人像套装上线 ，宣称“告别暗光出片困扰，开启「4K 闪光原相机」的创作拍摄自由”（图中所展示的机型为 vivo S70 旗舰版）。 据介绍， 人像套装内配备「氙气闪柔小方灯」 ，支持放大氛围感。 据IT之家此前报道，vivo S70 系列手机将于 12 月 14 日 19:00 发布，新机三款配色外观已公布，包括：雪...",
       "matched_keywords": [
-        "电脑"
+        "手机"
       ],
-      "info_brief": "每天不到一块给 AI 钱单独开个工位，终于不用和它抢鼠标了。",
-      "opportunity_insight": "关注该品牌在该品类的后续动态，评估其对价格带与流量节奏的边际影响。",
+      "info_brief": "vivo S70 系列手机人像套装官宣上线，支持「4K 闪光原相机」创作拍摄。",
+      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
       "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
     },
     {
-      "title": "Commodore 复古翻盖智能手机 Callback 8020 发货：屏蔽浏览器与社交媒体，399 美元起",
-      "url": "https://www.ithome.com/1/038/547.htm",
+      "title": "Mophie 推出 iPhone 18 Pro 系列手机壳 Juice Pack Extreme，自带 3,800 mAh 电池",
+      "url": "https://www.ithome.com/1/039/189.htm",
       "source": "IT之家",
       "sources": [
         "IT之家"
       ],
-      "publish_date": "2026-12-08",
+      "publish_date": "2026-12-09",
       "category": "媒体新闻",
       "category_id": "ai-phone",
-      "summary": "IT之家 12 月 8 日消息，Commodore 现已启动 Callback 8020 智能手机的发货。这一机型采用复古的内外双屏翻盖设计， 运行 Linux 发行版 Sailfish OS ， 屏蔽浏览器与社交媒体 ，定价 399 美元 （IT之家注：现汇率约合 2,665 元人民币） 起。 IT之家了解到，Callback 8020 基于联发科技曦力 (Helio) G81 芯片，支持...",
-      "matched_keywords": [
-        "手机",
-        "智能手机"
-      ],
-      "info_brief": "Commodore 复古翻盖智能手机 Callback 8020 发货：屏蔽浏览器与社交媒体，399 美元起。",
-      "opportunity_insight": "智能化升级驱动品类结构变化，具备AI/IoT能力的SKU将吃到结构性红利。",
-      "procurement_insight": "智能化保险柜需求持续升温，建议增加指纹/智能锁SKU占比，匹配中高端家庭客群。"
-    },
-    {
-      "title": "曝质询黄仁勋的23名参议员，19人接受了Anthropic政治献金；特斯拉与SpaceX正式终止合并谈判；小米卢伟冰：手机价格还会继续上涨",
-      "url": "https://www.leiphone.com/category/zaobao/UMOQp71RNqnBNVxe.html",
-      "source": "雷峰网",
-      "sources": [
-        "雷峰网"
-      ],
-      "publish_date": "2026-12-08",
-      "category": "媒体新闻",
-      "category_id": "ai-phone",
-      "summary": "要闻提示 1.质询黄仁勋的23名参议员，19人接受了Anthropic政治献金！有人收了156万元 2.小米卢伟冰：内存涨价远未结束，手机价格还会继续上涨 3.上一轮最高涨超500元！大疆 12 月中下旬或迎来第二波涨价，涉运动相机和无人机 4.MiniMax 开源 MFlashKV：用国产 SSD 将 KV Cache 成本降低约 99%，已适配华为昇腾 950DT 5.张朝阳谈 AI 短...",
+      "summary": "IT之家 12 月 9 日消息，配件厂商 Mophie 现已推出 Juice Pack Extreme 电池保护壳，专为苹果 iPhone 18 Pro 和 iPhone 18 Pro Max 设计， 售价 99.95 美元 （IT之家注：现汇率约合 668.2 元人民币） 。 据介绍，这款保护壳采用整体式外壳，顶部加入柔性结构，方便用户拆装。内置 3800mAh 电池，可为 iPhone ...",
       "matched_keywords": [
         "手机"
       ],
-      "info_brief": "曝质询黄仁勋的23名参议员，19人接受了Anthropic政治献金；特斯拉与SpaceX正式终止合并谈判；小米卢伟冰：手机价格还会继续上涨。",
-      "opportunity_insight": "价格竞争加剧，关注头部品牌促销节奏，适时调整引流款与利润款组合。",
-      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
-    },
-    {
-      "title": "阶跃终端 STEPX Neo 手机官宣支持微信 A2A 能力，支持一句话发消息、打电话",
-      "url": "https://www.ithome.com/1/038/695.htm",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "publish_date": "2026-12-08",
-      "category": "媒体新闻",
-      "category_id": "ai-phone",
-      "summary": "IT之家 12 月 8 日消息，阶跃终端今日宣布， 旗下 STEPX Neo 手机正式支持微信 A2A 能力 。 经用户授权并确认后， 个人智能体阶跃 Amoo 可实现一句话向微信联系人发送消息、发起语音或视频通话 ，为 STEPX Neo 智能体手机用户带来更加丰富与便捷的社交沟通体验。 据IT之家此前报道，今年 10 月，阶跃终端首款大模型原生智能体手机 STEPX Neo 先行版 正式...",
-      "matched_keywords": [
-        "手机"
-      ],
-      "info_brief": "阶跃终端 STEPX Neo 手机官宣支持微信 A2A 能力，支持一句话发消息、打电话。",
-      "opportunity_insight": "智能化升级驱动品类结构变化，具备AI/IoT能力的SKU将吃到结构性红利。",
-      "procurement_insight": "智能化保险柜需求持续升温，建议增加指纹/智能锁SKU占比，匹配中高端家庭客群。"
-    },
-    {
-      "title": "极简手机 Light Phone 上线 Tool Library 应用商店功能，目前已收录 40 余款开源工具",
-      "url": "https://www.ithome.com/1/038/567.htm",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "publish_date": "2026-12-08",
-      "category": "媒体新闻",
-      "category_id": "ai-phone",
-      "summary": "IT之家 12 月 8 日消息，制造商 Light 宣布为旗下极简手机 Light Phone 上线 Tool Library 应用商店功能，该商店目前收录了 40 余款基于 LightOS 开发的开源工具。 据介绍，Tool Library 提供的工具种类相当丰富，包括网络电台、有声读物、待办事项清单，以及国际象棋等益智游戏。此外，用户还可以通过相关工具查询航班信息、为吉他调音、添加电子通...",
-      "matched_keywords": [
-        "手机"
-      ],
-      "info_brief": "极简手机 Light Phone 上线 Tool Library 应用商店功能，目前已收录 40 余款开源工具。",
-      "opportunity_insight": "出海动向值得关注，跨境业务可借势品牌外溢效应同步推广国内中高端线。",
-      "procurement_insight": "出海动向值得关注，跨境业务可借势品牌外溢效应同步推广国内中高端线。"
-    },
-    {
-      "title": "消息称某厂 6.57 英寸 18:9 微阔屏手机已开案，预计为华为 Mate 系列新机",
-      "url": "https://www.ithome.com/1/038/562.htm",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "publish_date": "2026-12-08",
-      "category": "媒体新闻",
-      "category_id": "ai-phone",
-      "summary": "IT之家 12 月 8 日消息，微博博主 @数码闲聊站 今日发文称，某厂 6.57 英寸 18:9 微阔屏手机已开案，开屏进度同 6.17 英寸，疑似是系列新机的高低配。 后续有用户在评论区表示：“之前说过的阔新形态就是微阔屏吗？后面还会有四曲面的阔屏吗”，博主回复称：“嗯，好像有厂商在看微曲的阔…”；另一名用户则询问道：“标准版和 Pro 准备更换成微阔了？”，博主回应称：“嗯，全面阔。”...",
-      "matched_keywords": [
-        "手机"
-      ],
-      "info_brief": "消息称某厂 6.57 英寸 18:9 微阔屏手机已开案，预计为华为 Mate 系列新机。",
-      "opportunity_insight": "合规门槛提升将加速行业出清，已获认证的品牌有望抢占份额真空。",
-      "procurement_insight": "认证合规成消费决策核心因素，详情页应强化国标/3C资质曝光，淘汰非标低质SKU。"
+      "info_brief": "Mophie 推出 iPhone 18 Pro 系列手机壳 Juice Pack Extreme，自带 3,800 mAh 电池。",
+      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
+      "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
     },
     {
       "title": "早报｜特斯拉与SpaceX终止合并谈判/卢伟冰：手机还会继续涨价/高德为iPhone Duo推出分屏导航",
@@ -258,6 +259,79 @@ window.__NEWS_DATA__ = {
       "procurement_insight": "认证合规成消费决策核心因素，详情页应强化国标/3C资质曝光，淘汰非标低质SKU。"
     },
     {
+      "title": "送对象怕选错？华为OSTA星芒 O1 Pro把心意和实用都占了",
+      "url": "https://www.leiphone.com/category/industrynews/5L1kSwCdJlyL2IwP.html",
+      "source": "雷峰网",
+      "sources": [
+        "雷峰网"
+      ],
+      "publish_date": "2026-12-09",
+      "category": "媒体新闻",
+      "category_id": "ai-phone",
+      "summary": "双12年终大促已经到来，很多朋友想要给心爱的TA一款新机。然而，在这个不缺好手机的时代，难的是传递“你最特别”的爱意，很多机型都少了一点“专属感”。而作为华为首款鸿蒙AI手机，华为OSTA星芒 O1 Pro既有阔直板形态和系统级AI带来的差异化体验，限时直降叠加国补后到手价仅需4K多，是一个非常不错的选择。 给另一半送礼的本质，是向对方传递“你在我心中独一无二”的情感。星芒阔直板拥有独特的阔...",
+      "matched_keywords": [
+        "AI手机",
+        "手机"
+      ],
+      "info_brief": "送对象怕选错？华为OSTA星芒 O1 Pro把心意和实用都占了。",
+      "opportunity_insight": "政策补贴窗口打开，补贴合规SKU将获得流量倾斜，建议优先上架补贴目录商品。",
+      "procurement_insight": "大促节点临近，建议提前锁定品牌坑位、配置满减券组合并备好低价引流款。"
+    },
+    {
+      "title": "雷军晒小米 18 标准版徕卡 2 亿大底潜望长焦镜头模组，称长焦影像迎来史诗级加强",
+      "url": "https://www.ithome.com/1/039/174.htm",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "publish_date": "2026-12-09",
+      "category": "媒体新闻",
+      "category_id": "ai-phone",
+      "summary": "IT之家 12 月 9 日消息，小米创办人、董事长兼 CEO 雷军今日晒出了小米 18 标准版的徕卡 2 亿大底潜望长焦镜头模组实拍图， 并与前代 15 和 14 机型的长焦镜头进行了对比 。 雷军表示，小米旗舰手机标准版，影像能力大升级。 小米 18 的长焦影像迎来史诗级加强 ，搭载徕卡 2 亿超大底潜望长焦， 1/1.56″ 超大底 ，拥有 Pro 级影像实力。 参考IT之家今日早些时候...",
+      "matched_keywords": [
+        "手机"
+      ],
+      "info_brief": "雷军晒小米 18 标准版徕卡 2 亿大底潜望长焦镜头模组，称长焦影像迎来史诗级加强。",
+      "opportunity_insight": "合规门槛提升将加速行业出清，已获认证的品牌有望抢占份额真空。",
+      "procurement_insight": "认证合规成消费决策核心因素，详情页应强化国标/3C资质曝光，淘汰非标低质SKU。"
+    },
+    {
+      "title": "安卓秒变Steam掌机！教你把PC游戏放进口袋",
+      "url": "https://www.ifanr.com/1699851?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "sources": [
+        "爱范儿"
+      ],
+      "publish_date": "2026-12-09",
+      "category": "媒体新闻",
+      "category_id": "ai-phone",
+      "summary": "最近，开源项目 DroidDeck 在 GitHub 上火了。它基于 Valve 的兼容层，让安卓手机和平板在本地直接运行 Steam 游戏。我们用 iQOO Neo12 和 iQOO Pad Pro 8.8\"，试了试 PC 游戏，在安卓设备上，到底体验如何。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "matched_keywords": [
+        "手机"
+      ],
+      "info_brief": "安卓秒变Steam掌机！教你把PC游戏放进口袋。",
+      "opportunity_insight": "关注该品牌在该品类的后续动态，评估其对价格带与流量节奏的边际影响。",
+      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
+    },
+    {
+      "title": "影石终于想明白了，自拍屏该怎么做",
+      "url": "https://www.ifanr.com/1699662?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "sources": [
+        "爱范儿"
+      ],
+      "publish_date": "2026-12-08",
+      "category": "媒体新闻",
+      "category_id": "ai-phone",
+      "summary": "影石巧妙地把自拍屏、自拍杆、补光灯、手机支架和遥控器折叠在了一起。即便不拍照，它也能充当手机支架和磁吸卡包。既然用户愿意为自拍多带一件装备出门，那就尽可能用这一件装备，满足她们一整天的拍摄需求。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "matched_keywords": [
+        "手机"
+      ],
+      "info_brief": "影石终于想明白了，自拍屏该怎么做。",
+      "opportunity_insight": "关注该品牌在该品类的后续动态，评估其对价格带与流量节奏的边际影响。",
+      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
+    },
+    {
       "title": "STEPX Neo 升级支持微信 A2A 能力：一句话让个人智能体给微信联系人发消息、打电话",
       "url": "https://www.leiphone.com/category/industrynews/KbgPqacP88IniAfN.html",
       "source": "雷峰网",
@@ -276,113 +350,77 @@ window.__NEWS_DATA__ = {
       "procurement_insight": "智能化保险柜需求持续升温，建议增加指纹/智能锁SKU占比，匹配中高端家庭客群。"
     },
     {
-      "title": "卢伟冰公布小米 18 新一代「超级像素」屏幕实机效果，多场景峰值亮度 4000nits",
-      "url": "https://www.ithome.com/1/038/680.htm",
-      "source": "IT之家",
+      "title": "Which Android smart watch is the closest counterpart to the Apple Watch Series 12?",
+      "url": "https://www.engadget.com/2335604/which-android-smartwatch-equivalent-to-apple-watch-series-12/",
+      "source": "Engadget",
       "sources": [
-        "IT之家"
+        "Engadget"
       ],
       "publish_date": "2026-12-08",
       "category": "媒体新闻",
-      "category_id": "ai-phone",
-      "summary": "IT之家 12 月 8 日消息，今天（8 日）上午， 小米手机官微发文披露了小米 18 标准版手机的主要参数信息 。预热海报显示，小米 18 标准版将搭载新一代「超级像素」屏幕。 小米集团合伙人 / 总裁、手机部总裁、小米品牌总经理卢伟冰今日晒出了小米 18「超级像素」屏的实机效果。他表示，这块屏幕采用先进 M11 发光体系， 多场景峰值亮度可达 4000nits 。 据IT之家昨日报道， ...",
+      "category_id": "smart-watch",
+      "summary": "The Pixel Watch 5 matches Apple's $399 watch on price, size and storage.",
       "matched_keywords": [
-        "手机"
+        "Apple Watch"
       ],
-      "info_brief": "卢伟冰公布小米 18 新一代「超级像素」屏幕实机效果，多场景峰值亮度 4000nits。",
-      "opportunity_insight": "合规门槛提升将加速行业出清，已获认证的品牌有望抢占份额真空。",
-      "procurement_insight": "认证合规成消费决策核心因素，详情页应强化国标/3C资质曝光，淘汰非标低质SKU。"
-    },
-    {
-      "title": "卢伟冰谈小米 18 定价：网友猜的 4999 元起，我们确实做不到",
-      "url": "https://www.ithome.com/1/038/634.htm",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "publish_date": "2026-12-08",
-      "category": "媒体新闻",
-      "category_id": "ai-phone",
-      "summary": "IT之家 12 月 8 日消息，小米集团合伙人 / 总裁、手机部总裁、小米品牌总经理卢伟冰今日在微博发文，谈到小米 18 手机的定价、开售时间等问题。 卢伟冰表示，从目前行业趋势来看，明年内存等成本还会涨，所以觉得有需要就可以买新机，不必一直等。小米 18 将在 12 月 10 日发布后立刻开售。 谈到该机的定价策略时卢伟冰表示，目前行业内基本所有 2nm 旗舰机，补贴前的最低售价都是 56...",
-      "matched_keywords": [
-        "手机"
-      ],
-      "info_brief": "卢伟冰谈小米 18 定价：网友猜的 4999 元起，我们确实做不到。",
-      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
+      "info_brief": "Which Android smart watch is the closest counterpart to the Apple Watch Series 12?。",
+      "opportunity_insight": "关注该品牌在该品类的后续动态，评估其对价格带与流量节奏的边际影响。",
       "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
     },
     {
-      "title": "任天堂为 Nintendo Music 音乐 App 推出 2026 年度回顾，用户可将自己最常收听的十大歌曲保存为歌单",
-      "url": "https://www.ithome.com/1/038/560.htm",
+      "title": "华为张炜：早在 2023 年，华为就实现了基于智能穿戴的糖尿病风险评估研究",
+      "url": "https://www.ithome.com/1/039/168.htm",
       "source": "IT之家",
       "sources": [
         "IT之家"
       ],
-      "publish_date": "2026-12-08",
+      "publish_date": "2026-12-09",
       "category": "媒体新闻",
-      "category_id": "ai-phone",
-      "summary": "IT之家 12 月 8 日消息，任天堂今日推出“Nintendo Music 2026 年度回顾”，玩家可以查看自己今年在 Nintendo Music App 中的累计收听时长、播放次数最多的曲目及歌单，还能将播放次数排名前 10 的歌曲直接保存为歌单。 本次年度回顾支持通过手机、平板电脑或电脑查看，开放时间截至北京时间 2027 年 1 月 7 日 8:59。统计范围为 2026 年 1...",
+      "category_id": "smart-watch",
+      "summary": "IT之家 12 月 9 日现场消息，在今天的华为运动健康创新技术沟通会上，华为终端 BG 智能穿戴与运动健康产品线总裁张炜登台发表讲话。 张炜在技术沟通会现场披露， 早在 2023 年，华为就实现了基于智能穿戴的糖尿病风险评估研究 ，超过 170 万人参与此项研究，20 多万人通过华为手表早筛高血糖风险。 他指出，今年，华为进一步将研究成果和技术积累转化为产品能力， 推出首款医疗级动态血糖监...",
       "matched_keywords": [
-        "手机"
+        "华为手表",
+        "手表"
       ],
-      "info_brief": "任天堂为 Nintendo Music 音乐 App 推出 2026 年度回顾，用户可将自己最常收听的十大歌曲保存为歌单。",
+      "info_brief": "华为张炜：早在 2023 年，华为就实现了基于智能穿戴的糖尿病风险评估研究。",
       "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
       "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
     },
     {
-      "title": "十铨推出 AMD EXPO ULL 内存模组，支持 6000MT/s CL28-36-76 规格",
-      "url": "https://www.ithome.com/1/038/607.htm",
+      "title": "美团：“扣总收入 0.25%”在美团并不存在，也不存在因配送超时扣减骑手收入的情况",
+      "url": "https://www.ithome.com/1/039/239.htm",
       "source": "IT之家",
       "sources": [
         "IT之家"
       ],
-      "publish_date": "2026-12-08",
+      "publish_date": "2026-12-09",
       "category": "媒体新闻",
-      "category_id": "gaming-peripherals",
-      "summary": "IT之家 12 月 8 日消息，十铨 (TEAMGROUP) 旗下电竞品牌 T-FORCE 今日推出两款内存模组新品：T-FORCE DELTAα RGB ULL DDR5、T-FORCE VULCANα ULL DDR5。 这两款 2×16GB 套条均支持 AMD EXPO ULL 技术，在 ULL 配置文件下 可以 6000MT/s CL28-36-36-76 的参数运行 ，兼顾超低延迟...",
+      "category_id": "smart-watch",
+      "summary": "IT之家 12 月 9 日消息，12 月 8 日，一位微博博主发帖称，有骑手表示：“以前扣几块钱，我从不闯红灯，小命是安全的。现在改扣总收入 0.25%，超时多了踢出小队。” 美团官方账号“小团有话说”今日发文，称 “扣总收入 0.25%”在美团并不存在，也不存在因配送超时扣减骑手收入的情况。 官方表示，美团取消超时罚款后，不存在任何扣款和派单倾斜问题， 只调整最大接单量 ，提供安全和跑单培...",
       "matched_keywords": [
-        "电竞"
+        "手表"
       ],
-      "info_brief": "十铨推出 AMD EXPO ULL 内存模组，支持 6000MT/s CL28-36-76 规格。",
-      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
-      "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
+      "info_brief": "美团：“扣总收入 0.25%”在美团并不存在，也不存在因配送超时扣减骑手收入的情况。",
+      "opportunity_insight": "关注该品牌在该品类的后续动态，评估其对价格带与流量节奏的边际影响。",
+      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
     },
     {
-      "title": "OpenAI 首款 AI 硬件曝光：甜甜圈造型，围绕 ChatGPT Dots 打造",
-      "url": "https://www.ithome.com/1/038/609.htm",
-      "source": "IT之家",
+      "title": "影石终于想明白了，自拍屏该怎么做",
+      "url": "https://www.ifanr.com/1699662?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
       "sources": [
-        "IT之家"
+        "爱范儿"
       ],
       "publish_date": "2026-12-08",
       "category": "媒体新闻",
-      "category_id": "speaker",
-      "summary": "IT之家 12 月 8 日消息，彭博社记者马克 · 古尔曼前天透露，OpenAI 明年将推出其首款 AI 硬件产品，这是一款围绕 ChatGPT Dots 打造的产品，设计理念与 Meta 的 Muse Charm 类似。 据介绍，这款产品可能类似智能音箱，带有动画效果，甚至拥有可活动部件。古尔曼表示，该设备的造型像是甜甜圈， 大小如同冰球一般 。 IT之家注意到，这款设备将围绕 ChatG...",
+      "category_id": "magnetic-accessories",
+      "summary": "影石巧妙地把自拍屏、自拍杆、补光灯、手机支架和遥控器折叠在了一起。即便不拍照，它也能充当手机支架和磁吸卡包。既然用户愿意为自拍多带一件装备出门，那就尽可能用这一件装备，满足她们一整天的拍摄需求。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "matched_keywords": [
-        "音箱",
-        "智能音箱"
+        "磁吸"
       ],
-      "info_brief": "OpenAI 首款 AI 硬件曝光：甜甜圈造型，围绕 ChatGPT Dots 打造。",
-      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
-      "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
-    },
-    {
-      "title": "鸿蒙智行问界新 M7 定档 12 月 15 日上市：搭载华为乾崑智驾 ADS 5，全国试驾车陆续到店",
-      "url": "https://www.ithome.com/1/038/642.htm",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "publish_date": "2026-12-08",
-      "category": "媒体新闻",
-      "category_id": "speaker",
-      "summary": "IT之家 12 月 8 日消息，问界汽车官方今日宣布， 鸿蒙智行问界新 M7 定档 12 月 15 日正式上市 ，发布会地点位于深圳。 问界汽车官方今日还宣布， 问界新 M7 试驾车陆续抵达全国 228 座城市，936 家门店 。 鸿蒙智行问界新 M7 设计细节已公开。新车拥有全新迎宾电动踏板、HUAWEI Sound 音响系统等，并延续了家族鲲鹏展翼设计。据IT之家此前报道，该车已于 11...",
-      "matched_keywords": [
-        "音响"
-      ],
-      "info_brief": "鸿蒙智行问界新 M7 定档 12 月 15 日上市：搭载华为乾崑智驾 ADS 5，全国试驾车陆续到店。",
-      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
-      "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
+      "info_brief": "影石终于想明白了，自拍屏该怎么做。",
+      "opportunity_insight": "关注该品牌在该品类的后续动态，评估其对价格带与流量节奏的边际影响。",
+      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
     }
   ]
 };
