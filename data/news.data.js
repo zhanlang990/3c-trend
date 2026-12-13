@@ -1,43 +1,25 @@
 /* Auto-loaded by index.html so the page works under file:// without a server. */
 window.__NEWS_DATA__ = {
-  "generated_at": "2026-12-12 12:54:16",
-  "total": 19,
+  "generated_at": "2026-12-13 10:43:38",
+  "total": 21,
   "source_count": 9,
   "items": [
     {
-      "title": "重塑民企渠道一年多，WPS 365在制造业跑出「新样本」",
-      "url": "https://www.leiphone.com/category/gypractice/EpkUKfdCs50abtRH.html",
-      "source": "雷峰网",
+      "title": "补贴到手价约 1439.1 元：铁威马 F2-213 两盘位 NAS 开售，RK3576 八核处理器",
+      "url": "https://www.ithome.com/1/041/191.htm",
+      "source": "IT之家",
       "sources": [
-        "雷峰网"
+        "IT之家"
       ],
-      "publish_date": "2026-12-11",
-      "category": "媒体新闻",
-      "category_id": "cnc",
-      "summary": "自金山办公 24 年开展民企渠道搭建工作起，雷峰网一直连续追踪进展。 今年上半年，雷峰网曾采访过金山办公民企渠道负责人，当时她透露，2026 年金山办公在民企渠道团队的重点突破口，锁定在离散制造业。 在离散制造业里，他们提出的策略：抓住“链主企业”，帮链主做好平台，链主再通过 WPS 365 协同给上游供应商赋能。也就是所谓的，吃透一家大厂，顺势拿下一整条供应链的客户。 这是一种以点带面的方...",
-      "matched_keywords": [
-        "制造业"
-      ],
-      "info_brief": "重塑民企渠道一年多，WPS 365在制造业跑出「新样本」。",
-      "opportunity_insight": "关注该品牌在该品类的后续动态，评估其对价格带与流量节奏的边际影响。",
-      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
-    },
-    {
-      "title": "想不起扔在哪的机械硬盘，还有大批人在狂买",
-      "url": "https://www.tmtpost.com/8238141.html",
-      "source": "钛媒体",
-      "sources": [
-        "钛媒体"
-      ],
-      "publish_date": "2026-12-12",
+      "publish_date": "2026-12-13",
       "category": "媒体新闻",
       "category_id": "ai-nas",
-      "summary": "消费设备转向固态盘，数据中心却仍在为备份、媒体素材和AI训练数据扩充大容量近线盘。2027年需求能否延续，要看长期留存数据和云厂商订单；换更大硬盘还须兼顾读写性能、系统验证与供货节奏。",
+      "summary": "IT之家 12 月 13 日消息，铁威马 F2-213 两盘位 NAS 现已在京东开售， 补贴到手价约 1439.1 元 。该产品采用八核处理器，最高可扩容至 64TB。 据介绍，该产品具备两个 SATA 盘位，总容量可达 64TB，可存储 1500 万张高清照片或 2 万部电影。搭载 RK3576 八核心 SoC，拥有 6TOPS NPU，配备 2.5G 网络接口。 同时，该产品提供本地 ...",
       "matched_keywords": [
-        "硬盘"
+        "NAS"
       ],
-      "info_brief": "想不起扔在哪的机械硬盘，还有大批人在狂买。",
-      "opportunity_insight": "关注该品牌在该品类的后续动态，评估其对价格带与流量节奏的边际影响。",
+      "info_brief": "补贴到手价约 1439.1 元：铁威马 F2-213 两盘位 NAS 开售，RK3576 八核处理器。",
+      "opportunity_insight": "政策补贴窗口打开，补贴合规SKU将获得流量倾斜，建议优先上架补贴目录商品。",
       "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
     },
     {
@@ -77,170 +59,223 @@ window.__NEWS_DATA__ = {
       "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
     },
     {
-      "title": "曝高通 SM8A75 改用笔记本电脑式封装：取消内存与处理器堆叠，主板空间压力骤增",
-      "url": "https://www.ithome.com/1/040/954.htm",
+      "title": "补贴到手价约 1439.1 元：铁威马 F2-213 两盘位 NAS 开售，RK3576 八核处理器",
+      "url": "https://www.ithome.com/1/041/191.htm",
       "source": "IT之家",
       "sources": [
         "IT之家"
       ],
-      "publish_date": "2026-12-12",
+      "publish_date": "2026-12-13",
       "category": "媒体新闻",
       "category_id": "ai-pc",
-      "summary": "IT之家 12 月 12 日消息，据科技媒体 Notebookcheck 今日报道，高通第七代骁龙 8 超级至尊版（Snapdragon 8 Elite Extreme Gen 7）芯片（SM8A75）将不再采用智能手机沿用多年的 PoP 堆叠封装，而是将采用类似笔记本电脑处理器的封装方案。 简单来说，高通第七代骁龙 8 超级至尊版平台不会再把运行内存堆叠在处理器上方进行封装，而是将内存作为...",
+      "summary": "IT之家 12 月 13 日消息，铁威马 F2-213 两盘位 NAS 现已在京东开售， 补贴到手价约 1439.1 元 。该产品采用八核处理器，最高可扩容至 64TB。 据介绍，该产品具备两个 SATA 盘位，总容量可达 64TB，可存储 1500 万张高清照片或 2 万部电影。搭载 RK3576 八核心 SoC，拥有 6TOPS NPU，配备 2.5G 网络接口。 同时，该产品提供本地 ...",
       "matched_keywords": [
-        "笔记本",
-        "电脑",
+        "处理器",
+        "NPU"
+      ],
+      "info_brief": "补贴到手价约 1439.1 元：铁威马 F2-213 两盘位 NAS 开售，RK3576 八核处理器。",
+      "opportunity_insight": "政策补贴窗口打开，补贴合规SKU将获得流量倾斜，建议优先上架补贴目录商品。",
+      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
+    },
+    {
+      "title": "等等党2027也下不去手买手机电脑了",
+      "url": "https://www.tmtpost.com/8238730.html",
+      "source": "钛媒体",
+      "sources": [
+        "钛媒体"
+      ],
+      "publish_date": "2026-12-13",
+      "category": "媒体新闻",
+      "category_id": "ai-pc",
+      "summary": "存储成本推高手机和电脑价格，2027年部分零件或会回落，但整机未必回到旧价；等价格的消费者，还要面对配置、供货与换机成本。",
+      "matched_keywords": [
+        "电脑"
+      ],
+      "info_brief": "等等党2027也下不去手买手机电脑了。",
+      "opportunity_insight": "价格竞争加剧，关注头部品牌促销节奏，适时调整引流款与利润款组合。",
+      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
+    },
+    {
+      "title": "AMD 新增 6 款锐龙 PRO 8000 系列 Refresh 处理器，技嘉、华擎主板已支持",
+      "url": "https://www.ithome.com/1/041/129.htm",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "publish_date": "2026-12-13",
+      "category": "媒体新闻",
+      "category_id": "ai-pc",
+      "summary": "IT之家 12 月 13 日消息，AMD 本月 11 日正式发布了 13 款锐龙 & 锐龙 PRO 8000 处理器，这些型号均采用 \"8x95\" 的命名格式，包括此前报道过的 7 款消费级产品 和这次正式得到确认的 6 款商用级产品。 IT之家注意到，华擎 (ASRock) 在其一份支持文件中 将这 13 款处理器统称为 Ryzen 8000G/F Refresh ，并通过包含 AGESA...",
+      "matched_keywords": [
         "处理器"
       ],
-      "info_brief": "曝高通 SM8A75 改用笔记本电脑式封装：取消内存与处理器堆叠，主板空间压力骤增。",
-      "opportunity_insight": "智能化升级驱动品类结构变化，具备AI/IoT能力的SKU将吃到结构性红利。",
-      "procurement_insight": "智能化保险柜需求持续升温，建议增加指纹/智能锁SKU占比，匹配中高端家庭客群。"
+      "info_brief": "AMD 新增 6 款锐龙 PRO 8000 系列 Refresh 处理器，技嘉、华擎主板已支持。",
+      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
+      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
     },
     {
-      "title": "消息称华为鸿蒙电脑侧载能力已开放",
-      "url": "https://www.ithome.com/1/041/010.htm",
+      "title": "美副总统万斯：课堂平板应像香烟一样管控，公立学校须限制学生屏幕时长",
+      "url": "https://www.ithome.com/1/041/189.htm",
       "source": "IT之家",
       "sources": [
         "IT之家"
       ],
-      "publish_date": "2026-12-12",
+      "publish_date": "2026-12-13",
       "category": "媒体新闻",
       "category_id": "ai-pc",
-      "summary": "IT之家 12 月 12 日消息，据博主 @Adak封狼居胥 分享， 鸿蒙电脑侧载能力已开放 。 鸿蒙电脑已升级至 HarmonyOS 7.0.0.130 SP9 及以上版本，同时确保应用市场 App 版本已升级至最新版本后，在系统设置 > 隐私和安全 > 高级 > 打开“允许来自非应用市场的应用”开关 ， 便可使用应用包本地安装能力 。 博主称，目前仅支持安装在开发者联盟完成认证并使用 D...",
-      "matched_keywords": [
-        "电脑"
-      ],
-      "info_brief": "消息称华为鸿蒙电脑侧载能力已开放。",
-      "opportunity_insight": "合规门槛提升将加速行业出清，已获认证的品牌有望抢占份额真空。",
-      "procurement_insight": "认证合规成消费决策核心因素，详情页应强化国标/3C资质曝光，淘汰非标低质SKU。"
-    },
-    {
-      "title": "微星 27 英寸 2K 白色显示器 MAG 274QRDW27 发售：275/360/500Hz 三模切换，售 1199 元",
-      "url": "https://www.ithome.com/1/041/021.htm",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "publish_date": "2026-12-12",
-      "category": "媒体新闻",
-      "category_id": "ai-pc",
-      "summary": "IT之家 12 月 12 日消息，微星 MAG 274QRDW27 显示器已于本月初开售，定价为 1199 元。 京东 微星（MSI）27 英寸 2K 游戏电竞显示器 MAG 274QRDW27 0.5ms 快速液晶 IPS 护眼技术 电竞小金刚 笔记本外接电脑显示屏幕 三模白刃 2K275Hz 1199 元 直达链接 该显示器采用 27 英寸 Rapid IPS 快速液晶面板，具备 256...",
+      "summary": "IT之家 12 月 13 日消息，据《华尔街日报》12 月 12 日报道，美国副总统 JD・万斯批评全美中小学课堂普及谷歌 Chromebook 笔记本与平板电脑，主张公立学校系统像禁烟一样管控学生屏幕使用时长。 万斯在采访中表示，在某种程度上，对待课堂里的平板应当和对待课堂里的香烟一样。他同时担忧，公立学校与条件更好的私立学校在课堂设备使用上 正在形成经济差距 。 本月早些时候，万斯在阿拉...",
       "matched_keywords": [
         "笔记本",
         "电脑"
       ],
-      "info_brief": "微星 27 英寸 2K 白色显示器 MAG 274QRDW27 发售：275/360/500Hz 三模切换，售 1199 元。",
+      "info_brief": "美副总统万斯：课堂平板应像香烟一样管控，公立学校须限制学生屏幕时长。",
       "opportunity_insight": "关注该品牌在该品类的后续动态，评估其对价格带与流量节奏的边际影响。",
       "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
     },
     {
-      "title": "519 元中兴 F50 Pro 焕新版 CPE 发售：双频 WiFi 6，支持插卡",
-      "url": "https://www.ithome.com/1/040/971.htm",
+      "title": "“羽量级”轻薄：戴尔 Alienware TGA 2026 预热游戏本新品",
+      "url": "https://www.ithome.com/1/041/158.htm",
       "source": "IT之家",
       "sources": [
         "IT之家"
       ],
-      "publish_date": "2026-12-12",
+      "publish_date": "2026-12-13",
       "category": "媒体新闻",
       "category_id": "ai-pc",
-      "summary": "IT之家 12 月 12 日消息，中兴本周新推出了 F50 Pro 的焕新版，现已在京东开售，定价为 519 元。 京东 中兴（ZTE）F50 Pro 焕新版 5G 随身移动 wifi 可插卡无线网卡便携式热点 5g 路由器笔记本电脑通用流量 519 元 直达链接 中兴 F50 Pro 焕新版大小接近便利贴，重量仅 56g，通过国家 3C 认证可带上飞机。 核心配置上，该机支持新一代 5G ...",
+      "summary": "IT之家 12 月 13 日消息，Dell（戴尔）Alienware（外星人）在 TGA 2026 颁奖典礼释出 超便携游戏笔记本电脑 预告。这款产品延续了标志性的 AW30 设计语言，拥有流线型纤薄轮廓，更多详情将于 2027 年 1 月公布。 Alienware 当前的游戏本产品矩阵相对传统，主要为较大、较厚的机型，新产品线将为用户提供更为丰富的选择。 IT之家注意到，Alienware...",
       "matched_keywords": [
         "笔记本",
         "电脑"
       ],
-      "info_brief": "519 元中兴 F50 Pro 焕新版 CPE 发售：双频 WiFi 6，支持插卡。",
+      "info_brief": "“羽量级”轻薄：戴尔 Alienware TGA 2026 预热游戏本新品。",
       "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
       "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
     },
     {
-      "title": "惠普发布 Z2 Mini G3a 迷你工作站：最高搭载 AMD 锐龙 AI Max+ PRO 495、192GB 内存",
-      "url": "https://www.ithome.com/1/041/033.htm",
+      "title": "大我 Bigme 推出 4G 通话阅读器 B6 Pro 黑白墨水屏版：6 英寸、300PPI，1999 元",
+      "url": "https://www.ithome.com/1/041/221.htm",
       "source": "IT之家",
       "sources": [
         "IT之家"
       ],
-      "publish_date": "2026-12-12",
+      "publish_date": "2026-12-13",
       "category": "媒体新闻",
       "category_id": "ai-pc",
-      "summary": "IT之家 12 月 12 日消息，惠普本周新推出了一款 Z2 Mini G3a 迷你工作站，采用 AMD 锐龙 AI Max PRO 400 系列处理器平台，最高可选锐龙 AI Max+ PRO 495 处理器，并提供最高 192GB LPDDR5X 统一内存，面向专业 3D 设计、渲染以及本地 AI 模型运行等工作负载。 这款新机预计将于 2027 年 2 月在惠普官网开售，目前官方尚未公...",
+      "summary": "IT之家 12 月 13 日消息，大我 Bigme 此前推出了彩墨屏阅读器 B6 Pro，本周官方又推出了黑白墨水屏版本， 售价 1999 元 。 新版 B6 Pro 搭载 6 英寸 300PPI 黑白墨水屏，支持 36 级冷暖双色温前光调节；搭载 天玑 1080 处理器，配备 8GB 内存 + 256GB 存储；屏幕刷新率最高可达 75 帧 / 秒，提供默认、杂志、漫画、视频 4 种全局刷...",
       "matched_keywords": [
         "处理器"
       ],
-      "info_brief": "惠普发布 Z2 Mini G3a 迷你工作站：最高搭载 AMD 锐龙 AI Max+ PRO 495、192GB 内存。",
+      "info_brief": "大我 Bigme 推出 4G 通话阅读器 B6 Pro 黑白墨水屏版：6 英寸、300PPI，1999 元。",
       "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
       "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
     },
     {
-      "title": "音乐生成模型 ACE Music v1 Flash 开源：可在 8GB 显存硬件上运行，最长 10 分钟",
-      "url": "https://www.ithome.com/1/040/982.htm",
+      "title": "传音推出 itel VistaTab 32 平板：11 英寸 2.5K 屏幕、联发科 Helio G200 芯片",
+      "url": "https://www.ithome.com/1/041/179.htm",
       "source": "IT之家",
       "sources": [
         "IT之家"
       ],
-      "publish_date": "2026-12-12",
+      "publish_date": "2026-12-13",
       "category": "媒体新闻",
       "category_id": "ai-pc",
-      "summary": "IT之家 12 月 12 日消息，ACE Music 宣布开源音乐生成模型 ACE Music v1 Flash。 该模型是 ACE Music v1 专为本地推理训练 的版本，以 Qwen3.5 2B 为基础，将其改造成循环 Transformer，能在本地电脑上以快于播放的速度流式生成整首歌曲。 根据描述和可选的歌词，生成最长 10 分钟的 48 kHz 立体声歌曲，支持 30 种语言演...",
+      "summary": "IT之家 12 月 13 日消息，传音现已在印尼市场推出 itel VistaTab 32 平板电脑。新机采用联发科 Helio G200 芯片，配备 6GB 内存， 起售价为 329.9 万印尼盾（IT之家注：现汇率合人民币 1197.00 元） 。 据介绍，该平板配备一块 11 英寸屏幕，分辨率为 2560 × 1600，峰值亮度 450nits，对比度 1500:1，屏占比达到 86%...",
       "matched_keywords": [
         "电脑"
       ],
-      "info_brief": "音乐生成模型 ACE Music v1 Flash 开源：可在 8GB 显存硬件上运行，最长 10 分钟。",
-      "opportunity_insight": "关注该品牌在该品类的后续动态，评估其对价格带与流量节奏的边际影响。",
-      "procurement_insight": "认证合规成消费决策核心因素，详情页应强化国标/3C资质曝光，淘汰非标低质SKU。"
+      "info_brief": "传音推出 itel VistaTab 32 平板：11 英寸 2.5K 屏幕、联发科 Helio G200 芯片。",
+      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
+      "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
     },
     {
-      "title": "消息称有厂商考虑推出四曲面阔直板手机，兼顾曲面手感 + 阔屏视野",
-      "url": "https://www.ithome.com/1/041/029.htm",
+      "title": "全日空遭疑似网络攻击后暂停网上会员服务，航班运营未受影响",
+      "url": "https://www.ithome.com/1/041/167.htm",
       "source": "IT之家",
       "sources": [
         "IT之家"
       ],
-      "publish_date": "2026-12-12",
+      "publish_date": "2026-12-13",
+      "category": "媒体新闻",
+      "category_id": "ai-pc",
+      "summary": "IT之家 12 月 13 日消息，日本全日空航空公司（All Nippon Airways Co.）当地时间周日表示，在检测到有人试图非法入侵其电脑系统后，公司已暂停包括在线预订在内的会员服务，但航班运营未受影响。 IT之家注意到，该公司呼吁 ANA 里程俱乐部（ANA Mileage Club）的会员在进行预订或使用其他服务时，不要使用会员信息登录。 全日空表示，乘客可以通过输入姓名和预订...",
+      "matched_keywords": [
+        "电脑"
+      ],
+      "info_brief": "全日空遭疑似网络攻击后暂停网上会员服务，航班运营未受影响。",
+      "opportunity_insight": "关注该品牌在该品类的后续动态，评估其对价格带与流量节奏的边际影响。",
+      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
+    },
+    {
+      "title": "等等党2027也下不去手买手机电脑了",
+      "url": "https://www.tmtpost.com/8238730.html",
+      "source": "钛媒体",
+      "sources": [
+        "钛媒体"
+      ],
+      "publish_date": "2026-12-13",
       "category": "媒体新闻",
       "category_id": "ai-phone",
-      "summary": "IT之家 12 月 12 日消息，博主 @数码闲聊站 今日爆料，有手机厂商在考虑推出四曲面阔直板手机，兼顾曲面手感 + 阔屏视野，缺点是不好贴膜。 IT之家注意到，此前爆料显示京东方 / 华星 / 天马 / 维信诺等面板厂商都在积极送测阔直板，不仅是华为，安卓阵营的阔直板也会在明年迎来集中爆发。 爆料显示，安卓阵营的阔直板手机中，OPPO 有望率先登场，荣耀紧随其后，剩下几家进度较缓慢，目前...",
+      "summary": "存储成本推高手机和电脑价格，2027年部分零件或会回落，但整机未必回到旧价；等价格的消费者，还要面对配置、供货与换机成本。",
       "matched_keywords": [
         "手机"
       ],
-      "info_brief": "消息称有厂商考虑推出四曲面阔直板手机，兼顾曲面手感 + 阔屏视野。",
+      "info_brief": "等等党2027也下不去手买手机电脑了。",
+      "opportunity_insight": "价格竞争加剧，关注头部品牌促销节奏，适时调整引流款与利润款组合。",
+      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
+    },
+    {
+      "title": "中国信通院：2026 年 11 月国内市场手机出货量 2090.3 万部，同比下降 30.7%",
+      "url": "https://www.ithome.com/1/041/187.htm",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "publish_date": "2026-12-13",
+      "category": "媒体新闻",
+      "category_id": "ai-phone",
+      "summary": "IT之家 12 月 13 日消息，中国信通院今日公布数据，2026 年 11 月，国内市场手机出货量 2090.3 万部， 同比下降 30.7% ，其中，5G 手机 1927.0 万部，同比下降 30.2%，占同期手机出货量的 92.2%。 IT之家获悉，2026 年 1-11 月，国内市场手机出货量 2.39 亿部， 同比下降 15.2% ，其中，5G 手机 2.17 亿部，同比下降 11...",
+      "matched_keywords": [
+        "手机"
+      ],
+      "info_brief": "中国信通院：2026 年 11 月国内市场手机出货量 2090.3 万部，同比下降 30.7%。",
+      "opportunity_insight": "关注该品牌在该品类的后续动态，评估其对价格带与流量节奏的边际影响。",
+      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
+    },
+    {
+      "title": "马斯克：手动驾驶燃油车就像骑马时用翻盖手机，自动驾驶电动汽车将承担约 100% 行驶里程",
+      "url": "https://www.ithome.com/1/041/173.htm",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "publish_date": "2026-12-13",
+      "category": "媒体新闻",
+      "category_id": "ai-phone",
+      "summary": "IT之家 12 月 13 日消息，特斯拉 CEO 埃隆・马斯克今日在 X 平台回应一位博主关于 Cybercab 的帖子时表示，手动驾驶燃油车就像骑马时用翻盖手机，完全自动驾驶的电动汽车将承担 约 100% 的行驶里程 。 该博主在 X 发帖称，Cybercab 将让拥有私家车这件事显得很不划算， 无需车贷、保险、加油、找车位与维保 ，每天花在开车上的一小时将变成自由时间，安全性约为人类驾驶...",
+      "matched_keywords": [
+        "手机"
+      ],
+      "info_brief": "马斯克：手动驾驶燃油车就像骑马时用翻盖手机，自动驾驶电动汽车将承担约 100% 行驶里程。",
+      "opportunity_insight": "关注该品牌在该品类的后续动态，评估其对价格带与流量节奏的边际影响。",
+      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
+    },
+    {
+      "title": "消息称小米 18 手机 512GB 版补货中，销量“没有网上吹那么高，但确实相较于前代翻倍了”",
+      "url": "https://www.ithome.com/1/041/164.htm",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "publish_date": "2026-12-13",
+      "category": "媒体新闻",
+      "category_id": "ai-phone",
+      "summary": "IT之家 12 月 13 日消息，微博博主 @数码闲聊站 今日透露，目前小米 18 手机的 512GB 版本全渠道几乎都在补货中，好久没有见到过这种情况了。 后续有用户在评论区询问该机的销量数据，博主回应称：“只摸到了粗略的数据，没有网上吹那么高，但确实相较于前代翻倍了；但现在又陷入类似 17 Pro 系列的尴尬境况，部分版本缺货……” 据IT之家此前报道 ，小米 18 手机搭载第六代骁龙 ...",
+      "matched_keywords": [
+        "手机"
+      ],
+      "info_brief": "消息称小米 18 手机 512GB 版补货中，销量“没有网上吹那么高，但确实相较于前代翻倍了”。",
       "opportunity_insight": "品类增长信号明确，建议提前锁定头部品牌坑位与促销资源，抢占增量窗口。",
-      "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
-    },
-    {
-      "title": "男子被解雇时个人手机遭公司远程格式化，法院判决公司书面道歉并赔偿",
-      "url": "https://www.ithome.com/1/040/965.htm",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "publish_date": "2026-12-12",
-      "category": "媒体新闻",
-      "category_id": "ai-phone",
-      "summary": "IT之家 12 月 12 日消息，12 月 9 日，上海高院官方公众号发布一起个人信息权益纠纷案例。上海市黄浦区人民法院审理认定，公司在解除劳动合同会议期间远程将员工自购手机恢复出厂设置，侵害周先生个人信息权益，判决书面赔礼道歉并赔偿精神损害及维权合理开支。 周先生在某公司工作十余年，离职前担任分公司负责人。2023 年某工作日上午，公司以管理层会议名义通知其解除劳动合同。会议期间， 周先生...",
-      "matched_keywords": [
-        "手机"
-      ],
-      "info_brief": "男子被解雇时个人手机遭公司远程格式化，法院判决公司书面道歉并赔偿。",
-      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
-      "procurement_insight": "智能化保险柜需求持续升温，建议增加指纹/智能锁SKU占比，匹配中高端家庭客群。"
-    },
-    {
-      "title": "消息称有第二家头部手机厂商支持全局 165Hz 高刷，全局 185Hz 同步打磨中",
-      "url": "https://www.ithome.com/1/040/957.htm",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "publish_date": "2026-12-12",
-      "category": "媒体新闻",
-      "category_id": "ai-phone",
-      "summary": "IT之家 12 月 12 日消息，博主 @数码闲聊站 今日爆料，将有第二家头部厂商支持全局超高刷，先上全局 165Hz，全局 185Hz 同步打磨中。 据其预测，2027 年底子系旗舰会主打 240Hz 超高刷游戏 +185Hz 全局超高刷。此外，子系新旗舰还将提供极窄四等边设计。 IT之家注意到，一加 Turbo7 Pro 目前已经官宣支持全局 165Hz 超高刷，游戏支持 185Hz。一...",
-      "matched_keywords": [
-        "手机"
-      ],
-      "info_brief": "消息称有第二家头部手机厂商支持全局 165Hz 高刷，全局 185Hz 同步打磨中。",
-      "opportunity_insight": "关注该品牌在该品类的后续动态，评估其对价格带与流量节奏的边际影响。",
-      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
+      "procurement_insight": "认证合规成消费决策核心因素，详情页应强化国标/3C资质曝光，淘汰非标低质SKU。"
     },
     {
       "title": "早报｜明年全球手机出货或跌破10亿部/苹果靠MacBook Neo登顶美国PC榜/GTA6获IGN年度游戏",
@@ -279,23 +314,22 @@ window.__NEWS_DATA__ = {
       "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
     },
     {
-      "title": "曝高通 SM8A75 改用笔记本电脑式封装：取消内存与处理器堆叠，主板空间压力骤增",
-      "url": "https://www.ithome.com/1/040/954.htm",
+      "title": "消息称苹果 iPhone Duo 销量突破 57 万台，国行定价 15,999 元起",
+      "url": "https://www.ithome.com/1/041/151.htm",
       "source": "IT之家",
       "sources": [
         "IT之家"
       ],
-      "publish_date": "2026-12-12",
+      "publish_date": "2026-12-13",
       "category": "媒体新闻",
       "category_id": "ai-phone",
-      "summary": "IT之家 12 月 12 日消息，据科技媒体 Notebookcheck 今日报道，高通第七代骁龙 8 超级至尊版（Snapdragon 8 Elite Extreme Gen 7）芯片（SM8A75）将不再采用智能手机沿用多年的 PoP 堆叠封装，而是将采用类似笔记本电脑处理器的封装方案。 简单来说，高通第七代骁龙 8 超级至尊版平台不会再把运行内存堆叠在处理器上方进行封装，而是将内存作为...",
+      "summary": "IT之家 12 月 13 日消息，长期关注国内手机市场份额的数码博主 @RD观测 今日发文，曝光了苹果 iPhone Duo 折叠屏手机的最新销量数据，截至 2026 年第 48 周（11 月 23 日-11 月 29 日）约 57.07 万台。 作为参考，苹果在 2026 年秋季发布会上 发布了旗下首款折叠屏手机 iPhone Duo ，10 月 23 日正式发售，国行定价 15,999 ...",
       "matched_keywords": [
-        "手机",
-        "智能手机"
+        "手机"
       ],
-      "info_brief": "曝高通 SM8A75 改用笔记本电脑式封装：取消内存与处理器堆叠，主板空间压力骤增。",
-      "opportunity_insight": "智能化升级驱动品类结构变化，具备AI/IoT能力的SKU将吃到结构性红利。",
-      "procurement_insight": "智能化保险柜需求持续升温，建议增加指纹/智能锁SKU占比，匹配中高端家庭客群。"
+      "info_brief": "消息称苹果 iPhone Duo 销量突破 57 万台，国行定价 15,999 元起。",
+      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
+      "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
     },
     {
       "title": "工具派失灵，三元课堂兴起：AI 教育走到新的分水岭",
@@ -335,21 +369,21 @@ window.__NEWS_DATA__ = {
       "procurement_insight": "认证合规成消费决策核心因素，详情页应强化国标/3C资质曝光，淘汰非标低质SKU。"
     },
     {
-      "title": "微星 27 英寸 2K 白色显示器 MAG 274QRDW27 发售：275/360/500Hz 三模切换，售 1199 元",
-      "url": "https://www.ithome.com/1/041/021.htm",
+      "title": "三星 Galaxy Watch 9、Galaxy Watch Ultra 2 高尔夫特别版手表曝光，有望近期发布",
+      "url": "https://www.ithome.com/1/041/196.htm",
       "source": "IT之家",
       "sources": [
         "IT之家"
       ],
-      "publish_date": "2026-12-12",
+      "publish_date": "2026-12-13",
       "category": "媒体新闻",
-      "category_id": "gaming-peripherals",
-      "summary": "IT之家 12 月 12 日消息，微星 MAG 274QRDW27 显示器已于本月初开售，定价为 1199 元。 京东 微星（MSI）27 英寸 2K 游戏电竞显示器 MAG 274QRDW27 0.5ms 快速液晶 IPS 护眼技术 电竞小金刚 笔记本外接电脑显示屏幕 三模白刃 2K275Hz 1199 元 直达链接 该显示器采用 27 英寸 Rapid IPS 快速液晶面板，具备 256...",
+      "category_id": "smart-watch",
+      "summary": "IT之家 12 月 13 日消息，科技媒体 Sammobile 今日发文，报道称三星正开发 Galaxy Watch 9 Golf Edition 和 Galaxy Watch Ultra 2 Golf Edition，这两款高尔夫特别版手表有望近期发布。 IT之家从原报道获悉，这两款手表的全新表盘已经曝光，并且 Galaxy Watch Ultra 2 Golf Edition 的渲染图也...",
       "matched_keywords": [
-        "电竞"
+        "手表"
       ],
-      "info_brief": "微星 27 英寸 2K 白色显示器 MAG 274QRDW27 发售：275/360/500Hz 三模切换，售 1199 元。",
-      "opportunity_insight": "关注该品牌在该品类的后续动态，评估其对价格带与流量节奏的边际影响。",
+      "info_brief": "三星 Galaxy Watch 9、Galaxy Watch Ultra 2 高尔夫特别版手表曝光，有望近期发布。",
+      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
       "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
     }
   ]
