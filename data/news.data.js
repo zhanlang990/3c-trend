@@ -1,27 +1,9 @@
 /* Auto-loaded by index.html so the page works under file:// without a server. */
 window.__NEWS_DATA__ = {
-  "generated_at": "2026-12-13 10:43:38",
-  "total": 21,
+  "generated_at": "2026-12-14 11:28:39",
+  "total": 20,
   "source_count": 9,
   "items": [
-    {
-      "title": "补贴到手价约 1439.1 元：铁威马 F2-213 两盘位 NAS 开售，RK3576 八核处理器",
-      "url": "https://www.ithome.com/1/041/191.htm",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "publish_date": "2026-12-13",
-      "category": "媒体新闻",
-      "category_id": "ai-nas",
-      "summary": "IT之家 12 月 13 日消息，铁威马 F2-213 两盘位 NAS 现已在京东开售， 补贴到手价约 1439.1 元 。该产品采用八核处理器，最高可扩容至 64TB。 据介绍，该产品具备两个 SATA 盘位，总容量可达 64TB，可存储 1500 万张高清照片或 2 万部电影。搭载 RK3576 八核心 SoC，拥有 6TOPS NPU，配备 2.5G 网络接口。 同时，该产品提供本地 ...",
-      "matched_keywords": [
-        "NAS"
-      ],
-      "info_brief": "补贴到手价约 1439.1 元：铁威马 F2-213 两盘位 NAS 开售，RK3576 八核处理器。",
-      "opportunity_insight": "政策补贴窗口打开，补贴合规SKU将获得流量倾斜，建议优先上架补贴目录商品。",
-      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
-    },
     {
       "title": "Voyager 1 stopped communicating, so NASA tried turning it off and on again",
       "url": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/",
@@ -41,241 +23,204 @@ window.__NEWS_DATA__ = {
       "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
     },
     {
-      "title": "小米AI眼镜Pro接入蚂蚁灵影，支持虹膜支付，城市伴游覆盖全国5A景区",
-      "url": "https://www.leiphone.com/category/industrynews/RvaJVqi8h7oycfG0.html",
+      "title": "早报｜苹果明年新品曝光，智能眼镜、四曲面iPhone或将亮相/充电宝乘机新规拟收紧，仅有3C或不够/OiiOii推出视频模型「大众点评」",
+      "url": "https://www.ifanr.com/1700774?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "sources": [
+        "爱范儿"
+      ],
+      "publish_date": "2026-12-14",
+      "category": "媒体新闻",
+      "category_id": "ai-glasses",
+      "summary": "· OpenAI 公开 12 篇数学手稿，提交 abc 猜想等难题的证明 · 国家发改委将应对 AI 对就业的影响列入 2027 年工作部署 · 11 月国内手机出货量同比下滑三成 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "matched_keywords": [
+        "智能眼镜"
+      ],
+      "info_brief": "早报｜苹果明年新品曝光，智能眼镜、四曲面iPhone或将亮相/充电宝乘机新规拟收紧，仅有3C或不够/OiiOii推出视频模型「大众点评」。",
+      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
+      "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
+    },
+    {
+      "title": "奥迪A6L价格低至26万！较42万指导价降价近16万；苹果首款产品Apple-1电脑将被拍卖，由乔布斯亲笔编号；三星电子会长李在镕长女入职谷歌",
+      "url": "https://www.leiphone.com/category/zaobao/UAfKAYOoskm1ggWJ.html",
       "source": "雷峰网",
       "sources": [
         "雷峰网"
       ],
-      "publish_date": "2026-12-11",
-      "category": "媒体新闻",
-      "category_id": "ai-glasses",
-      "summary": "12月10日，小米AI眼镜Pro全新发布，搭载与蚂蚁集团共建的虹膜支付及城市伴游服务。 小米与蚂蚁集团围绕虹膜核身场景展开深度合作。用户在主动开通并授权后，可使用支持虹膜核验的“看一下支付”功能。在商家发起支付后，用户通过眼镜查看商家收款码、浏览商户与付款信息，并进行按键确认，系统完成虹膜核验后即可完成付款。 技术层面，蚂蚁集团提供泛终端虹膜AI核身解决方案，依托虹膜的唯一性、稳定性和防伪性...",
-      "matched_keywords": [
-        "AI眼镜"
-      ],
-      "info_brief": "小米AI眼镜Pro接入蚂蚁灵影，支持虹膜支付，城市伴游覆盖全国5A景区。",
-      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
-      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
-    },
-    {
-      "title": "补贴到手价约 1439.1 元：铁威马 F2-213 两盘位 NAS 开售，RK3576 八核处理器",
-      "url": "https://www.ithome.com/1/041/191.htm",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "publish_date": "2026-12-13",
+      "publish_date": "2026-12-14",
       "category": "媒体新闻",
       "category_id": "ai-pc",
-      "summary": "IT之家 12 月 13 日消息，铁威马 F2-213 两盘位 NAS 现已在京东开售， 补贴到手价约 1439.1 元 。该产品采用八核处理器，最高可扩容至 64TB。 据介绍，该产品具备两个 SATA 盘位，总容量可达 64TB，可存储 1500 万张高清照片或 2 万部电影。搭载 RK3576 八核心 SoC，拥有 6TOPS NPU，配备 2.5G 网络接口。 同时，该产品提供本地 ...",
-      "matched_keywords": [
-        "处理器",
-        "NPU"
-      ],
-      "info_brief": "补贴到手价约 1439.1 元：铁威马 F2-213 两盘位 NAS 开售，RK3576 八核处理器。",
-      "opportunity_insight": "政策补贴窗口打开，补贴合规SKU将获得流量倾斜，建议优先上架补贴目录商品。",
-      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
-    },
-    {
-      "title": "等等党2027也下不去手买手机电脑了",
-      "url": "https://www.tmtpost.com/8238730.html",
-      "source": "钛媒体",
-      "sources": [
-        "钛媒体"
-      ],
-      "publish_date": "2026-12-13",
-      "category": "媒体新闻",
-      "category_id": "ai-pc",
-      "summary": "存储成本推高手机和电脑价格，2027年部分零件或会回落，但整机未必回到旧价；等价格的消费者，还要面对配置、供货与换机成本。",
+      "summary": "要闻提示 1.三星电子会长李在镕长女入职谷歌，22岁担任数据科学家，曾在高通实习 2.较42万指导价降价近16万！奥迪A6L价格低至26万 3.曝腾讯员工晋升将无需答辩 4.拼多多创始人黄峥拟套现5.81亿元 5.《黑神话：悟空》制作人实测GPT-6.3，直呼“惨绝人寰” 6.90后女子每天仅花3到4小时做AI视频，月入10万元，副业远超主业 7.业内人士称魅族手机用 Flyme 系统一直需...",
       "matched_keywords": [
         "电脑"
       ],
-      "info_brief": "等等党2027也下不去手买手机电脑了。",
+      "info_brief": "奥迪A6L价格低至26万！较42万指导价降价近16万；苹果首款产品Apple-1电脑将被拍卖，由乔布斯亲笔编号；三星电子会长李在镕长女入职谷歌。",
       "opportunity_insight": "价格竞争加剧，关注头部品牌促销节奏，适时调整引流款与利润款组合。",
       "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
     },
     {
-      "title": "AMD 新增 6 款锐龙 PRO 8000 系列 Refresh 处理器，技嘉、华擎主板已支持",
-      "url": "https://www.ithome.com/1/041/129.htm",
+      "title": "海光信息：新一代 DCU 深算四号已送样，满足大规模参数的模型训练及高并发云端推理场景",
+      "url": "https://www.ithome.com/1/041/745.htm",
       "source": "IT之家",
       "sources": [
         "IT之家"
       ],
-      "publish_date": "2026-12-13",
+      "publish_date": "2026-12-14",
       "category": "媒体新闻",
       "category_id": "ai-pc",
-      "summary": "IT之家 12 月 13 日消息，AMD 本月 11 日正式发布了 13 款锐龙 & 锐龙 PRO 8000 处理器，这些型号均采用 \"8x95\" 的命名格式，包括此前报道过的 7 款消费级产品 和这次正式得到确认的 6 款商用级产品。 IT之家注意到，华擎 (ASRock) 在其一份支持文件中 将这 13 款处理器统称为 Ryzen 8000G/F Refresh ，并通过包含 AGESA...",
+      "summary": "IT之家 12 月 14 日消息，海光信息今日公告，海光发布自主研发的新一代深度计算处理器（DCU）产品“深算四号（DCU-4G）”，目前处于客户送样及生态适配阶段。 深算四号延续了海光 DCU 系列产品对主流 AI 计算生态的兼容性设计，采用多芯粒架构，主要面向大模型训练、高通量推理及多智能体协作等应用场景。 据介绍，深算四号支持多层次的算力需求， 拓展了显存容量与显存带宽 ，在指令集层面...",
       "matched_keywords": [
         "处理器"
       ],
-      "info_brief": "AMD 新增 6 款锐龙 PRO 8000 系列 Refresh 处理器，技嘉、华擎主板已支持。",
+      "info_brief": "海光信息：新一代 DCU 深算四号已送样，满足大规模参数的模型训练及高并发云端推理场景。",
       "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
-      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
+      "procurement_insight": "智能化保险柜需求持续升温，建议增加指纹/智能锁SKU占比，匹配中高端家庭客群。"
     },
     {
-      "title": "美副总统万斯：课堂平板应像香烟一样管控，公立学校须限制学生屏幕时长",
-      "url": "https://www.ithome.com/1/041/189.htm",
+      "title": "海光信息预告：明日 HAIC 2026 大会发布芯片新品",
+      "url": "https://www.ithome.com/1/041/643.htm",
       "source": "IT之家",
       "sources": [
         "IT之家"
       ],
-      "publish_date": "2026-12-13",
+      "publish_date": "2026-12-14",
       "category": "媒体新闻",
       "category_id": "ai-pc",
-      "summary": "IT之家 12 月 13 日消息，据《华尔街日报》12 月 12 日报道，美国副总统 JD・万斯批评全美中小学课堂普及谷歌 Chromebook 笔记本与平板电脑，主张公立学校系统像禁烟一样管控学生屏幕使用时长。 万斯在采访中表示，在某种程度上，对待课堂里的平板应当和对待课堂里的香烟一样。他同时担忧，公立学校与条件更好的私立学校在课堂设备使用上 正在形成经济差距 。 本月早些时候，万斯在阿拉...",
-      "matched_keywords": [
-        "笔记本",
-        "电脑"
-      ],
-      "info_brief": "美副总统万斯：课堂平板应像香烟一样管控，公立学校须限制学生屏幕时长。",
-      "opportunity_insight": "关注该品牌在该品类的后续动态，评估其对价格带与流量节奏的边际影响。",
-      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
-    },
-    {
-      "title": "“羽量级”轻薄：戴尔 Alienware TGA 2026 预热游戏本新品",
-      "url": "https://www.ithome.com/1/041/158.htm",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "publish_date": "2026-12-13",
-      "category": "媒体新闻",
-      "category_id": "ai-pc",
-      "summary": "IT之家 12 月 13 日消息，Dell（戴尔）Alienware（外星人）在 TGA 2026 颁奖典礼释出 超便携游戏笔记本电脑 预告。这款产品延续了标志性的 AW30 设计语言，拥有流线型纤薄轮廓，更多详情将于 2027 年 1 月公布。 Alienware 当前的游戏本产品矩阵相对传统，主要为较大、较厚的机型，新产品线将为用户提供更为丰富的选择。 IT之家注意到，Alienware...",
-      "matched_keywords": [
-        "笔记本",
-        "电脑"
-      ],
-      "info_brief": "“羽量级”轻薄：戴尔 Alienware TGA 2026 预热游戏本新品。",
-      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
-      "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
-    },
-    {
-      "title": "大我 Bigme 推出 4G 通话阅读器 B6 Pro 黑白墨水屏版：6 英寸、300PPI，1999 元",
-      "url": "https://www.ithome.com/1/041/221.htm",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "publish_date": "2026-12-13",
-      "category": "媒体新闻",
-      "category_id": "ai-pc",
-      "summary": "IT之家 12 月 13 日消息，大我 Bigme 此前推出了彩墨屏阅读器 B6 Pro，本周官方又推出了黑白墨水屏版本， 售价 1999 元 。 新版 B6 Pro 搭载 6 英寸 300PPI 黑白墨水屏，支持 36 级冷暖双色温前光调节；搭载 天玑 1080 处理器，配备 8GB 内存 + 256GB 存储；屏幕刷新率最高可达 75 帧 / 秒，提供默认、杂志、漫画、视频 4 种全局刷...",
+      "summary": "IT之家 12 月 14 日消息，海光信息今日宣布将在明日进行的光合组织 2026 人工智能创新大会 (HAIC 2026) 上发布芯片新品。 从配图展示的芯片设计来看， 新品不太可能是 CPU ， 更应该是海光深度计算处理器 (DCU) 产品 。 ▲ 特写 相关阅读： 《 曝海光信息本月发布国产高端 GPU 深算四号，新一代超节点有望对标国际主流旗舰级产品 》",
       "matched_keywords": [
         "处理器"
       ],
-      "info_brief": "大我 Bigme 推出 4G 通话阅读器 B6 Pro 黑白墨水屏版：6 英寸、300PPI，1999 元。",
+      "info_brief": "海光信息预告：明日 HAIC 2026 大会发布芯片新品。",
       "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
       "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
     },
     {
-      "title": "传音推出 itel VistaTab 32 平板：11 英寸 2.5K 屏幕、联发科 Helio G200 芯片",
-      "url": "https://www.ithome.com/1/041/179.htm",
+      "title": "CounterPoint 预计 2027 年超 5000 万部智能手机将采用翻新回收内存，成本优势达 40%-60%",
+      "url": "https://www.ithome.com/1/041/672.htm",
       "source": "IT之家",
       "sources": [
         "IT之家"
       ],
-      "publish_date": "2026-12-13",
-      "category": "媒体新闻",
-      "category_id": "ai-pc",
-      "summary": "IT之家 12 月 13 日消息，传音现已在印尼市场推出 itel VistaTab 32 平板电脑。新机采用联发科 Helio G200 芯片，配备 6GB 内存， 起售价为 329.9 万印尼盾（IT之家注：现汇率合人民币 1197.00 元） 。 据介绍，该平板配备一块 11 英寸屏幕，分辨率为 2560 × 1600，峰值亮度 450nits，对比度 1500:1，屏占比达到 86%...",
-      "matched_keywords": [
-        "电脑"
-      ],
-      "info_brief": "传音推出 itel VistaTab 32 平板：11 英寸 2.5K 屏幕、联发科 Helio G200 芯片。",
-      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
-      "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
-    },
-    {
-      "title": "全日空遭疑似网络攻击后暂停网上会员服务，航班运营未受影响",
-      "url": "https://www.ithome.com/1/041/167.htm",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "publish_date": "2026-12-13",
-      "category": "媒体新闻",
-      "category_id": "ai-pc",
-      "summary": "IT之家 12 月 13 日消息，日本全日空航空公司（All Nippon Airways Co.）当地时间周日表示，在检测到有人试图非法入侵其电脑系统后，公司已暂停包括在线预订在内的会员服务，但航班运营未受影响。 IT之家注意到，该公司呼吁 ANA 里程俱乐部（ANA Mileage Club）的会员在进行预订或使用其他服务时，不要使用会员信息登录。 全日空表示，乘客可以通过输入姓名和预订...",
-      "matched_keywords": [
-        "电脑"
-      ],
-      "info_brief": "全日空遭疑似网络攻击后暂停网上会员服务，航班运营未受影响。",
-      "opportunity_insight": "关注该品牌在该品类的后续动态，评估其对价格带与流量节奏的边际影响。",
-      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
-    },
-    {
-      "title": "等等党2027也下不去手买手机电脑了",
-      "url": "https://www.tmtpost.com/8238730.html",
-      "source": "钛媒体",
-      "sources": [
-        "钛媒体"
-      ],
-      "publish_date": "2026-12-13",
+      "publish_date": "2026-12-14",
       "category": "媒体新闻",
       "category_id": "ai-phone",
-      "summary": "存储成本推高手机和电脑价格，2027年部分零件或会回落，但整机未必回到旧价；等价格的消费者，还要面对配置、供货与换机成本。",
+      "summary": "IT之家 12 月 14 日消息，受内存价格高企、存储厂商产能优先倾斜 AI 与服务器应用影响，越来越多智能手机厂商开始采用翻新回收 DRAM 以控制物料成本、缓解供应风险。 Counterpoint Research 估算， 2026 年搭载回收内存的智能手机出货量约为 2000 万部，2027 年将增长至 5000 万部以上 ；在 2027 年全球智能手机整体出货量预计进一步下滑 6% ...",
       "matched_keywords": [
-        "手机"
+        "手机",
+        "智能手机"
       ],
-      "info_brief": "等等党2027也下不去手买手机电脑了。",
-      "opportunity_insight": "价格竞争加剧，关注头部品牌促销节奏，适时调整引流款与利润款组合。",
-      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
-    },
-    {
-      "title": "中国信通院：2026 年 11 月国内市场手机出货量 2090.3 万部，同比下降 30.7%",
-      "url": "https://www.ithome.com/1/041/187.htm",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "publish_date": "2026-12-13",
-      "category": "媒体新闻",
-      "category_id": "ai-phone",
-      "summary": "IT之家 12 月 13 日消息，中国信通院今日公布数据，2026 年 11 月，国内市场手机出货量 2090.3 万部， 同比下降 30.7% ，其中，5G 手机 1927.0 万部，同比下降 30.2%，占同期手机出货量的 92.2%。 IT之家获悉，2026 年 1-11 月，国内市场手机出货量 2.39 亿部， 同比下降 15.2% ，其中，5G 手机 2.17 亿部，同比下降 11...",
-      "matched_keywords": [
-        "手机"
-      ],
-      "info_brief": "中国信通院：2026 年 11 月国内市场手机出货量 2090.3 万部，同比下降 30.7%。",
-      "opportunity_insight": "关注该品牌在该品类的后续动态，评估其对价格带与流量节奏的边际影响。",
-      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
-    },
-    {
-      "title": "马斯克：手动驾驶燃油车就像骑马时用翻盖手机，自动驾驶电动汽车将承担约 100% 行驶里程",
-      "url": "https://www.ithome.com/1/041/173.htm",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "publish_date": "2026-12-13",
-      "category": "媒体新闻",
-      "category_id": "ai-phone",
-      "summary": "IT之家 12 月 13 日消息，特斯拉 CEO 埃隆・马斯克今日在 X 平台回应一位博主关于 Cybercab 的帖子时表示，手动驾驶燃油车就像骑马时用翻盖手机，完全自动驾驶的电动汽车将承担 约 100% 的行驶里程 。 该博主在 X 发帖称，Cybercab 将让拥有私家车这件事显得很不划算， 无需车贷、保险、加油、找车位与维保 ，每天花在开车上的一小时将变成自由时间，安全性约为人类驾驶...",
-      "matched_keywords": [
-        "手机"
-      ],
-      "info_brief": "马斯克：手动驾驶燃油车就像骑马时用翻盖手机，自动驾驶电动汽车将承担约 100% 行驶里程。",
-      "opportunity_insight": "关注该品牌在该品类的后续动态，评估其对价格带与流量节奏的边际影响。",
-      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
-    },
-    {
-      "title": "消息称小米 18 手机 512GB 版补货中，销量“没有网上吹那么高，但确实相较于前代翻倍了”",
-      "url": "https://www.ithome.com/1/041/164.htm",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "publish_date": "2026-12-13",
-      "category": "媒体新闻",
-      "category_id": "ai-phone",
-      "summary": "IT之家 12 月 13 日消息，微博博主 @数码闲聊站 今日透露，目前小米 18 手机的 512GB 版本全渠道几乎都在补货中，好久没有见到过这种情况了。 后续有用户在评论区询问该机的销量数据，博主回应称：“只摸到了粗略的数据，没有网上吹那么高，但确实相较于前代翻倍了；但现在又陷入类似 17 Pro 系列的尴尬境况，部分版本缺货……” 据IT之家此前报道 ，小米 18 手机搭载第六代骁龙 ...",
-      "matched_keywords": [
-        "手机"
-      ],
-      "info_brief": "消息称小米 18 手机 512GB 版补货中，销量“没有网上吹那么高，但确实相较于前代翻倍了”。",
+      "info_brief": "CounterPoint 预计 2027 年超 5000 万部智能手机将采用翻新回收内存，成本优势达 40%-60%。",
       "opportunity_insight": "品类增长信号明确，建议提前锁定头部品牌坑位与促销资源，抢占增量窗口。",
+      "procurement_insight": "智能化保险柜需求持续升温，建议增加指纹/智能锁SKU占比，匹配中高端家庭客群。"
+    },
+    {
+      "title": "Android 发行版 GrapheneOS 已实验性支持谷歌 Pixel 11 系列智能手机",
+      "url": "https://www.ithome.com/1/041/638.htm",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "publish_date": "2026-12-14",
+      "category": "媒体新闻",
+      "category_id": "ai-phone",
+      "summary": "IT之家 12 月 14 日消息，据 GrapheneOS 官方公告，该 Android 发行版已于当地时间 12 月 10 日的版本中提供了对 Google（谷歌）Pixel 11、Pixel 11 Pro、Pixel 11 Pro XL、Pixel 11 Pro Fold 四款智能手机的实验性支持。 GrapheneOS 对 Pixel 11 系列的适配此前卡关 MTE（内存标记扩展） ...",
+      "matched_keywords": [
+        "手机",
+        "智能手机"
+      ],
+      "info_brief": "Android 发行版 GrapheneOS 已实验性支持谷歌 Pixel 11 系列智能手机。",
+      "opportunity_insight": "智能化升级驱动品类结构变化，具备AI/IoT能力的SKU将吃到结构性红利。",
+      "procurement_insight": "智能化保险柜需求持续升温，建议增加指纹/智能锁SKU占比，匹配中高端家庭客群。"
+    },
+    {
+      "title": "上市仅三个月，豆包手机下架智能体",
+      "url": "https://www.tmtpost.com/8239906.html",
+      "source": "钛媒体",
+      "sources": [
+        "钛媒体"
+      ],
+      "publish_date": "2026-12-14",
+      "category": "媒体新闻",
+      "category_id": "ai-phone",
+      "summary": "上市仅三个月，豆包手机下架智能体",
+      "matched_keywords": [
+        "手机"
+      ],
+      "info_brief": "上市仅三个月，豆包手机下架智能体。",
+      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
+      "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
+    },
+    {
+      "title": "为卷轴屏手机铺路？三星多地申请“Z Flex”商标",
+      "url": "https://www.ithome.com/1/041/746.htm",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "publish_date": "2026-12-14",
+      "category": "媒体新闻",
+      "category_id": "ai-phone",
+      "summary": "IT之家 12 月 14 日消息，据科技媒体 GalaxyClub 今天报道，三星现已在韩国提交“Z Flex”商标注册申请。 结合博主“Ice Universe”爆料，三星还在英国、欧盟和澳大利亚申请注册“Z Flex”商标，或许是在为卷轴屏手机铺路。这三份申请的提交日期均为 2026 年 12 月 10 日，仅比三星在韩国本土首次提交申请晚了一天。 IT之家了解到，三星在澳大利亚提交申请...",
+      "matched_keywords": [
+        "手机"
+      ],
+      "info_brief": "为卷轴屏手机铺路？三星多地申请“Z Flex”商标。",
+      "opportunity_insight": "关注该品牌在该品类的后续动态，评估其对价格带与流量节奏的边际影响。",
+      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
+    },
+    {
+      "title": "荣耀 Magic 9 Lite 手机海外通过多项认证，有望近期发布",
+      "url": "https://www.ithome.com/1/041/743.htm",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "publish_date": "2026-12-14",
+      "category": "媒体新闻",
+      "category_id": "ai-phone",
+      "summary": "IT之家 12 月 14 日消息，据科技媒体 XpertPick 今天报道，荣耀近期面向全球市场推出 Magic 9 Lite+ 手机，该机是国行版 X80 Pro Max 的小幅改款版本。目前看来， 荣耀还在筹备一款 Magic 9 Lite 手机 ，有望近期发布。 IT之家从原报道获悉，一款型号为 ODN-NX1M 的荣耀新机已通过 GCF（全球认证论坛）与德国莱茵 TÜV 认证。GCF...",
+      "matched_keywords": [
+        "手机"
+      ],
+      "info_brief": "荣耀 Magic 9 Lite 手机海外通过多项认证，有望近期发布。",
+      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
+      "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
+    },
+    {
+      "title": "三星新款 25W Qi2.2 三合一无线充电器曝光：可同时充 Galaxy 手机、手表、耳机",
+      "url": "https://www.ithome.com/1/041/570.htm",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "publish_date": "2026-12-14",
+      "category": "媒体新闻",
+      "category_id": "ai-phone",
+      "summary": "IT之家 12 月 14 日消息，据科技媒体 Android Authority 今天报道，三星新款 25W Qi 2.2 三合一无线充电器近日现身 FCC（美国联邦通信委员会）认证数据库，预计将与 Galaxy S27 系列手机一同发布。 IT之家从原报道了解到，这款充电器型号为 EP-N2530，最高支持 25W 功率无线充电，兼容 Qi2.2 协议，带有磁吸。 该型号充电器可同时为 G...",
+      "matched_keywords": [
+        "手机"
+      ],
+      "info_brief": "三星新款 25W Qi2.2 三合一无线充电器曝光：可同时充 Galaxy 手机、手表、耳机。",
+      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
       "procurement_insight": "认证合规成消费决策核心因素，详情页应强化国标/3C资质曝光，淘汰非标低质SKU。"
+    },
+    {
+      "title": "「豆包手机」官宣下线智能体服务，这是 2026 年最可惜的 AI 硬件",
+      "url": "https://www.ifanr.com/1700857?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "sources": [
+        "爱范儿"
+      ],
+      "publish_date": "2026-12-14",
+      "category": "媒体新闻",
+      "category_id": "ai-phone",
+      "summary": "AI 手机的先行者退场 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "matched_keywords": [
+        "手机"
+      ],
+      "info_brief": "「豆包手机」官宣下线智能体服务，这是 2026 年最可惜的 AI 硬件。",
+      "opportunity_insight": "智能化升级驱动品类结构变化，具备AI/IoT能力的SKU将吃到结构性红利。",
+      "procurement_insight": "智能化保险柜需求持续升温，建议增加指纹/智能锁SKU占比，匹配中高端家庭客群。"
     },
     {
       "title": "早报｜明年全球手机出货或跌破10亿部/苹果靠MacBook Neo登顶美国PC榜/GTA6获IGN年度游戏",
@@ -296,95 +241,133 @@ window.__NEWS_DATA__ = {
       "procurement_insight": "该品牌销量势能强劲，建议优先锁定主推坑位并加大同价位段SKU备货深度。"
     },
     {
-      "title": "前 iOS 灵魂设计师，正在为 AI 重新发明手机",
-      "url": "https://www.ifanr.com/1700177?utm_source=rss&utm_medium=rss&utm_campaign",
+      "title": "奥迪A6L价格低至26万！较42万指导价降价近16万；苹果首款产品Apple-1电脑将被拍卖，由乔布斯亲笔编号；三星电子会长李在镕长女入职谷歌",
+      "url": "https://www.leiphone.com/category/zaobao/UAfKAYOoskm1ggWJ.html",
+      "source": "雷峰网",
+      "sources": [
+        "雷峰网"
+      ],
+      "publish_date": "2026-12-14",
+      "category": "媒体新闻",
+      "category_id": "ai-phone",
+      "summary": "要闻提示 1.三星电子会长李在镕长女入职谷歌，22岁担任数据科学家，曾在高通实习 2.较42万指导价降价近16万！奥迪A6L价格低至26万 3.曝腾讯员工晋升将无需答辩 4.拼多多创始人黄峥拟套现5.81亿元 5.《黑神话：悟空》制作人实测GPT-6.3，直呼“惨绝人寰” 6.90后女子每天仅花3到4小时做AI视频，月入10万元，副业远超主业 7.业内人士称魅族手机用 Flyme 系统一直需...",
+      "matched_keywords": [
+        "手机"
+      ],
+      "info_brief": "奥迪A6L价格低至26万！较42万指导价降价近16万；苹果首款产品Apple-1电脑将被拍卖，由乔布斯亲笔编号；三星电子会长李在镕长女入职谷歌。",
+      "opportunity_insight": "价格竞争加剧，关注头部品牌促销节奏，适时调整引流款与利润款组合。",
+      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
+    },
+    {
+      "title": "早报｜苹果明年新品曝光，智能眼镜、四曲面iPhone或将亮相/充电宝乘机新规拟收紧，仅有3C或不够/OiiOii推出视频模型「大众点评」",
+      "url": "https://www.ifanr.com/1700774?utm_source=rss&utm_medium=rss&utm_campaign",
       "source": "爱范儿",
       "sources": [
         "爱范儿"
       ],
-      "publish_date": "2026-12-10",
+      "publish_date": "2026-12-14",
       "category": "媒体新闻",
       "category_id": "ai-phone",
-      "summary": "先造一颗恒星，再造一群行星 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "summary": "· OpenAI 公开 12 篇数学手稿，提交 abc 猜想等难题的证明 · 国家发改委将应对 AI 对就业的影响列入 2027 年工作部署 · 11 月国内手机出货量同比下滑三成 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "matched_keywords": [
         "手机"
       ],
-      "info_brief": "前 iOS 灵魂设计师，正在为 AI 重新发明手机。",
-      "opportunity_insight": "关注该品牌在该品类的后续动态，评估其对价格带与流量节奏的边际影响。",
-      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
-    },
-    {
-      "title": "消息称苹果 iPhone Duo 销量突破 57 万台，国行定价 15,999 元起",
-      "url": "https://www.ithome.com/1/041/151.htm",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "publish_date": "2026-12-13",
-      "category": "媒体新闻",
-      "category_id": "ai-phone",
-      "summary": "IT之家 12 月 13 日消息，长期关注国内手机市场份额的数码博主 @RD观测 今日发文，曝光了苹果 iPhone Duo 折叠屏手机的最新销量数据，截至 2026 年第 48 周（11 月 23 日-11 月 29 日）约 57.07 万台。 作为参考，苹果在 2026 年秋季发布会上 发布了旗下首款折叠屏手机 iPhone Duo ，10 月 23 日正式发售，国行定价 15,999 ...",
-      "matched_keywords": [
-        "手机"
-      ],
-      "info_brief": "消息称苹果 iPhone Duo 销量突破 57 万台，国行定价 15,999 元起。",
+      "info_brief": "早报｜苹果明年新品曝光，智能眼镜、四曲面iPhone或将亮相/充电宝乘机新规拟收紧，仅有3C或不够/OiiOii推出视频模型「大众点评」。",
       "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
       "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
     },
     {
-      "title": "工具派失灵，三元课堂兴起：AI 教育走到新的分水岭",
-      "url": "https://www.leiphone.com/category/yanxishe/KXZ8lk5nY3m7rOhL.html",
-      "source": "雷峰网",
-      "sources": [
-        "雷峰网"
-      ],
-      "publish_date": "2026-12-11",
-      "category": "媒体新闻",
-      "category_id": "ai-phone",
-      "summary": "2026 年秋天，AI 教育硬件的高速增长踩下了一脚急刹，根据洛图科技统计，第三季度学习平板全渠道销量同比下滑 30.8%。连“暑假 + 开学季”的传统旺季，也没能托住这条下滑的曲线。 孩子们的提问场景，正快速流向豆包爱学、小猿 AI 这类可以对话追问的免费应用。无论是几千块的专用硬件，还是手机里的免费 App，本质都只是更聪明的“答案机”。这些“工具派”产品擅长输出标准答案与解题思路，却很...",
-      "matched_keywords": [
-        "手机"
-      ],
-      "info_brief": "工具派失灵，三元课堂兴起：AI 教育走到新的分水岭。",
-      "opportunity_insight": "品类增长信号明确，建议提前锁定头部品牌坑位与促销资源，抢占增量窗口。",
-      "procurement_insight": "认证合规成消费决策核心因素，详情页应强化国标/3C资质曝光，淘汰非标低质SKU。"
-    },
-    {
-      "title": "工具派失灵，三元课堂兴起：AI 教育走到新的分水岭",
-      "url": "https://www.leiphone.com/category/yanxishe/KXZ8lk5nY3m7rOhL.html",
-      "source": "雷峰网",
-      "sources": [
-        "雷峰网"
-      ],
-      "publish_date": "2026-12-11",
-      "category": "媒体新闻",
-      "category_id": "ai-learning",
-      "summary": "2026 年秋天，AI 教育硬件的高速增长踩下了一脚急刹，根据洛图科技统计，第三季度学习平板全渠道销量同比下滑 30.8%。连“暑假 + 开学季”的传统旺季，也没能托住这条下滑的曲线。 孩子们的提问场景，正快速流向豆包爱学、小猿 AI 这类可以对话追问的免费应用。无论是几千块的专用硬件，还是手机里的免费 App，本质都只是更聪明的“答案机”。这些“工具派”产品擅长输出标准答案与解题思路，却很...",
-      "matched_keywords": [
-        "学习平板",
-        "教育硬件"
-      ],
-      "info_brief": "工具派失灵，三元课堂兴起：AI 教育走到新的分水岭。",
-      "opportunity_insight": "品类增长信号明确，建议提前锁定头部品牌坑位与促销资源，抢占增量窗口。",
-      "procurement_insight": "认证合规成消费决策核心因素，详情页应强化国标/3C资质曝光，淘汰非标低质SKU。"
-    },
-    {
-      "title": "三星 Galaxy Watch 9、Galaxy Watch Ultra 2 高尔夫特别版手表曝光，有望近期发布",
-      "url": "https://www.ithome.com/1/041/196.htm",
+      "title": "黑鲨：凤鸣 BE32、头戴 Ultra 耳机将延期上市",
+      "url": "https://www.ithome.com/1/041/646.htm",
       "source": "IT之家",
       "sources": [
         "IT之家"
       ],
-      "publish_date": "2026-12-13",
+      "publish_date": "2026-12-14",
+      "category": "媒体新闻",
+      "category_id": "gaming-peripherals",
+      "summary": "IT之家 12 月 14 日消息，黑鲨外设官方今日宣布，为了更极致的听感与更稳定的游戏体验，决定将黑鲨凤鸣 BE32 电竞蓝牙耳机、黑鲨凤鸣头戴式游戏耳机 Ultra 延期上市。 官方表示，待产品上市时间确定后，将第一时间通过黑鲨官方账号公布。 IT之家注意到，这两款产品于 10 月 30 日在黑鲨 2026 年度秋季新品发布会上发布， 黑鲨凤鸣 BE32 电竞蓝牙耳机首发价 249 元 ，...",
+      "matched_keywords": [
+        "电竞",
+        "外设"
+      ],
+      "info_brief": "黑鲨：凤鸣 BE32、头戴 Ultra 耳机将延期上市。",
+      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
+      "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
+    },
+    {
+      "title": "小米手环 10 Pro 新版本内测启动：澎湃 OS 4 视觉升级，支付宝新增极速支付",
+      "url": "https://www.ithome.com/1/041/748.htm",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "publish_date": "2026-12-14",
       "category": "媒体新闻",
       "category_id": "smart-watch",
-      "summary": "IT之家 12 月 13 日消息，科技媒体 Sammobile 今日发文，报道称三星正开发 Galaxy Watch 9 Golf Edition 和 Galaxy Watch Ultra 2 Golf Edition，这两款高尔夫特别版手表有望近期发布。 IT之家从原报道获悉，这两款手表的全新表盘已经曝光，并且 Galaxy Watch Ultra 2 Golf Edition 的渲染图也...",
+      "summary": "IT之家 12 月 14 日消息，小米官方今日宣布，小米手环 10 Pro 新版本内测启动，本次“先锋体验计划”特邀 招募 300 名米粉 。 IT之家附升级相关内容如下： 升级内容： 全新的小米澎湃 OS 4 视觉升级 支付宝新增极速支付功能（需在手环端主动绑定支付宝并开启该功能、使用碰一下支付可无需二次确认直接支付） 运动结束提醒体验优化 健康研究空间不足新增同步提示 支持萌宠表盘，4 ...",
+      "matched_keywords": [
+        "手环"
+      ],
+      "info_brief": "小米手环 10 Pro 新版本内测启动：澎湃 OS 4 视觉升级，支付宝新增极速支付。",
+      "opportunity_insight": "关注该品牌在该品类的后续动态，评估其对价格带与流量节奏的边际影响。",
+      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
+    },
+    {
+      "title": "三星新款 25W Qi2.2 三合一无线充电器曝光：可同时充 Galaxy 手机、手表、耳机",
+      "url": "https://www.ithome.com/1/041/570.htm",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "publish_date": "2026-12-14",
+      "category": "媒体新闻",
+      "category_id": "smart-watch",
+      "summary": "IT之家 12 月 14 日消息，据科技媒体 Android Authority 今天报道，三星新款 25W Qi 2.2 三合一无线充电器近日现身 FCC（美国联邦通信委员会）认证数据库，预计将与 Galaxy S27 系列手机一同发布。 IT之家从原报道了解到，这款充电器型号为 EP-N2530，最高支持 25W 功率无线充电，兼容 Qi2.2 协议，带有磁吸。 该型号充电器可同时为 G...",
       "matched_keywords": [
         "手表"
       ],
-      "info_brief": "三星 Galaxy Watch 9、Galaxy Watch Ultra 2 高尔夫特别版手表曝光，有望近期发布。",
+      "info_brief": "三星新款 25W Qi2.2 三合一无线充电器曝光：可同时充 Galaxy 手机、手表、耳机。",
       "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
-      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
+      "procurement_insight": "认证合规成消费决策核心因素，详情页应强化国标/3C资质曝光，淘汰非标低质SKU。"
+    },
+    {
+      "title": "三星新款 25W Qi2.2 三合一无线充电器曝光：可同时充 Galaxy 手机、手表、耳机",
+      "url": "https://www.ithome.com/1/041/570.htm",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "publish_date": "2026-12-14",
+      "category": "媒体新闻",
+      "category_id": "magnetic-accessories",
+      "summary": "IT之家 12 月 14 日消息，据科技媒体 Android Authority 今天报道，三星新款 25W Qi 2.2 三合一无线充电器近日现身 FCC（美国联邦通信委员会）认证数据库，预计将与 Galaxy S27 系列手机一同发布。 IT之家从原报道了解到，这款充电器型号为 EP-N2530，最高支持 25W 功率无线充电，兼容 Qi2.2 协议，带有磁吸。 该型号充电器可同时为 G...",
+      "matched_keywords": [
+        "无线充电",
+        "充电器",
+        "磁吸"
+      ],
+      "info_brief": "三星新款 25W Qi2.2 三合一无线充电器曝光：可同时充 Galaxy 手机、手表、耳机。",
+      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
+      "procurement_insight": "认证合规成消费决策核心因素，详情页应强化国标/3C资质曝光，淘汰非标低质SKU。"
+    },
+    {
+      "title": "Club 3D 推出自带线 100W 氮化镓充电器：0.8m 可伸缩线材，另有 2 个 USB-C",
+      "url": "https://www.ithome.com/1/041/652.htm",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "publish_date": "2026-12-14",
+      "category": "媒体新闻",
+      "category_id": "magnetic-accessories",
+      "summary": "IT之家 12 月 14 日消息，荷兰品牌 Club 3D 近日推出了充电器新品 CAC-1936。这一型号拥有 100W 的额定功率，应用氮化镓 (GaN) 半导体材料， 集成 0.8m 可伸缩线材 ，另有 2 个 USB-C 端口。 这款充电器符合 USB Power Delivery 3.2 规范， 支持 PPS 和 AVS 协议 。其兼容 100~240Vac 输入；输出则支持单口 ...",
+      "matched_keywords": [
+        "充电器"
+      ],
+      "info_brief": "Club 3D 推出自带线 100W 氮化镓充电器：0.8m 可伸缩线材，另有 2 个 USB-C。",
+      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
+      "procurement_insight": "得力新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
     }
   ]
 };
