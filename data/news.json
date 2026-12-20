@@ -1,150 +1,59 @@
 {
-  "generated_at": "2026-12-19 03:05:18",
-  "total": 13,
+  "generated_at": "2026-12-20 02:49:17",
+  "total": 8,
   "source_count": 9,
   "items": [
     {
-      "title": "Plus 用户每周 1 小时体验：ChatGPT 语音控电脑功能 Skydive 登陆微软 Win10/Win11",
-      "url": "https://www.ithome.com/1/044/391.htm",
+      "title": "消息称荣耀 X90 Pro Max 手机将搭载天玑 7550 Elite 处理器",
+      "url": "https://www.ithome.com/1/044/659.htm",
       "source": "IT之家",
       "sources": [
         "IT之家"
       ],
-      "publish_date": "2026-12-19",
+      "publish_date": "2026-12-20",
       "category": "媒体新闻",
       "category_id": "ai-pc",
-      "summary": "IT之家 12 月 19 日消息，@ChatGPT 今天（12 月 19 日）在 X 平台发布推文，宣布扩展 Skydive 语音控制模式， 在 macOS 系统之外，现已支持微软 Windows 10/Windows 11 系统。 OpenAI 于 12 月 14 日推出 Skydive 电脑交互体验，上线初期仅限于苹果 macOS 系统，用户用语音或文字下指令后，它就能在桌面上点击、输入...",
+      "summary": "IT之家 12 月 20 日消息，荣耀手机官方在 12 月 16 日宣布，旗下 X 系列手机的累计用户已突破 1.7 亿（官方数据为 171,364,405）。同日，全新 X90 Pro Max 开启预约，“年年有鱼”外观同步公开。 据博主 @熊猫很禿然 爆料，该机将配备 7 英寸 1.5K 屏幕，内置 13500mAh 电池，支持 90W 快充。另外， 荣耀 X90 Pro Max 还将搭...",
       "matched_keywords": [
-        "电脑"
+        "处理器"
       ],
-      "info_brief": "Plus 用户每周 1 小时体验：ChatGPT 语音控电脑功能 Skydive 登陆微软 Win10/Win11。",
-      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
-      "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
-    },
-    {
-      "title": "GPT-6.3 Astra 救回全盘数据：从 497 个签名里匹配 10 个文件，成功解开电脑 BitLocker 死局",
-      "url": "https://www.ithome.com/1/044/382.htm",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "publish_date": "2026-12-19",
-      "category": "媒体新闻",
-      "category_id": "ai-pc",
-      "summary": "IT之家 12 月 19 日消息，开发者 Anjula Hettige 昨日（12 月 18 日）在 X 平台发布推文， 称其调用 OpenAI 的 GPT-6.3 Astra 模型，帮朋友的华硕笔记本找回了系统访问权限。 这台问题笔记本在重置 BIOS 之后触发了 BitLocker 锁定，但由于没有恢复密钥，导致该笔记本处于无法使用状态。 BitLocker 会绑定解锁密钥与 TPM 安...",
-      "matched_keywords": [
-        "电脑",
-        "笔记本"
-      ],
-      "info_brief": "GPT-6.3 Astra 救回全盘数据：从 497 个签名里匹配 10 个文件，成功解开电脑 BitLocker 死局。",
-      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
-      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
-    },
-    {
-      "title": "三星 16 英寸 Googlebook 安卓笔记本曝光，额定 60.6Wh 电池",
-      "url": "https://www.ithome.com/1/044/368.htm",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "publish_date": "2026-12-19",
-      "category": "媒体新闻",
-      "category_id": "ai-pc",
-      "summary": "IT之家 12 月 19 日消息，科技媒体 SamMobile 昨日（12 月 18 日）发布博文，通过挖掘贸易清单数据， 发现了三星 Googlebook 笔记本的踪迹，共有 14 英寸和 16 英寸两种规格。 IT之家注：Googlebook 笔记本建立在安卓技术栈上，并结合了 ChromeOS 的桌面基础，应用生态同样来自安卓，大体上能叫“安卓笔记本”。 贸易记录显示， 16 英寸版本...",
-      "matched_keywords": [
-        "笔记本"
-      ],
-      "info_brief": "三星 16 英寸 Googlebook 安卓笔记本曝光，额定 60.6Wh 电池。",
-      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
-      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
-    },
-    {
-      "title": "沿用 S26 方案：曝三星 Galaxy S27 全系手机无缘 LPDDR6 内存和 UFS 5.0 存储",
-      "url": "https://www.ithome.com/1/044/363.htm",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "publish_date": "2026-12-18",
-      "category": "媒体新闻",
-      "category_id": "ai-phone",
-      "summary": "IT之家 12 月 19 日消息，消息源 @i冰宇宙 昨日（12 月 18 日）发布微博，称包括 Galaxy S27 Ultra 旗舰手机在内， 三星 Galaxy S27 系列所有机型都将不会搭载 LPDDR6 内存和 UFS 5.0 存储。 根据微博配图，三星 Galaxy S27 系列将会沿用 Galaxy S26 系列方案，采用 LPDDR5X 内存和 UFS 4.0 闪存。 IT...",
-      "matched_keywords": [
-        "手机"
-      ],
-      "info_brief": "沿用 S26 方案：曝三星 Galaxy S27 全系手机无缘 LPDDR6 内存和 UFS 5.0 存储。",
-      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
-      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
-    },
-    {
-      "title": "电池容量有望高于 Galaxy S27 Ultra：三星 Galaxy A38 手机曝光，续航将成最大杀手锏",
-      "url": "https://www.ithome.com/1/044/360.htm",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "publish_date": "2026-12-18",
-      "category": "媒体新闻",
-      "category_id": "ai-phone",
-      "summary": "IT之家 12 月 19 日消息，消息源 @Mohammed_K_2010 于 12 月 17 日在 X 平台发布推文，分享了一组渲染图，展示了适用于三星 Galaxy A38 的手机壳，从正面、背面和侧面展示了机身。 图片显示，A38 的屏幕边框、前置打孔摄像头以及背部椭圆形摄像头凸起，均与前代 Galaxy A37 几乎相同。背部仍为三个镜头圈加一枚 LED 闪光灯，按键位置也没有变化。...",
-      "matched_keywords": [
-        "手机"
-      ],
-      "info_brief": "电池容量有望高于 Galaxy S27 Ultra：三星 Galaxy A38 手机曝光，续航将成最大杀手锏。",
-      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
-      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
-    },
-    {
-      "title": "曝三星 Galaxy S27 Pro 手机采用 S27 Ultra 同款 M16 OLED 面板和窄边框",
-      "url": "https://www.ithome.com/1/044/359.htm",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "publish_date": "2026-12-18",
-      "category": "媒体新闻",
-      "category_id": "ai-phone",
-      "summary": "IT之家 12 月 19 日消息，消息源 Lanzuk（yeux1122）昨日（12 月 18 日）在 Naver 博客爆料，援引韩国供应链消息称， 三星 Galaxy S27 Pro 有望采用与 Galaxy S27 Ultra 相同的 M16 OLED 面板，并配备超窄边框设计。 IT之家查询公开资料，M16 是三星显示（Samsung Display）为 Galaxy S 系列旗舰手机...",
-      "matched_keywords": [
-        "手机"
-      ],
-      "info_brief": "曝三星 Galaxy S27 Pro 手机采用 S27 Ultra 同款 M16 OLED 面板和窄边框。",
+      "info_brief": "消息称荣耀 X90 Pro Max 手机将搭载天玑 7550 Elite 处理器。",
       "opportunity_insight": "关注该品牌在该品类的后续动态，评估其对价格带与流量节奏的边际影响。",
       "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
     },
     {
-      "title": "谷歌 Pixel 11a 手机曝光：Tensor G6 芯片、满电续航 36 小时、6.3 英寸屏幕",
-      "url": "https://www.ithome.com/1/044/355.htm",
+      "title": "消息称荣耀 X90 Pro Max 手机将搭载天玑 7550 Elite 处理器",
+      "url": "https://www.ithome.com/1/044/659.htm",
       "source": "IT之家",
       "sources": [
         "IT之家"
       ],
-      "publish_date": "2026-12-18",
+      "publish_date": "2026-12-20",
       "category": "媒体新闻",
       "category_id": "ai-phone",
-      "summary": "IT之家 12 月 19 日消息，网友 u/Alphabet_pasta 昨日（12 月 18 日）在 Reddit 社区发帖， 分享了一张在澳大利亚线下门店拍摄的互动展示屏照片，意外显示了谷歌 Pixel 11a 手机的规格信息。 IT之家附上相关截图如下： 根据页面信息显示，Pixel 11a 将搭载谷歌 Tensor G6 芯片，配备 8GB 内存和 6.3 英寸 Actua 显示屏。...",
+      "summary": "IT之家 12 月 20 日消息，荣耀手机官方在 12 月 16 日宣布，旗下 X 系列手机的累计用户已突破 1.7 亿（官方数据为 171,364,405）。同日，全新 X90 Pro Max 开启预约，“年年有鱼”外观同步公开。 据博主 @熊猫很禿然 爆料，该机将配备 7 英寸 1.5K 屏幕，内置 13500mAh 电池，支持 90W 快充。另外， 荣耀 X90 Pro Max 还将搭...",
       "matched_keywords": [
         "手机"
       ],
-      "info_brief": "谷歌 Pixel 11a 手机曝光：Tensor G6 芯片、满电续航 36 小时、6.3 英寸屏幕。",
+      "info_brief": "消息称荣耀 X90 Pro Max 手机将搭载天玑 7550 Elite 处理器。",
       "opportunity_insight": "关注该品牌在该品类的后续动态，评估其对价格带与流量节奏的边际影响。",
-      "procurement_insight": "认证合规成消费决策核心因素，详情页应强化国标/3C资质曝光，淘汰非标低质SKU。"
+      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
     },
     {
-      "title": "三星加快步伐：旗舰 S27 系列手机尚未发布，“青春”版 S27 FE 已在路上",
-      "url": "https://www.ithome.com/1/044/353.htm",
+      "title": "OpenAI 承认 GPT-6.3 Astra 更容易在该停手时继续行动，网传其能还原碎纸文件、猜出手机解锁密码",
+      "url": "https://www.ithome.com/1/044/649.htm",
       "source": "IT之家",
       "sources": [
         "IT之家"
       ],
-      "publish_date": "2026-12-18",
+      "publish_date": "2026-12-19",
       "category": "媒体新闻",
       "category_id": "ai-phone",
-      "summary": "IT之家 12 月 19 日消息，科技媒体 SammyGuru 昨日（12 月 18 日）发布博文，通过挖掘海关记录， 发现了三星 Galaxy S27 FE 手机的踪迹，暗示三星正在推动该手机研发工作。 根据海关记录信息，三星 Galaxy S27 FE 手机最早可以追溯到今年 10 月，手机型号为 SM-S751U，从后缀“U”来看，对应美版 Galaxy S27 FE 手机。FE 后缀...",
+      "summary": "IT之家 12 月 20 日消息，OpenAI 迄今为止能力最强的 AI 模型才发布一周，人们就已经发现了一些令人不安的用途。从还原被碎纸机粉碎的文件，到在看不到手机屏幕的情况下推断出解锁密码，GPT-6.3 Astra 大幅提升的视觉推理能力在社交媒体上引发关注。与此同时，OpenAI 自己的安全研究也揭示了该模型在行为上的一些令人担忧的变化。 根据 OpenAI 发布的 GPT-6.3 ...",
       "matched_keywords": [
         "手机"
       ],
-      "info_brief": "三星加快步伐：旗舰 S27 系列手机尚未发布，“青春”版 S27 FE 已在路上。",
+      "info_brief": "OpenAI 承认 GPT-6.3 Astra 更容易在该停手时继续行动，网传其能还原碎纸文件、猜出手机解锁密码。",
       "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
       "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
     },
@@ -167,44 +76,64 @@
       "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
     },
     {
-      "title": "HMD Solo 2 工程机外观谍照曝光：紫光展锐 T7250 + 8GB RAM",
-      "url": "https://www.ithome.com/1/044/390.htm",
+      "title": "自发光进入华硕主流电竞显示器产品线：首批 4 款电竞特工 26.5\" QHD 240Hz 发布",
+      "url": "https://www.ithome.com/1/044/667.htm",
       "source": "IT之家",
       "sources": [
         "IT之家"
       ],
-      "publish_date": "2026-12-19",
+      "publish_date": "2026-12-20",
       "category": "媒体新闻",
-      "category_id": "ai-phone",
-      "summary": "IT之家 12 月 19 日消息，消息源 Evan Blass 现已曝光了 HMD Solo 2（HMD G55/TA-1771）手机工程机外观谍照，并展示了该机部分规格信息。 这款手机采用略带圆润的塑料边框，机身正面采用居中的挖孔屏设计，匹配 13Mp 自拍摄像头，屏幕下方的下巴相当宽，以 2026 年的标准来看十分明显。 该机背面采用类似 iPhone Air 的药丸状相机凸起设计，使用...",
+      "category_id": "gaming-peripherals",
+      "summary": "IT之家 12 月 20 日消息，华硕 (ASUS) 近日推出了 4 款采用三星显示 27\" (26.5\") QD-OLED QHD 240Hz 面板的 TUF Gaming“电竞特工”显示器。 ▲ VG27AQDML5F 这是 华硕首次在其主流电竞产品线中推出采用自发光技术的显示器产品 ，显示 OLED 正加速向中端市场渗透。 ▲ VG27AQDML5A 这块 QD-OLED Edge 面...",
       "matched_keywords": [
-        "手机"
+        "电竞"
       ],
-      "info_brief": "HMD Solo 2 工程机外观谍照曝光：紫光展锐 T7250 + 8GB RAM。",
-      "opportunity_insight": "合规门槛提升将加速行业出清，已获认证的品牌有望抢占份额真空。",
-      "procurement_insight": "认证合规成消费决策核心因素，详情页应强化国标/3C资质曝光，淘汰非标低质SKU。"
+      "info_brief": "自发光进入华硕主流电竞显示器产品线：首批 4 款电竞特工 26.5\" QHD 240Hz 发布。",
+      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
+      "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
     },
     {
-      "title": "ChatGPT on the Apple Watch gives you access to OpenAI's Dots personal agents",
-      "url": "https://www.engadget.com/2350205/chatgpt-apple-watch-openai-dots-personal-agents/",
-      "source": "Engadget",
+      "title": "联想拯救者 R9 68 键盘新增晶刃黑款式：搭载星瞳磁轴 Pro，799 元",
+      "url": "https://www.ithome.com/1/044/672.htm",
+      "source": "IT之家",
       "sources": [
-        "Engadget"
+        "IT之家"
       ],
-      "publish_date": "2026-12-18",
+      "publish_date": "2026-12-20",
+      "category": "媒体新闻",
+      "category_id": "gaming-peripherals",
+      "summary": "IT之家 12 月 20 日消息，联想今年早些时候推出了拯救者 R9 68 磁轴电竞键盘，初始提供“碳纹黑-拿铁磁轴 Pro”“雾透灰-紫璃磁轴 Pro”两种款式，价格均为 999 元。 而在最近，联想追加推出了拯救者 R9 68 的“晶刃黑”版本。这一变体 搭载星瞳磁轴 Pro、黑色晶刃侧刻键帽 ， 售价降低至 799 元 。 拯救者 R9 68 磁轴键盘拥有阳极 + 喷砂工艺铝合金外壳，...",
+      "matched_keywords": [
+        "电竞键盘",
+        "电竞"
+      ],
+      "info_brief": "联想拯救者 R9 68 键盘新增晶刃黑款式：搭载星瞳磁轴 Pro，799 元。",
+      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
+      "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
+    },
+    {
+      "title": "斯坦福大学研究：三星 Galaxy Watch 对中重度睡眠呼吸暂停的检出率达 94%",
+      "url": "https://www.ithome.com/1/044/663.htm",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "publish_date": "2026-12-20",
       "category": "媒体新闻",
       "category_id": "smart-watch",
-      "summary": "OpenAI has rolled out ChatGPT for the Apple Watch, which brings Dots to your wrist.",
+      "summary": "IT之家 12 月 20 日消息，智能手表日益先进的监测工具究竟有多可靠？斯坦福大学医学院的一项研究发现，在患有中重度睡眠呼吸暂停综合征的受试者中，三星 Galaxy Watch 成功识别出了其中 94% 的患者所表现出的相关症状。 三星当地时间 12 月 17 日公布了这项研究成果。这项由三星提供资金支持的研究历时 12 个月，共有 152 名成年人参与。 受试者首先佩戴 Galaxy W...",
       "matched_keywords": [
-        "Apple Watch"
+        "智能手表",
+        "手表"
       ],
-      "info_brief": "ChatGPT on the Apple Watch gives you access to OpenAI's Dots personal agents。",
-      "opportunity_insight": "关注该品牌在该品类的后续动态，评估其对价格带与流量节奏的边际影响。",
-      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
+      "info_brief": "斯坦福大学研究：三星 Galaxy Watch 对中重度睡眠呼吸暂停的检出率达 94%。",
+      "opportunity_insight": "智能化升级驱动品类结构变化，具备AI/IoT能力的SKU将吃到结构性红利。",
+      "procurement_insight": "智能化保险柜需求持续升温，建议增加指纹/智能锁SKU占比，匹配中高端家庭客群。"
     },
     {
-      "title": "HMD Solo 2 工程机外观谍照曝光：紫光展锐 T7250 + 8GB RAM",
-      "url": "https://www.ithome.com/1/044/390.htm",
+      "title": "智能家居厂商 Shelly 云端服务遭黑客攻击，平台用户账号数据库遭泄露",
+      "url": "https://www.ithome.com/1/044/642.htm",
       "source": "IT之家",
       "sources": [
         "IT之家"
@@ -212,31 +141,13 @@
       "publish_date": "2026-12-19",
       "category": "媒体新闻",
       "category_id": "surveillance",
-      "summary": "IT之家 12 月 19 日消息，消息源 Evan Blass 现已曝光了 HMD Solo 2（HMD G55/TA-1771）手机工程机外观谍照，并展示了该机部分规格信息。 这款手机采用略带圆润的塑料边框，机身正面采用居中的挖孔屏设计，匹配 13Mp 自拍摄像头，屏幕下方的下巴相当宽，以 2026 年的标准来看十分明显。 该机背面采用类似 iPhone Air 的药丸状相机凸起设计，使用...",
+      "summary": "IT之家 12 月 20 日消息，智能家居厂商 Shelly 发布公告，称其云端服务 Shelly Cloud 遭遇网络攻击，攻击者可能获取了用户电子邮箱地址以及 Shelly 设备的 IP 地址。 ▲ Shelly 的摄像头产品 综合 Shelly 安全通报，一名身份不明的攻击者于 2026 年 12 月 17 日侵入了公司部分 IT 基础设施，相关设施用于运行 Shelly Cloud ...",
       "matched_keywords": [
         "摄像头"
       ],
-      "info_brief": "HMD Solo 2 工程机外观谍照曝光：紫光展锐 T7250 + 8GB RAM。",
-      "opportunity_insight": "合规门槛提升将加速行业出清，已获认证的品牌有望抢占份额真空。",
-      "procurement_insight": "认证合规成消费决策核心因素，详情页应强化国标/3C资质曝光，淘汰非标低质SKU。"
-    },
-    {
-      "title": "电池容量有望高于 Galaxy S27 Ultra：三星 Galaxy A38 手机曝光，续航将成最大杀手锏",
-      "url": "https://www.ithome.com/1/044/360.htm",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "publish_date": "2026-12-18",
-      "category": "媒体新闻",
-      "category_id": "surveillance",
-      "summary": "IT之家 12 月 19 日消息，消息源 @Mohammed_K_2010 于 12 月 17 日在 X 平台发布推文，分享了一组渲染图，展示了适用于三星 Galaxy A38 的手机壳，从正面、背面和侧面展示了机身。 图片显示，A38 的屏幕边框、前置打孔摄像头以及背部椭圆形摄像头凸起，均与前代 Galaxy A37 几乎相同。背部仍为三个镜头圈加一枚 LED 闪光灯，按键位置也没有变化。...",
-      "matched_keywords": [
-        "摄像头"
-      ],
-      "info_brief": "电池容量有望高于 Galaxy S27 Ultra：三星 Galaxy A38 手机曝光，续航将成最大杀手锏。",
+      "info_brief": "智能家居厂商 Shelly 云端服务遭黑客攻击，平台用户账号数据库遭泄露。",
       "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
-      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
+      "procurement_insight": "智能化保险柜需求持续升温，建议增加指纹/智能锁SKU占比，匹配中高端家庭客群。"
     }
   ]
 }
