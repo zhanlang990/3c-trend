@@ -1,190 +1,354 @@
 {
-  "generated_at": "2026-12-21 03:05:38",
-  "total": 19,
+  "generated_at": "2026-12-22 04:53:26",
+  "total": 26,
   "source_count": 9,
   "items": [
     {
-      "title": "山灵预热 M10 参考级无损音乐播放器本月内上市：4 颗 AK4191 + 4 颗 AK4499EX DAC 设计",
-      "url": "https://www.ithome.com/1/044/882.htm",
-      "source": "IT之家",
+      "title": "AI存储需求暴涨却不扩产能，西部数据详解TrackFlex硬盘切换技术，容量最高增25%",
+      "url": "https://www.tmtpost.com/8244191.html",
+      "source": "钛媒体",
       "sources": [
-        "IT之家"
+        "钛媒体"
       ],
-      "publish_date": "2026-12-21",
+      "publish_date": "2026-12-22",
       "category": "媒体新闻",
-      "category_id": "cnc",
-      "summary": "IT之家 12 月 21 日消息，山灵音响发文，宣布旗下 M10 参考级无损音乐播放器将于本月内正式上市。 该产品采用高强度 CNC 铜合金机身，正面配备一块 6 英寸 2560×1440 分辨率夏普 IPS LCD 面板。使用 4 颗 AK4191 + 4 颗 AK4499EX DAC 设计，配备 AirFlow 自然导流散热系统，并使用外置供电设计。 该机搭载高通 QCS6490 处理器...",
+      "category_id": "ai-nas",
+      "summary": "AI工作负载的快速变化，正在给存储采购与部署带来新的挑战。",
       "matched_keywords": [
-        "CNC"
+        "AI存储",
+        "硬盘"
       ],
-      "info_brief": "山灵预热 M10 参考级无损音乐播放器本月内上市：4 颗 AK4191 + 4 颗 AK4499EX DAC 设计。",
-      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
-      "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
-    },
-    {
-      "title": "消息称三星首款带显示屏的 Android XR 眼镜明年 10 月上市，显示方案还没敲定",
-      "url": "https://www.ithome.com/1/044/893.htm",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "publish_date": "2026-12-21",
-      "category": "媒体新闻",
-      "category_id": "ai-glasses",
-      "summary": "IT之家 12 月 21 日消息，据韩国媒体 The Bell 报道，三星计划于 2027 年 10 月推出旗下首款配备显示屏的 Android XR 智能眼镜，内部代号为“Haean”。 这一代号并非首次曝光，早在 2025 年 3 月的相关报道中就曾出现。今年早些时候，相关软件代码中也出现了这一代号。 报道还透露，三星目前尚未敲定显示技术方案，仍在硅基 OLED（OLEDoS）和硅基 L...",
-      "matched_keywords": [
-        "智能眼镜"
-      ],
-      "info_brief": "消息称三星首款带显示屏的 Android XR 眼镜明年 10 月上市，显示方案还没敲定。",
-      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
-      "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
-    },
-    {
-      "title": "微星推出核显游戏本 Cyborg 15 C3M，配备 15.6\" FHD 144Hz 高色域屏",
-      "url": "https://www.ithome.com/1/044/869.htm",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "publish_date": "2026-12-21",
-      "category": "媒体新闻",
-      "category_id": "ai-pc",
-      "summary": "IT之家 12 月 21 日消息，微星 (MSI) 近日推出了 Cyborg 15 C3M 游戏笔记本电脑。其采用核显平台，搭载第 3 代英特尔酷睿 Ultra \"Panther Lake\"， 至高可选 X7 处理器 358H ， 配备 15.6\" FHD 144Hz 高色域 IPS 屏幕 。 Cyborg 15 C3M 采用 2 风扇 3 热管散热，内置 60Whr 电池，厚度 22.9m...",
-      "matched_keywords": [
-        "笔记本",
-        "电脑",
-        "处理器"
-      ],
-      "info_brief": "微星推出核显游戏本 Cyborg 15 C3M，配备 15.6\" FHD 144Hz 高色域屏。",
-      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
-      "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
-    },
-    {
-      "title": "山灵预热 M10 参考级无损音乐播放器本月内上市：4 颗 AK4191 + 4 颗 AK4499EX DAC 设计",
-      "url": "https://www.ithome.com/1/044/882.htm",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "publish_date": "2026-12-21",
-      "category": "媒体新闻",
-      "category_id": "ai-pc",
-      "summary": "IT之家 12 月 21 日消息，山灵音响发文，宣布旗下 M10 参考级无损音乐播放器将于本月内正式上市。 该产品采用高强度 CNC 铜合金机身，正面配备一块 6 英寸 2560×1440 分辨率夏普 IPS LCD 面板。使用 4 颗 AK4191 + 4 颗 AK4499EX DAC 设计，配备 AirFlow 自然导流散热系统，并使用外置供电设计。 该机搭载高通 QCS6490 处理器...",
-      "matched_keywords": [
-        "处理器"
-      ],
-      "info_brief": "山灵预热 M10 参考级无损音乐播放器本月内上市：4 颗 AK4191 + 4 颗 AK4499EX DAC 设计。",
-      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
-      "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
-    },
-    {
-      "title": "Radxa 推出 X5 单板计算机：N150 + RP2350，标准信用卡级尺寸",
-      "url": "https://www.ithome.com/1/044/872.htm",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "publish_date": "2026-12-21",
-      "category": "媒体新闻",
-      "category_id": "ai-pc",
-      "summary": "IT之家 12 月 21 日消息，Radxa（瑞莎）近日推出单板计算机 (SBC) 新品 X5。这一型号 基于英特尔 N150 四核 \"Twin Lake\" 处理器 ，搭配 Raspberry Pi RP2350 MCU。 X5 遵循标准的 85×56 (mm) 信用卡级尺寸 ，确保了与树莓派生态的物理兼容性。其支持至高 16GB 的 64bit LPDDR5-4800 内存，可选板载 eM...",
-      "matched_keywords": [
-        "处理器"
-      ],
-      "info_brief": "Radxa 推出 X5 单板计算机：N150 + RP2350，标准信用卡级尺寸。",
-      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
-      "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
-    },
-    {
-      "title": "荣耀 X90 Pro Max 手机全新配色亮相：年年有鱼 / 月影白 / 幻夜黑，升级微透镜悬浮成像工艺",
-      "url": "https://www.ithome.com/1/044/897.htm",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "publish_date": "2026-12-21",
-      "category": "媒体新闻",
-      "category_id": "ai-phone",
-      "summary": "IT之家 12 月 21 日消息，荣耀手机今日放出了 X90 Pro Max 手机三款全新配色的官图， 包括年年有鱼、月影白和幻夜黑 。官方表示， 新配色升级微透镜悬浮成像工艺 ，可以让掌中锦鲤光随影动，栩栩如生。 根据荣耀官方说法，这款新机号称“史上最强荣耀 X 系列”。 参考IT之家此前报道，博主 @体验more 爆料， 荣耀 X90 Pro Max 采用微阔屏设计 ，屏幕比例是 18....",
-      "matched_keywords": [
-        "手机"
-      ],
-      "info_brief": "荣耀 X90 Pro Max 手机全新配色亮相：年年有鱼 / 月影白 / 幻夜黑，升级微透镜悬浮成像工艺。",
+      "info_brief": "AI存储需求暴涨却不扩产能，西部数据详解TrackFlex硬盘切换技术，容量最高增25%。",
       "opportunity_insight": "关注该品牌在该品类的后续动态，评估其对价格带与流量节奏的边际影响。",
       "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
     },
     {
-      "title": "诺基亚 N9 经典系统在现代手机上复活：博主将 MeeGo 移植至一加 6T，已成功驱动 GPU",
-      "url": "https://www.ithome.com/1/044/884.htm",
+      "title": "绕火星飞行 25 年、拍摄超 150 万张照片，NASA 公布“火星奥德赛号”最后传回的影像",
+      "url": "https://www.ithome.com/1/045/531.htm",
       "source": "IT之家",
       "sources": [
         "IT之家"
       ],
+      "publish_date": "2026-12-22",
+      "category": "媒体新闻",
+      "category_id": "ai-nas",
+      "summary": "IT之家 12 月 22 日消息，据 The Verge 报道，美国国家航空航天局（NASA）当地时间 12 月 21 日公布了“火星奥德赛号”（Mars Odyssey）轨道探测器最后传回的一批火星影像。 在长达 25 年的服役生涯中，“奥德赛号”累计绕火星飞行超过 11 万圈，拍摄了超过 150 万张火星地表及大气层的照片，最终于今年 12 月 7 日结束任务。 IT之家注意到，此次公布...",
+      "matched_keywords": [
+        "NAS"
+      ],
+      "info_brief": "绕火星飞行 25 年、拍摄超 150 万张照片，NASA 公布“火星奥德赛号”最后传回的影像。",
+      "opportunity_insight": "关注该品牌在该品类的后续动态，评估其对价格带与流量节奏的边际影响。",
+      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
+    },
+    {
+      "title": "12GB 显存 RTX 3060 显卡跑起 5520 亿参数 DeepSeek，借助 SSD 每秒生成 6 个 Token",
+      "url": "https://www.ithome.com/1/045/534.htm",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "publish_date": "2026-12-22",
+      "category": "媒体新闻",
+      "category_id": "ai-nas",
+      "summary": "IT之家 12 月 22 日消息，据外媒 Tom's Hardware 昨日报道，开源推理引擎 Magnitude 团队用一张 12GB 显存的英伟达 GeForce RTX 3060 显卡，搭配 32GB 内存和一块 PCIe 4.0 固态硬盘， 在本地运行了拥有 5520 亿参数的 DeepSeek V4.1 Flash 1017 模型 ，实测每秒可生成 6 个 Token（词元）。 经...",
+      "matched_keywords": [
+        "硬盘"
+      ],
+      "info_brief": "12GB 显存 RTX 3060 显卡跑起 5520 亿参数 DeepSeek，借助 SSD 每秒生成 6 个 Token。",
+      "opportunity_insight": "关注该品牌在该品类的后续动态，评估其对价格带与流量节奏的边际影响。",
+      "procurement_insight": "认证合规成消费决策核心因素，详情页应强化国标/3C资质曝光，淘汰非标低质SKU。"
+    },
+    {
+      "title": "Private companies will land astronauts on the Moon. But who's calling the shots?",
+      "url": "https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots/",
+      "source": "Ars Technica",
+      "sources": [
+        "Ars Technica"
+      ],
       "publish_date": "2026-12-21",
       "category": "媒体新闻",
-      "category_id": "ai-phone",
-      "summary": "IT之家 12 月 21 日消息，博主 @寒武纪的新房客 在B站发布视频，展示了将诺基亚 N9 的 MeeGo PR1.3 系统移植至一加 6T 手机运行。 开发者表示，目前移植工作已经实现 GPU 驱动，能够正常调用 GPU，不过尚未针对图形性能进行专门优化，后续还需要进一步完善相关工作，待项目成熟后将向社区开源。 值得一提的是，该开发者此前还在今年 9 月发布过一个诺基亚 N9 模拟器项...",
+      "category_id": "ai-nas",
+      "summary": "Agency chief highlights the need for NASA to maintain \"command and control\" of lunar operations.",
       "matched_keywords": [
-        "手机"
+        "NAS"
       ],
-      "info_brief": "诺基亚 N9 经典系统在现代手机上复活：博主将 MeeGo 移植至一加 6T，已成功驱动 GPU。",
+      "info_brief": "Private companies will land astronauts on the Moon. But who's calling the shots?。",
+      "opportunity_insight": "关注该品牌在该品类的后续动态，评估其对价格带与流量节奏的边际影响。",
+      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
+    },
+    {
+      "title": "三星 Exynos 2700 移动处理器发布：第二代 2nm 工艺，GPU 性能最高提升 33%，Galaxy S27 系列手机有望首搭",
+      "url": "https://www.ithome.com/1/045/542.htm",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "publish_date": "2026-12-22",
+      "category": "媒体新闻",
+      "category_id": "ai-pc",
+      "summary": "IT之家 12 月 22 日消息，三星今日正式发布了新一代旗舰移动处理器 Exynos 2700，预计将用于部分 Galaxy S27 系列机型。 作为三星第二代 2nm 移动处理器，Exynos 2700 相较于 Galaxy S26 搭载的 Exynos 2600，在 CPU、GPU 和 NPU 性能方面均有所提升，能效表现也有显著改善。 Exynos 2700 采用三星晶圆代工部门的 ...",
+      "matched_keywords": [
+        "处理器",
+        "NPU"
+      ],
+      "info_brief": "三星 Exynos 2700 移动处理器发布：第二代 2nm 工艺，GPU 性能最高提升 33%，Galaxy S27 系列手机有望首搭。",
       "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
       "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
     },
     {
-      "title": "网友许愿 OSTA 小直屏手机：华为星芒刘赫直言“努力规划了好几次了，真的叫好不叫座”",
-      "url": "https://www.ithome.com/1/044/873.htm",
+      "title": "微软承认部分未经测试的驱动已流入你的 Win11 电脑，明年封堵认证漏洞",
+      "url": "https://www.ithome.com/1/045/536.htm",
       "source": "IT之家",
       "sources": [
         "IT之家"
       ],
-      "publish_date": "2026-12-21",
+      "publish_date": "2026-12-22",
       "category": "媒体新闻",
-      "category_id": "ai-phone",
-      "summary": "IT之家 12 月 21 日消息，华为全新子品牌星芒 OSTA 及品牌首款机型已于今年 11 月正式发布。华为星芒品牌总经理刘赫随后开通了微博，解答用户疑惑。而他也因不回避热议问题而被网友所熟知。 ▲ IT之家开箱：华为全新子品牌星芒 OSTA O1 Pro 手机实拍 IT之家注意到，在刘赫昨日的微博下，有网友询问星芒是否有考虑推出小直屏手机。对此，刘赫回应称：“真心的，我努力规划了好几次了...",
+      "category_id": "ai-pc",
+      "summary": "IT之家 12 月 22 日消息，科技媒体 Windows Latest 昨日（12 月 21 日）发布博文，微软承认由于某个漏洞， 部分未通过 Windows 更新兼容性测试的驱动程序，已经流入消费者的 Windows 11 电脑，而且这些驱动还带有微软的数字签名。 IT之家援引博文介绍，该漏洞出现在“认证签名”（attestation signing）上，这种签名不等于通过 Window...",
       "matched_keywords": [
-        "手机"
+        "电脑"
       ],
-      "info_brief": "网友许愿 OSTA 小直屏手机：华为星芒刘赫直言“努力规划了好几次了，真的叫好不叫座”。",
+      "info_brief": "微软承认部分未经测试的驱动已流入你的 Win11 电脑，明年封堵认证漏洞。",
+      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
+      "procurement_insight": "认证合规成消费决策核心因素，详情页应强化国标/3C资质曝光，淘汰非标低质SKU。"
+    },
+    {
+      "title": "AMD EPYC 9006 SP8 服务器处理器投产，SP7 版本此前已发货",
+      "url": "https://www.ithome.com/1/045/492.htm",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "publish_date": "2026-12-22",
+      "category": "媒体新闻",
+      "category_id": "ai-pc",
+      "summary": "IT之家 12 月 22 日消息，AMD 当地时间 21 日宣布， SP8 平台的 EPYC 9006 服务器 CPU 处理器现已投入生产 ，主打的 128 核型号已达到量产就绪状态，合作伙伴平台预计将于 2027 年上半年开始出货。 AMD 在 \"Zen 6\" EPYC 上采用了差异化的平台策略，SP8 和此前已发货的 SP7 各有特色，面向不同的细分市场。 最大核心数量 内存 PCIe ...",
+      "matched_keywords": [
+        "处理器"
+      ],
+      "info_brief": "AMD EPYC 9006 SP8 服务器处理器投产，SP7 版本此前已发货。",
+      "opportunity_insight": "关注该品牌在该品类的后续动态，评估其对价格带与流量节奏的边际影响。",
+      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
+    },
+    {
+      "title": "Jolla 公布 smartPad 平板电脑：运行 Sailfish OS，可选电子墨水背屏",
+      "url": "https://www.ithome.com/1/045/479.htm",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "publish_date": "2026-12-22",
+      "category": "媒体新闻",
+      "category_id": "ai-pc",
+      "summary": "IT之家 12 月 22 日消息，芬兰企业 Jolla 近日公布了数年来的首款平板电脑 smartPad。其搭载 Jolla 自家 Linux 发行版 Sailfish OS（可通过 AppSupport 运行 Android 应用）， 背部可选装电子墨水屏幕 。 Jolla smartPad 基于联发科技 4nm 中端物联网平台 MT8875 。该芯片集成 4× Arm C1-Pro + ...",
+      "matched_keywords": [
+        "电脑"
+      ],
+      "info_brief": "Jolla 公布 smartPad 平板电脑：运行 Sailfish OS，可选电子墨水背屏。",
+      "opportunity_insight": "智能化升级驱动品类结构变化，具备AI/IoT能力的SKU将吃到结构性红利。",
+      "procurement_insight": "智能化保险柜需求持续升温，建议增加指纹/智能锁SKU占比，匹配中高端家庭客群。"
+    },
+    {
+      "title": "曝英特尔酷睿 Ultra 4000 系列处理器锁定 BCLK 超频功能",
+      "url": "https://www.ithome.com/1/045/472.htm",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "publish_date": "2026-12-22",
+      "category": "媒体新闻",
+      "category_id": "ai-pc",
+      "summary": "IT之家 12 月 22 日消息，消息源 @jaykihn0 于 12 月 20 日在 X 平台发布推文，指出在酷睿 Ultra 4000 系列（Nova Lake-S）处理器上， 英特尔已锁定内部 BCLK 超频功能。 IT之家注：BCLK（Base Clock，基准时钟）是指英特尔平台为 CPU 提供基础频率信号的参考时钟，默认通常是 100 MHz。由于 BCLK 与倍频相乘得到 CP...",
+      "matched_keywords": [
+        "处理器"
+      ],
+      "info_brief": "曝英特尔酷睿 Ultra 4000 系列处理器锁定 BCLK 超频功能。",
+      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
+      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
+    },
+    {
+      "title": "技嘉 AERO AION 游戏笔记本曝光：哑光机身，最高支持 140W 供电",
+      "url": "https://www.ithome.com/1/045/458.htm",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "publish_date": "2026-12-22",
+      "category": "媒体新闻",
+      "category_id": "ai-pc",
+      "summary": "IT之家 12 月 22 日消息，消息源 @94G8LA 昨日（12 月 21 日）在 X 平台发布推文，分享了一组渲染图， 展示了技嘉 AERO AION 游戏笔记本，有望在下月召开的 CES 2027 活动中亮相。 外观上，AERO AION 没有走张扬的电竞路线，改为采用低调的深色哑光机身。顶盖一侧印有 GIGABYTE 标识，中间有一条纤细的金属饰条。 屏幕边框极窄，键盘为无数字键区...",
+      "matched_keywords": [
+        "笔记本"
+      ],
+      "info_brief": "技嘉 AERO AION 游戏笔记本曝光：哑光机身，最高支持 140W 供电。",
+      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
+      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
+    },
+    {
+      "title": "因一颗多余的螺丝，惠普将两款 Chromebook 充电上限限制在 50%",
+      "url": "https://www.ithome.com/1/045/477.htm",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "publish_date": "2026-12-22",
+      "category": "媒体新闻",
+      "category_id": "ai-pc",
+      "summary": "IT之家 12 月 22 日消息，据 Android Authority 报道，由于生产过程中出现装配问题，惠普不得不通过固件更新限制部分 Chromebook 笔记本电脑的电池充电上限，同时对存在安全隐患的设备展开排查。 电池受损是导致便携式电子设备起火的常见原因之一。通常情况下，电池损伤源于用户使用过程中的磕碰或挤压，但惠普此次遇到的问题却发生在生产环节。 IT之家注意到，惠普于 202...",
+      "matched_keywords": [
+        "笔记本",
+        "电脑"
+      ],
+      "info_brief": "因一颗多余的螺丝，惠普将两款 Chromebook 充电上限限制在 50%。",
+      "opportunity_insight": "关注该品牌在该品类的后续动态，评估其对价格带与流量节奏的边际影响。",
+      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
+    },
+    {
+      "title": "三星电子推出 Exynos Modem 2700：支持 3GPP R19，增强卫星互联网能力",
+      "url": "https://www.ithome.com/1/045/549.htm",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "publish_date": "2026-12-22",
+      "category": "媒体新闻",
+      "category_id": "ai-pc",
+      "summary": "IT之家 12 月 22 日消息，三星电子在推出 Exynos 2700 移动处理器的同时也一并公布了与之配套的调制解调器 (Modem) 芯片 Exynos Modem 2700 。该芯片目前也已量产。 Exynos Modem 2700 的诞生意味着 三星电子调整了调制解调器的命名格式 ， 使之与主芯片相匹配 。 Exynos Modem 2700 依旧基于 4nm FinFET 工艺。...",
+      "matched_keywords": [
+        "处理器"
+      ],
+      "info_brief": "三星电子推出 Exynos Modem 2700：支持 3GPP R19，增强卫星互联网能力。",
       "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
       "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
     },
     {
-      "title": "早报｜全球手机产量同比降近两成/微信语音新增清晰度增强/GTA6创美国首发销售纪录",
-      "url": "https://www.ifanr.com/1702325?utm_source=rss&utm_medium=rss&utm_campaign",
+      "title": "解读丨从数字世界到物理世界，手机AI还差多远？",
+      "url": "https://www.leiphone.com/category/industrynews/DitAYUg0NXoqxJaz.html",
+      "source": "雷峰网",
+      "sources": [
+        "雷峰网"
+      ],
+      "publish_date": "2026-12-21",
+      "category": "媒体新闻",
+      "category_id": "ai-phone",
+      "summary": "寻找AI走向物理世界的路径，成为手机厂商的下一步方向。 作者 | 王 亮 编辑 | 马广宇 过去一年，手机行业围绕AI的竞争，正在从让手机变得更“聪明”，转向让AI真正替用户完成任务。在这一段时间内，苹果、华为、vivo、荣耀等手机厂商纷纷加码AI助手，试图重新定义人与手机的交互方式。 反过来看，这场竞争背后，是手机厂商对下一代智能终端的不同想象：AI究竟应该成为一个能操作手机的助手，还是一...",
+      "matched_keywords": [
+        "手机",
+        "手机AI"
+      ],
+      "info_brief": "解读丨从数字世界到物理世界，手机AI还差多远。",
+      "opportunity_insight": "智能化升级驱动品类结构变化，具备AI/IoT能力的SKU将吃到结构性红利。",
+      "procurement_insight": "智能化保险柜需求持续升温，建议增加指纹/智能锁SKU占比，匹配中高端家庭客群。"
+    },
+    {
+      "title": "摩托罗拉首款阔折叠手机：moto razr X 真机图曝光，1 月 7 日开售",
+      "url": "https://www.ithome.com/1/045/454.htm",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "publish_date": "2026-12-22",
+      "category": "媒体新闻",
+      "category_id": "ai-phone",
+      "summary": "IT之家 12 月 22 日消息，数码博主 @小白测评 于 12 月 18 日发布微博，分享了一组渲染图片，展示了摩托罗拉首款阔折叠手机， 该机在中国市场名为 moto razr X，将于 1 月 7 日开售。 IT之家此前报道，联想 moto 已放出预告视频，以“能一手把握的「阔」”为核心主张，首次揭晓新机外观轮廓。 结合此前海外流出的真机与渲染图来看，联想 moto razr X 阔折叠...",
+      "matched_keywords": [
+        "手机"
+      ],
+      "info_brief": "摩托罗拉首款阔折叠手机：moto razr X 真机图曝光，1 月 7 日开售。",
+      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
+      "procurement_insight": "出海动向值得关注，跨境业务可借势品牌外溢效应同步推广国内中高端线。"
+    },
+    {
+      "title": "5000 万新手机将装上「二手内存」，但你先别慌",
+      "url": "https://www.ifanr.com/1702947?utm_source=rss&utm_medium=rss&utm_campaign",
       "source": "爱范儿",
       "sources": [
         "爱范儿"
       ],
-      "publish_date": "2026-12-18",
+      "publish_date": "2026-12-21",
       "category": "媒体新闻",
       "category_id": "ai-phone",
-      "summary": "· 《GTA VI》成为美国历史上首发规模最大的游戏 · 保时捷 CEO：911 永远不会推出纯电版 · 赛力斯首款消费级机器狗 Brio 亮相，搭载豆包大模型 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "summary": "新手机，二手内存？ #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "matched_keywords": [
         "手机"
       ],
-      "info_brief": "早报｜全球手机产量同比降近两成/微信语音新增清晰度增强/GTA6创美国首发销售纪录。",
-      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
-      "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
+      "info_brief": "5000 万新手机将装上「二手内存」，但你先别慌。",
+      "opportunity_insight": "关注该品牌在该品类的后续动态，评估其对价格带与流量节奏的边际影响。",
+      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
     },
     {
-      "title": "大模型摆脱矩阵乘法，研究人员借助英特尔类脑芯片将 AI 推理能耗降低逾 96%",
-      "url": "https://www.ithome.com/1/044/876.htm",
+      "title": "三星 Exynos 2700 移动处理器发布：第二代 2nm 工艺，GPU 性能最高提升 33%，Galaxy S27 系列手机有望首搭",
+      "url": "https://www.ithome.com/1/045/542.htm",
       "source": "IT之家",
       "sources": [
         "IT之家"
       ],
-      "publish_date": "2026-12-21",
+      "publish_date": "2026-12-22",
       "category": "媒体新闻",
       "category_id": "ai-phone",
-      "summary": "IT之家 12 月 21 日消息，尽管 AI 推理对算力的需求低于模型训练，但大规模部署仍需消耗大量电力。为了降低 AI 服务的响应延迟，开发商正考虑在美国各地建设微型数据中心。 就连英伟达也在考虑将 100 多座老旧电信设施改造成微型数据中心，一些经营困难的大麻种植场也有意腾出场地用于改建数据中心。 不过，加州大学圣克鲁兹分校的工程师正在研发一项降低 AI 推理能耗的新技术，有望让智能手机...",
+      "summary": "IT之家 12 月 22 日消息，三星今日正式发布了新一代旗舰移动处理器 Exynos 2700，预计将用于部分 Galaxy S27 系列机型。 作为三星第二代 2nm 移动处理器，Exynos 2700 相较于 Galaxy S26 搭载的 Exynos 2600，在 CPU、GPU 和 NPU 性能方面均有所提升，能效表现也有显著改善。 Exynos 2700 采用三星晶圆代工部门的 ...",
+      "matched_keywords": [
+        "手机"
+      ],
+      "info_brief": "三星 Exynos 2700 移动处理器发布：第二代 2nm 工艺，GPU 性能最高提升 33%，Galaxy S27 系列手机有望首搭。",
+      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
+      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
+    },
+    {
+      "title": "基于 seL4 微内核与摩托罗拉硬件，99 美元 Violet phone 发布",
+      "url": "https://www.ithome.com/1/045/541.htm",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "publish_date": "2026-12-22",
+      "category": "媒体新闻",
+      "category_id": "ai-phone",
+      "summary": "IT之家 12 月 22 日消息，Violet 近日发布了定价 99 美元 （IT之家注：现汇率约合 664.5 元人民币） 的 Violet phone 智能手机。该设备并未选择包括 Linux 在内的任何一种相对主流的移动端操作系统，而是 搭载了基于 seL4 微内核的自有 VioletOS 。 IT之家了解到， seL4 号称世界上全球安全性最高、运行速度最快的操作系统内核 ，其行为合...",
       "matched_keywords": [
         "手机",
         "智能手机"
       ],
-      "info_brief": "大模型摆脱矩阵乘法，研究人员借助英特尔类脑芯片将 AI 推理能耗降低逾 96%。",
-      "opportunity_insight": "智能化升级驱动品类结构变化，具备AI/IoT能力的SKU将吃到结构性红利。",
+      "info_brief": "基于 seL4 微内核与摩托罗拉硬件，99 美元 Violet phone 发布。",
+      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
       "procurement_insight": "智能化保险柜需求持续升温，建议增加指纹/智能锁SKU占比，匹配中高端家庭客群。"
+    },
+    {
+      "title": "【钛晨报】国家发改委加力“四稳”：郑栅洁与5家民企面对面；中国建立新药首发价格形成机制，新规将于明年1月1日起实施；美股2027年休市安排出炉",
+      "url": "https://www.tmtpost.com/8248578.html",
+      "source": "钛媒体",
+      "sources": [
+        "钛媒体"
+      ],
+      "publish_date": "2026-12-22",
+      "category": "媒体新闻",
+      "category_id": "ai-phone",
+      "summary": "台积电拟开辟存储芯片代工新模式，布局3D DRAM与3D SRAM；OpenAI与Anthropic拟向企业出售未公开前沿AI模型访问权限，部分交易或达数亿美元；OpenAI被曝正为三星Galaxy手机开发“Hey ChatGPT”语音唤醒，拟打通5款原生应用；欧盟将审查英伟达130亿美元收购Hugging Face交易；证监会刘铁斌：构建行业人工智能应用健康生态，依法严打利用AI非法荐股等...",
+      "matched_keywords": [
+        "手机"
+      ],
+      "info_brief": "【钛晨报】国家发改委加力“四稳”：郑栅洁与5家民企面对面；中国建立新药首发价格形成机制，新规将于明年1月1日起实施；美股2027年休市安排出炉。",
+      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
+      "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
+    },
+    {
+      "title": "小米 REDMI Note 18 将配“家族最大”7 英寸 OLED 屏，还有 8888mAh 电池",
+      "url": "https://www.ithome.com/1/045/460.htm",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "publish_date": "2026-12-22",
+      "category": "媒体新闻",
+      "category_id": "ai-phone",
+      "summary": "IT之家 12 月 22 日消息，@REDMI红米手机 今天（22 日）上午继续预热新品 REDMI Note 18，这次带来的主要特性是“大屏大电量”： REDMI 最大 7 英寸屏幕、AMOLED 材质 ，以及 同档罕有的 8888mAh 电池 。 预告图显示，这款手机支持 45W 有线快充、22.5W 有线反向充电 ，若四年内电池容量小于 80%，可享免费换电池 1 次；屏幕则具备 1...",
+      "matched_keywords": [
+        "手机"
+      ],
+      "info_brief": "小米 REDMI Note 18 将配“家族最大”7 英寸 OLED 屏，还有 8888mAh 电池。",
+      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
+      "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
     },
     {
       "title": "vivo S70 上手：挂上氙气闪光灯，它想做一台当代「拍立得」",
@@ -205,148 +369,110 @@
       "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
     },
     {
-      "title": "烧几万美元 Token 就能写出华为鸿蒙系统？李楠放话后“认错”，改口费用需要大约 221 万美元",
-      "url": "https://www.ithome.com/1/044/861.htm",
+      "title": "1800nits（并列）最亮 OLED 电竞显示器：华硕 ROG 预热 PG32UCDN",
+      "url": "https://www.ithome.com/1/045/535.htm",
       "source": "IT之家",
       "sources": [
         "IT之家"
       ],
-      "publish_date": "2026-12-21",
+      "publish_date": "2026-12-22",
       "category": "媒体新闻",
-      "category_id": "ai-phone",
-      "summary": "IT之家 12 月 21 日消息，本月 18 日，Angry Miao 创始人、前魅族科技 CMO 李楠在微博放话， 称现今自己烧个几万美金的 Token 就能写出鸿蒙系统 。他认为：“模型，已经吞噬了软件。鸿蒙的研发投入，其实就是前几年技术人员的福利吧。鸿蒙的价值还是在华为的手机还能卖。” 李楠还指出， 写个 OS 不难，但是软件工程和生态建设存在巨大挑战 。他以阿里云 OS 为例，认为当...",
+      "category_id": "gaming-peripherals",
+      "summary": "IT之家 12 月 22 日消息，华硕 (ASUS) 玩家国度 (ROG) 官方今日稍早前再度发布 CES 2027 新品预热。 IT之家注意到，本次预热聚焦显示器新品 ROG Swift OLED PG32UCDN。该产品 （峰值） 亮度可达 1800nits ，是 （并列）最亮 OLED 电竞显示器 ，配备科技感三角底座。 PG32UCDN 的规格此前已有泄露：该型号 基于三星显示 31...",
       "matched_keywords": [
-        "手机"
+        "电竞"
       ],
-      "info_brief": "烧几万美元 Token 就能写出华为鸿蒙系统？李楠放话后“认错”，改口费用需要大约 221 万美元。",
-      "opportunity_insight": "品类边界正在被重构，跨场景组合销售与生态联动成为新增长点。",
-      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
-    },
-    {
-      "title": "极米官宣 MakeZen 激光雕刻机 CES 2027 亮相：内置投影预览定位功能、支持全区域自动对焦",
-      "url": "https://www.ithome.com/1/044/862.htm",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "publish_date": "2026-12-21",
-      "category": "媒体新闻",
-      "category_id": "4k-projector",
-      "summary": "IT之家 12 月 21 日消息，极米（XGIMI）宣布进军激光雕刻设备市场，现已官宣一款 MakeZen 双激光雕刻机，该产品将于 CES 2027 首次亮相。其配备 60W MOPA 激光器和 60W 二极管激光器，并创新性地内置投影系统，可以在正式雕刻前将设计图案直接投射到加工材料表面，帮助用户更直观地完成定位。 极米表示，公司发现部分用户一直在利用旗下投影仪辅助激光雕刻或切割作业，通...",
-      "matched_keywords": [
-        "投影仪"
-      ],
-      "info_brief": "极米官宣 MakeZen 激光雕刻机 CES 2027 亮相：内置投影预览定位功能、支持全区域自动对焦。",
-      "opportunity_insight": "关注该品牌在该品类的后续动态，评估其对价格带与流量节奏的边际影响。",
-      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
-    },
-    {
-      "title": "How you can give your old Apple Watch a new purpose around your home",
-      "url": "https://www.engadget.com/2345227/how-you-can-give-your-old-apple-watch-new-purpose-home/",
-      "source": "Engadget",
-      "sources": [
-        "Engadget"
-      ],
-      "publish_date": "2026-12-21",
-      "category": "媒体新闻",
-      "category_id": "smart-watch",
-      "summary": "Got an old Apple Watch in a drawer? There are some handy ways to put it to work around your home, plus a few limits worth knowing about first.",
-      "matched_keywords": [
-        "Apple Watch"
-      ],
-      "info_brief": "How you can give your old Apple Watch a new purpose around your home。",
-      "opportunity_insight": "关注该品牌在该品类的后续动态，评估其对价格带与流量节奏的边际影响。",
-      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
-    },
-    {
-      "title": "3 cool AI features you can try on your Apple Watch",
-      "url": "https://www.engadget.com/2345350/cool-ai-features-for-apple-watch/",
-      "source": "Engadget",
-      "sources": [
-        "Engadget"
-      ],
-      "publish_date": "2026-12-20",
-      "category": "媒体新闻",
-      "category_id": "smart-watch",
-      "summary": "Apple Intelligence has made its way to the Apple Watch. Here are three AI features to try on the latest models and what you need to run them.",
-      "matched_keywords": [
-        "Apple Watch"
-      ],
-      "info_brief": "3 cool AI features you can try on your Apple Watch。",
-      "opportunity_insight": "关注该品牌在该品类的后续动态，评估其对价格带与流量节奏的边际影响。",
-      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
-    },
-    {
-      "title": "三星两款新 Galaxy Watch 曝光，有望首次支持 5G 网络",
-      "url": "https://www.ithome.com/1/044/855.htm",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "publish_date": "2026-12-20",
-      "category": "媒体新闻",
-      "category_id": "smart-watch",
-      "summary": "IT之家 12 月 21 日消息，今年对三星而言并不轻松，2027 年面临的挑战可能更加严峻。不过，三星似乎并未放缓新品研发的步伐。此前有报道称，三星可能会在明年暂停推出新款 Galaxy Watch 智能手表。然而，最新的供应链信息显示，该公司已经在研发多款新品。 IT之家注意到，SammyGuru 发现了一款尚未发布的 Galaxy Watch 测试样机，型号为 SM-L616U。这批样...",
-      "matched_keywords": [
-        "智能手表",
-        "手表"
-      ],
-      "info_brief": "三星两款新 Galaxy Watch 曝光，有望首次支持 5G 网络。",
+      "info_brief": "1800nits（并列）最亮 OLED 电竞显示器：华硕 ROG 预热 PG32UCDN。",
       "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
       "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
     },
     {
-      "title": "苹果再向监管低头：明年 iOS 将在日本市场向第三方配件开放通知回复、近距离配对等功能",
-      "url": "https://www.ithome.com/1/044/850.htm",
+      "title": "技嘉 AERO AION 游戏笔记本曝光：哑光机身，最高支持 140W 供电",
+      "url": "https://www.ithome.com/1/045/458.htm",
       "source": "IT之家",
       "sources": [
         "IT之家"
       ],
-      "publish_date": "2026-12-20",
+      "publish_date": "2026-12-22",
       "category": "媒体新闻",
-      "category_id": "smart-watch",
-      "summary": "IT之家 12 月 21 日消息，据外媒 9to5Mac 报道，苹果正在扩大 iOS 系统对第三方智能穿戴设备的支持范围， 计划于 2027 年在日本开放通知回复、近距离配对和 Wi-Fi 凭证共享等功能，让其他厂商的智能手表及配件也能使用此前主要面向苹果自家设备开放的系统能力 。 苹果此前多次因平台开放程度问题与监管机构发生争议，其中欧盟曾要求苹果开放 iOS 系统，以改善第三方配件的兼容...",
+      "category_id": "gaming-peripherals",
+      "summary": "IT之家 12 月 22 日消息，消息源 @94G8LA 昨日（12 月 21 日）在 X 平台发布推文，分享了一组渲染图， 展示了技嘉 AERO AION 游戏笔记本，有望在下月召开的 CES 2027 活动中亮相。 外观上，AERO AION 没有走张扬的电竞路线，改为采用低调的深色哑光机身。顶盖一侧印有 GIGABYTE 标识，中间有一条纤细的金属饰条。 屏幕边框极窄，键盘为无数字键区...",
       "matched_keywords": [
-        "智能手表",
-        "手表"
+        "电竞"
       ],
-      "info_brief": "苹果再向监管低头：明年 iOS 将在日本市场向第三方配件开放通知回复、近距离配对等功能。",
+      "info_brief": "技嘉 AERO AION 游戏笔记本曝光：哑光机身，最高支持 140W 供电。",
+      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
+      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
+    },
+    {
+      "title": "摩托罗拉 Moto AI Pin 可穿戴智能吊坠曝光，集成 16MP 方形摄像头",
+      "url": "https://www.ithome.com/1/045/483.htm",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "publish_date": "2026-12-22",
+      "category": "媒体新闻",
+      "category_id": "surveillance",
+      "summary": "IT之家 12 月 22 日消息，外媒 MIXED News 当地时间昨日曝光了摩托罗拉可穿戴智能吊坠 Moto AI Pin。这一设备 集成 16MP 方形摄像头 ，支持 4K 拍摄和录制 (30fps)，具备电子防抖。 可以看到，Moto AI Pin 可选黑 /银配色。其 正面包含一个摄像头窗口和一个白色亮点 ； 侧面则有按键、多个开孔与开槽 ；顶部配备用于系挂的环状结构。 他人隐私永...",
+      "matched_keywords": [
+        "摄像头"
+      ],
+      "info_brief": "摩托罗拉 Moto AI Pin 可穿戴智能吊坠曝光，集成 16MP 方形摄像头。",
       "opportunity_insight": "智能化升级驱动品类结构变化，具备AI/IoT能力的SKU将吃到结构性红利。",
       "procurement_insight": "智能化保险柜需求持续升温，建议增加指纹/智能锁SKU占比，匹配中高端家庭客群。"
     },
     {
-      "title": "末代苹果 iPod touch“逆天改命”：开发者成功为其刷入 iOS 26，整体运行较为流畅",
-      "url": "https://www.ithome.com/1/044/895.htm",
+      "title": "苹果首款“长眼睛”的 AirPods Pro 耳机渲染图曝光，将能“看见”世界",
+      "url": "https://www.ithome.com/1/045/478.htm",
       "source": "IT之家",
       "sources": [
         "IT之家"
       ],
-      "publish_date": "2026-12-21",
+      "publish_date": "2026-12-22",
       "category": "媒体新闻",
       "category_id": "surveillance",
-      "summary": "IT之家 12 月 21 日消息，开发者在B站发布视频，展示其成功为苹果末代 iPod touch（即第七代 iPod touch）移植 iOS 26.6.2 系统，整体运行较为流畅。 据介绍，该项目利用了 Gemini Neon & Carbon 进行辅助，能够顺利调用蓝牙、App Store、重力感应旋转、摄像头调用、亮度调节等功能。 开发者同时表示，目前仍在继续推进所有搭载 A10 芯...",
+      "summary": "IT之家 12 月 22 日消息， 尽管深陷 iOS 26 泄密纠纷 ，不过 Front Page Tech 主播 Jon Prosser 并未停止爆料步伐， 在最新一期渲染视频中，展示了苹果首款带摄像头的 AirPods Pro 耳机。 名称方面，消息称这款耳机在上市后不会叫做 AirPods Pro 4，预估将成为 AirPods Pro 全新衍生产品线，采用 Ultra 或者 Pro ...",
       "matched_keywords": [
         "摄像头"
       ],
-      "info_brief": "末代苹果 iPod touch“逆天改命”：开发者成功为其刷入 iOS 26，整体运行较为流畅。",
+      "info_brief": "苹果首款“长眼睛”的 AirPods Pro 耳机渲染图曝光，将能“看见”世界。",
       "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
-      "procurement_insight": "该品牌资本动作释放扩张信号，建议密切关注其后续渠道与营销投入节奏。"
+      "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
     },
     {
-      "title": "山灵预热 M10 参考级无损音乐播放器本月内上市：4 颗 AK4191 + 4 颗 AK4499EX DAC 设计",
-      "url": "https://www.ithome.com/1/044/882.htm",
+      "title": "5 reasons why your MagSafe wallet won't stay attached (And how to fix it)",
+      "url": "https://www.engadget.com/2345786/reasons-why-magsafe-wallet-wont-attach/",
+      "source": "Engadget",
+      "sources": [
+        "Engadget"
+      ],
+      "publish_date": "2026-12-21",
+      "category": "媒体新闻",
+      "category_id": "magnetic-accessories",
+      "summary": "Is your MagSafe wallet constantly falling off? Learn how to fix common attachment issues caused by cases, dirt, and overfilling to keep your cards secure.",
+      "matched_keywords": [
+        "MagSafe"
+      ],
+      "info_brief": "5 reasons why your MagSafe wallet won't stay attached (And how to fix it)。",
+      "opportunity_insight": "关注该品牌在该品类的后续动态，评估其对价格带与流量节奏的边际影响。",
+      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
+    },
+    {
+      "title": "酷冷至尊温显导风增压套装发售：含风扇导风罩与指针温显仪表盘，599 元",
+      "url": "https://www.ithome.com/1/045/476.htm",
       "source": "IT之家",
       "sources": [
         "IT之家"
       ],
-      "publish_date": "2026-12-21",
+      "publish_date": "2026-12-22",
       "category": "媒体新闻",
-      "category_id": "speaker",
-      "summary": "IT之家 12 月 21 日消息，山灵音响发文，宣布旗下 M10 参考级无损音乐播放器将于本月内正式上市。 该产品采用高强度 CNC 铜合金机身，正面配备一块 6 英寸 2560×1440 分辨率夏普 IPS LCD 面板。使用 4 颗 AK4191 + 4 颗 AK4499EX DAC 设计，配备 AirFlow 自然导流散热系统，并使用外置供电设计。 该机搭载高通 QCS6490 处理器...",
+      "category_id": "magnetic-accessories",
+      "summary": "IT之家 12 月 22 日消息，CoolerMaster（酷码 / 酷冷至尊）昨日推出了温显导风增压套装发售。该套装 由 120mm 风扇导风罩、指针温显仪表盘构成 ，均支持磁吸安装，售价 599 元。 这一风扇导风罩专为标准 120mm 风扇设计，包括底板和 2 种可互换的导风环，其中 〇型环可汇聚吹出的气流 、 格栅定向环则能将风力导向特定硬件 。 指针温显仪表盘则采用 SATA 供电...",
       "matched_keywords": [
-        "音响"
+        "磁吸"
       ],
-      "info_brief": "山灵预热 M10 参考级无损音乐播放器本月内上市：4 颗 AK4191 + 4 颗 AK4499EX DAC 设计。",
+      "info_brief": "酷冷至尊温显导风增压套装发售：含风扇导风罩与指针温显仪表盘，599 元。",
       "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
       "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
     }
