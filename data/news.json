@@ -1,27 +1,8 @@
 {
-  "generated_at": "2026-12-24 04:13:12",
-  "total": 24,
-  "source_count": 9,
+  "generated_at": "2026-12-25 03:50:34",
+  "total": 22,
+  "source_count": 8,
   "items": [
-    {
-      "title": "ASUSTOR 预热 CES 2027：桌面、全闪、机架 NAS 三剑客出展",
-      "url": "https://www.ithome.com/1/046/667.htm",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "publish_date": "2026-12-24",
-      "category": "媒体新闻",
-      "category_id": "ai-nas",
-      "summary": "IT之家 12 月 24 日消息，华硕系网络存储品牌 ASUSTOR（华芸 / 爱速特）本月 18 日宣布，将在明年一月的 CES 2027 消费电子展上展出多款 NAS 新品。 LOCKERSTOR 8 Gen3 (AS6808T) 这款桌面设备基于 AMD 锐龙嵌入式 V3C14 四核处理器， 提供 8+4 盘位 ，拥有 2 个 USB-C 40Gbps、2 个 10GbE RJ-45、...",
-      "matched_keywords": [
-        "NAS",
-        "网络存储"
-      ],
-      "info_brief": "ASUSTOR 预热 CES 2027：桌面、全闪、机架 NAS 三剑客出展。",
-      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
-      "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
-    },
     {
       "title": "Starship’s triumph in Texas this week is a victory for NASA, too",
       "url": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
@@ -59,293 +40,279 @@
       "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
     },
     {
-      "title": "从0.1TOPS到500TOPS，星宸科技的AI野心有多大？",
-      "url": "https://www.leiphone.com/category/chips/ZHRxHSkJLQj4VlP8.html",
-      "source": "雷峰网",
-      "sources": [
-        "雷峰网"
-      ],
-      "publish_date": "2026-12-24",
-      "category": "媒体新闻",
-      "category_id": "ai-glasses",
-      "summary": "“很多朋友会问我， 星宸科技这几年是不是布局得太广？ 会不会战略不聚焦？” 12月23日，在深圳举行的2026星宸科技 Comake 开发者大会上，星宸科技董事长兼总经理林永育主动提起了外界的这一疑问。 林永育的答案是，星宸科技从一开始就不想成为某一个品类的单项冠军，而是要在端边侧主控芯片的市场，做一家平台型芯片公司。 从安防摄像头、扫地机器人、智能眼镜，到辅助驾驶、具身智能机器人和边缘侧大...",
-      "matched_keywords": [
-        "智能眼镜"
-      ],
-      "info_brief": "从0.1TOPS到500TOPS，星宸科技的AI野心有多大。",
-      "opportunity_insight": "智能化升级驱动品类结构变化，具备AI/IoT能力的SKU将吃到结构性红利。",
-      "procurement_insight": "智能化保险柜需求持续升温，建议增加指纹/智能锁SKU占比，匹配中高端家庭客群。"
-    },
-    {
-      "title": "2cm 超薄迷你主机 FEVM FNPH1 在售：搭载 X7 处理器 358H，7499 元起",
-      "url": "https://www.ithome.com/1/046/662.htm",
+      "title": "智能眼镜面临全球范围监管“围堵”，多国针对隐私风险出台禁令或限制令",
+      "url": "https://www.ithome.com/1/047/332.htm",
       "source": "IT之家",
       "sources": [
         "IT之家"
       ],
-      "publish_date": "2026-12-24",
+      "publish_date": "2026-12-25",
+      "category": "媒体新闻",
+      "category_id": "ai-glasses",
+      "summary": "IT之家 12 月 25 日消息，据路透社报道，当地时间 24 日，荷兰法院下令 Meta 立即停止在当地销售智能眼镜，成为全球迄今对摄像头智能眼镜采取的影响范围最广的限制措施之一。 随着 Meta 旗下 Ray-Ban 智能眼镜走向普及，各国政府、法院和监管机构开始审视其隐私风险。监管机构担心，佩戴者可能利用智能眼镜 在他人毫不知情的情况下拍照、录像或录音 。 Meta 则为产品辩护，称智...",
+      "matched_keywords": [
+        "智能眼镜"
+      ],
+      "info_brief": "智能眼镜面临全球范围监管“围堵”，多国针对隐私风险出台禁令或限制令。",
+      "opportunity_insight": "智能化升级驱动品类结构变化，具备AI/IoT能力的SKU将吃到结构性红利。",
+      "procurement_insight": "智能化保险柜需求持续升温，建议增加指纹/智能锁SKU占比，匹配中高端家庭客群。"
+    },
+    {
+      "title": "第二代 2nm GAA 工艺：三星电子披露 Exynos 2700 处理器已量产，换装双 4.24GHz 核心、NPU 能效暴涨 50%",
+      "url": "https://www.ithome.com/1/047/304.htm",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "publish_date": "2026-12-25",
       "category": "媒体新闻",
       "category_id": "ai-pc",
-      "summary": "IT之家 12 月 24 日消息，FEVM（奋威）现已在电商平台销售 FNPH1 迷你主机。该型号基于英特尔酷睿 Ultra X7 处理器 358H，机身三维 120×175×20 (mm)，质量 456g， 支持至高 45W 性能释放 。 FNPH1 板载内存， 提供 3 个 M.2 2280 PCIe 插槽 (Gen5 ×4, Gen4 ×4, Gen4 ×2)，搭载英特尔 BE201 ...",
+      "summary": "IT之家 12 月 25 日消息，据韩媒 The Elec 报道，三星电子现已在其网站披露新一代移动应用处理器（AP）Exynos 2700 的详细规格，该产品主要通过重新设计 AP 与 DRAM 的封装布局改善了散热表现，同步提升了 AI 运算性能与能效。 据介绍，Exynos 2700 采用第二代 2nm GAA（环绕栅极）工艺制造， 是 2025 年发布的 Exynos 2600 的继...",
       "matched_keywords": [
+        "处理器",
+        "NPU"
+      ],
+      "info_brief": "第二代 2nm GAA 工艺：三星电子披露 Exynos 2700 处理器已量产，换装双 4.24GHz 核心、NPU 能效暴涨 50%。",
+      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
+      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
+    },
+    {
+      "title": "联想来酷 GT16 全能本新增 i5-13420H + RTX 3050 (6GB) 配置",
+      "url": "https://www.ithome.com/1/047/295.htm",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "publish_date": "2026-12-25",
+      "category": "媒体新闻",
+      "category_id": "ai-pc",
+      "summary": "IT之家 12 月 25 日消息，联想 (Lenovo) 来酷 (Lecoo) 近日推出了 GT16 独显全能笔记本电脑的新配置，从酷睿 5 205H + RTX 3050 (128bit 4GB) 调整为酷睿 i5-13420H + RTX 3050 (96bit 6GB)。 两款配置的处理器均为 4P+4E 的 8 核心 12 线程， i5-13420H 频率稍低 但有核显；独立显卡方面...",
+      "matched_keywords": [
+        "笔记本",
+        "电脑",
         "处理器"
       ],
-      "info_brief": "2cm 超薄迷你主机 FEVM FNPH1 在售：搭载 X7 处理器 358H，7499 元起。",
+      "info_brief": "联想来酷 GT16 全能本新增 i5-13420H + RTX 3050 (6GB) 配置。",
+      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
+      "procurement_insight": "全能新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
+    },
+    {
+      "title": "IT之家 Windows 版 9.0 重磅上架：WinUI 重构、全功能、Win11/10 专属优化！",
+      "url": "https://www.ithome.com/1/047/297.htm",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "publish_date": "2026-12-25",
+      "category": "媒体新闻",
+      "category_id": "ai-pc",
+      "summary": "距离IT之家 UWP 客户端上一次大版本 7.0 更新，已经过去整整五年。今日，IT之家 Windows 客户端终于以全新面貌 ——9.0 全新 WinUI 重构版，再次和大家见面了，喜欢在电脑上刷IT之家的小伙伴们，快 去商店下载 吧。 抱歉，着实让大家久等了。在此也感谢所有参与内测、公测的家友 —— 大魔导和他的伙伴们 3 个月、1034 次提交，加上大家一条条宝贵的建议和反馈，才有了今...",
+      "matched_keywords": [
+        "电脑"
+      ],
+      "info_brief": "IT之家 Windows 版 9.0 重磅上架：WinUI 重构、全功能、Win11/10 专属优化。",
       "opportunity_insight": "关注该品牌在该品类的后续动态，评估其对价格带与流量节奏的边际影响。",
       "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
     },
     {
-      "title": "极摩客 CES 2027 将展出锐龙 AI Max+ 388 迷你主机，新旗舰 1 月 7 日发布",
-      "url": "https://www.ithome.com/1/046/675.htm",
+      "title": "高盛首席美国经济学家警告：明年消费电子还得涨价",
+      "url": "https://www.ithome.com/1/047/263.htm",
       "source": "IT之家",
       "sources": [
         "IT之家"
       ],
-      "publish_date": "2026-12-24",
+      "publish_date": "2026-12-25",
       "category": "媒体新闻",
       "category_id": "ai-pc",
-      "summary": "IT之家 12 月 24 日消息，极摩客 (GMKtec) 当地时间 23 日宣布，该品牌将于 CES 2027 展示 搭载 AMD 锐龙 AI Max+ 388 的迷你主机 NEO-X3 。该处理器拥有完整 GPU 但 CPU 减少至 8 核，适合游戏等工作负载。 极摩客还将于当地时间 2027 年 1 月 7 日举行旗舰产品发布会， 发布基于下一代计算平台的新旗舰系统 。知名 AMD 嘉...",
+      "summary": "IT之家 12 月 25 日消息，想等硬件降价再升级游戏电脑的消费者，恐怕还要失望一段时间。当地时间 24 日，据《商业内幕》报道，高盛预计 AI 基础设施建设带来的成本压力将 继续传导至消费电子市场 ，2027 年电脑、智能手机等产品的价格仍将上涨。 高盛首席美国经济学家戴维 · 梅里克指出，今年大规模 AI 基础设施建设是推动通胀的重要因素之一，其影响还将 进一步波及消费级硬件 。“AI...",
       "matched_keywords": [
-        "处理器"
+        "电脑"
       ],
-      "info_brief": "极摩客 CES 2027 将展出锐龙 AI Max+ 388 迷你主机，新旗舰 1 月 7 日发布。",
-      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
-      "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
-    },
-    {
-      "title": "小米全国首家城市旗舰店官宣 12 月 31 日在武汉开业，提供热干面风味拿铁",
-      "url": "https://www.ithome.com/1/046/668.htm",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "publish_date": "2026-12-24",
-      "category": "媒体新闻",
-      "category_id": "ai-pc",
-      "summary": "IT之家 12 月 24 日消息，小米公司今日官宣， 小米全国首家城市旗舰店 将于 12 月 31 日在湖北武汉光谷万象天地开业，以“人车家全生态”为核心，打造专属武汉的智能生活体验空间。 小米集团高级副总裁、中国区总裁王晓雁表示，十年来，小米之家稳步升级：实现了从手机、平板、笔记本到电视、冰箱、空调的品类全覆盖，如今汽车也进驻门店，产品生态日趋完善。这一次，小米之家更进一步： 不止陈列产品...",
-      "matched_keywords": [
-        "笔记本"
-      ],
-      "info_brief": "小米全国首家城市旗舰店官宣 12 月 31 日在武汉开业，提供热干面风味拿铁。",
+      "info_brief": "高盛首席美国经济学家警告：明年消费电子还得涨价。",
       "opportunity_insight": "智能化升级驱动品类结构变化，具备AI/IoT能力的SKU将吃到结构性红利。",
       "procurement_insight": "智能化保险柜需求持续升温，建议增加指纹/智能锁SKU占比，匹配中高端家庭客群。"
     },
     {
-      "title": "ASUSTOR 预热 CES 2027：桌面、全闪、机架 NAS 三剑客出展",
-      "url": "https://www.ithome.com/1/046/667.htm",
-      "source": "IT之家",
+      "title": "顶不住AI的压力，手机厂商又打起了砍掉充电器的主意",
+      "url": "https://www.tmtpost.com/8252655.html",
+      "source": "钛媒体",
       "sources": [
-        "IT之家"
+        "钛媒体"
       ],
-      "publish_date": "2026-12-24",
+      "publish_date": "2026-12-25",
       "category": "媒体新闻",
-      "category_id": "ai-pc",
-      "summary": "IT之家 12 月 24 日消息，华硕系网络存储品牌 ASUSTOR（华芸 / 爱速特）本月 18 日宣布，将在明年一月的 CES 2027 消费电子展上展出多款 NAS 新品。 LOCKERSTOR 8 Gen3 (AS6808T) 这款桌面设备基于 AMD 锐龙嵌入式 V3C14 四核处理器， 提供 8+4 盘位 ，拥有 2 个 USB-C 40Gbps、2 个 10GbE RJ-45、...",
+      "category_id": "ai-phone",
+      "summary": "AI产业在疯狂做加法，手机行业却不得不开始做减法。",
       "matched_keywords": [
-        "处理器"
+        "手机"
       ],
-      "info_brief": "ASUSTOR 预热 CES 2027：桌面、全闪、机架 NAS 三剑客出展。",
-      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
-      "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
+      "info_brief": "顶不住AI的压力，手机厂商又打起了砍掉充电器的主意。",
+      "opportunity_insight": "关注该品牌在该品类的后续动态，评估其对价格带与流量节奏的边际影响。",
+      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
     },
     {
-      "title": "华为第三款阔直板登场？nova 17 系列及全场景新品发布会定档明年 1 月 5 日",
-      "url": "https://www.ithome.com/1/046/648.htm",
+      "title": "消息称 Nothing Phone (4c) 手机为 TCL 60R 5G“换壳”：仅充电功率有所区别、摄像头排布方案大致相同",
+      "url": "https://www.ithome.com/1/047/325.htm",
       "source": "IT之家",
       "sources": [
         "IT之家"
       ],
-      "publish_date": "2026-12-24",
+      "publish_date": "2026-12-25",
       "category": "媒体新闻",
-      "category_id": "ai-pc",
-      "summary": "IT之家 12 月 24 日消息，今天（24 日）上午，@华为终端 官微宣布，华为 nova 17 系列及全场景新品发布会定档 2027 年 1 月 5 日 14:30。 参考IT之家此前报道，最新爆料显示，华为 nova 17 系列有“三杯”：标准版和超能版搭载麒麟 9010S 处理器， 而 nova 17 View 阔直板手机疑似会首发麒麟 9015S 处理器 。 此外，爆料称 nova...",
+      "category_id": "ai-phone",
+      "summary": "IT之家 12 月 25 日消息，Nothing 昨晚官宣了 Nothing Phone (4c) 手机，该机将于 12 月 28 日在印度发布， 定位入门市场 。 对此，外媒 Teknovist 指出该机实为 TCL 60R 5G 手机“换壳机”，双方共享同一套硬件配置，仅充电功率有所差异，其中 Nothing Phone (4c) 支持 33W 有线充电，而 TCL 60R 5G 手机支...",
       "matched_keywords": [
-        "处理器"
+        "手机"
       ],
-      "info_brief": "华为第三款阔直板登场？nova 17 系列及全场景新品发布会定档明年 1 月 5 日。",
+      "info_brief": "消息称 Nothing Phone (4c) 手机为 TCL 60R 5G“换壳”：仅充电功率有所区别、摄像头排布方案大致相同。",
       "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
-      "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
+      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
     },
     {
-      "title": "Counterpoint：明年翻新内存手机出货将超 5000 万部，循环经济成 CES 2027 核心看点",
-      "url": "https://www.ithome.com/1/046/640.htm",
+      "title": "荣耀 X10 Note“阔直板”手机预售：9000mAh 大电池 + 骁龙 4 Gen 4，1899 元起（国补后 1614.15 元起）",
+      "url": "https://www.ithome.com/1/047/310.htm",
       "source": "IT之家",
       "sources": [
         "IT之家"
+      ],
+      "publish_date": "2026-12-25",
+      "category": "媒体新闻",
+      "category_id": "ai-phone",
+      "summary": "IT之家 12 月 25 日消息，荣耀 X10 Note“阔直板”手机现已在京东开启预售，12 月 30 日首销，定价 1899 元起，部分地区国补后低至 1614.15 元起，IT之家整理价格如下： 6GB RAM + 128GB 存储空间：1899 元 6GB RAM+256GB 存储空间：2099 元 8GB RAM + 256GB 存储空间：2399 元 8GB RAM + 512G...",
+      "matched_keywords": [
+        "手机"
+      ],
+      "info_brief": "荣耀 X10 Note“阔直板”手机预售：9000mAh 大电池 + 骁龙 4 Gen 4，1899 元起（国补后 1614.15 元起）。",
+      "opportunity_insight": "政策补贴窗口打开，补贴合规SKU将获得流量倾斜，建议优先上架补贴目录商品。",
+      "procurement_insight": "认证合规成消费决策核心因素，详情页应强化国标/3C资质曝光，淘汰非标低质SKU。"
+    },
+    {
+      "title": "今年最让我心动的 AI 手机，没有应用商店，连电话都打不了",
+      "url": "https://www.ifanr.com/1704327?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "sources": [
+        "爱范儿"
       ],
       "publish_date": "2026-12-24",
       "category": "媒体新闻",
       "category_id": "ai-phone",
-      "summary": "IT之家 12 月 24 日消息，2026 年对消费电子行业而言充满不确定性，零部件价格持续上涨，AI 算力扩张也给自然资源带来越来越大的压力。这些压力直接传导到消费者购买决策的两个敏感维度：价格与环境影响。 二手与翻新设备正在成为应对涨价与资源压力的重要路径 。CounterPoint Research 预测，尽管 2026 年全新智能手机出货量下滑，翻新智能手机市场仍将实现 13% 的增...",
+      "summary": "AI 越无所不能，越应该成全人的自由自在。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "matched_keywords": [
+        "手机"
+      ],
+      "info_brief": "今年最让我心动的 AI 手机，没有应用商店，连电话都打不了。",
+      "opportunity_insight": "关注该品牌在该品类的后续动态，评估其对价格带与流量节奏的边际影响。",
+      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
+    },
+    {
+      "title": "高盛首席美国经济学家警告：明年消费电子还得涨价",
+      "url": "https://www.ithome.com/1/047/263.htm",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "publish_date": "2026-12-25",
+      "category": "媒体新闻",
+      "category_id": "ai-phone",
+      "summary": "IT之家 12 月 25 日消息，想等硬件降价再升级游戏电脑的消费者，恐怕还要失望一段时间。当地时间 24 日，据《商业内幕》报道，高盛预计 AI 基础设施建设带来的成本压力将 继续传导至消费电子市场 ，2027 年电脑、智能手机等产品的价格仍将上涨。 高盛首席美国经济学家戴维 · 梅里克指出，今年大规模 AI 基础设施建设是推动通胀的重要因素之一，其影响还将 进一步波及消费级硬件 。“AI...",
       "matched_keywords": [
         "手机",
         "智能手机"
       ],
-      "info_brief": "Counterpoint：明年翻新内存手机出货将超 5000 万部，循环经济成 CES 2027 核心看点。",
+      "info_brief": "高盛首席美国经济学家警告：明年消费电子还得涨价。",
       "opportunity_insight": "智能化升级驱动品类结构变化，具备AI/IoT能力的SKU将吃到结构性红利。",
       "procurement_insight": "智能化保险柜需求持续升温，建议增加指纹/智能锁SKU占比，匹配中高端家庭客群。"
     },
     {
-      "title": "三星 Galaxy XCover 8 三防手机曝光：配橙色镜头环，主打皮实耐用",
-      "url": "https://www.ithome.com/1/046/773.htm",
+      "title": "全新 Pro Max 来了，vivo“耐用科技旗舰”官宣",
+      "url": "https://www.ithome.com/1/047/278.htm",
       "source": "IT之家",
       "sources": [
         "IT之家"
       ],
-      "publish_date": "2026-12-24",
+      "publish_date": "2026-12-25",
       "category": "媒体新闻",
       "category_id": "ai-phone",
-      "summary": "IT之家 12 月 24 日消息，科技媒体 SamMobile 昨日（12 月 23 日）发布博文， 报道称三星 Galaxy XCover 8 三防手机通过蓝牙认证，并分享了一组渲染图。 根据蓝牙技术联盟认证平台显示数据，共列出以下 3 款型号： SM-G586B：国际版 SM-G586U：美国运营商定制版 SM-G586U1：美国工厂解锁版 外观方面，网上流出了一款疑似专为该机设计的保护...",
+      "summary": "IT之家 12 月 25 日消息，vivo 今日发布三张海报，预告了一款“ 耐用科技旗舰 ”，“全新 Pro Max，来了”。 vivo 官方没有公布新机的完整型号，IT之家小伙伴可以猜测一下。vivo 手机三大系列中，主打耐用的预计属于 Y 系列，目前最新型号为 Y600 系列。 博主 @数码闲聊站 曾在 12 月 23 日发布一条爆料信息， 一款万级大电池新机主打抗摔耐用 ，屏幕不仅上了...",
       "matched_keywords": [
         "手机"
       ],
-      "info_brief": "三星 Galaxy XCover 8 三防手机曝光：配橙色镜头环，主打皮实耐用。",
-      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
-      "procurement_insight": "认证合规成消费决策核心因素，详情页应强化国标/3C资质曝光，淘汰非标低质SKU。"
-    },
-    {
-      "title": "GPT-6.3 Astra 学会听声辨字：仅靠手机录下的写字声，AI 就能猜出你写了什么",
-      "url": "https://www.ithome.com/1/046/663.htm",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "publish_date": "2026-12-24",
-      "category": "媒体新闻",
-      "category_id": "ai-phone",
-      "summary": "IT之家 12 月 24 日消息，独立开发者 @strangemodels 于 12 月 21 日发布博文，调用 OpenAI 的 GPT-6.3 Astra 测试， 发现该模型可以只凭书写时发出的声音来还原手写内容。 本次实验只使用普通手机麦克风，不搭建多麦克风阵列，模型只能获得音频，看不到画面。 在项目初期进展并不顺利，在三个单词的测试中，OpenAI 的 GPT-6.3 Astra 全...",
-      "matched_keywords": [
-        "手机"
-      ],
-      "info_brief": "GPT-6.3 Astra 学会听声辨字：仅靠手机录下的写字声，AI 就能猜出你写了什么。",
+      "info_brief": "全新 Pro Max 来了，vivo“耐用科技旗舰”官宣。",
       "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
       "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
     },
     {
-      "title": "终于换造型：摩托罗拉新款 Moto G 手机渲染图曝光，改用圆角方形三摄",
-      "url": "https://www.ithome.com/1/046/644.htm",
+      "title": "Pebble 智能手表迎来重大更新：新增插件功能、定时深色模式、续航暴涨...",
+      "url": "https://www.ithome.com/1/047/261.htm",
       "source": "IT之家",
       "sources": [
         "IT之家"
       ],
-      "publish_date": "2026-12-24",
+      "publish_date": "2026-12-25",
       "category": "媒体新闻",
       "category_id": "ai-phone",
-      "summary": "IT之家 12 月 24 日消息，消息源 Evan Blass 昨日（12 月 23 日）在 X 平台发布推文，分享了一张渲染图，展示了 Moto G 手机照片， 并表示“摩托罗拉终于改变 Moto G 系列手机设计语言”。 IT之家附上相关截图如下： 根据展示的渲染图，Moto G 第一次用上了摩托罗拉其他产品线的设计元素，采用圆角方形摄像头岛造型，此外模组上多了一块金属铭牌。 现有 Mo...",
+      "summary": "IT之家 12 月 25 日消息，Pebble 创始人 Eric Migicovsky 发文，宣布为旗下智能手表引入插件功能，同时还通过软件优化显著延长了手表的电池续航时间。 据 Eric Migicovsky 介绍，插件本质上是一种更便捷的信息展示方式，允许开发者将特定信息添加到智能手表表盘中。 目前，用户可以打开手机上的 Pebble 配套应用，进入“应用（Apps）”>“插件（Plug...",
       "matched_keywords": [
         "手机"
       ],
-      "info_brief": "终于换造型：摩托罗拉新款 Moto G 手机渲染图曝光，改用圆角方形三摄。",
-      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
-      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
+      "info_brief": "Pebble 智能手表迎来重大更新：新增插件功能、定时深色模式、续航暴涨...。",
+      "opportunity_insight": "智能化升级驱动品类结构变化，具备AI/IoT能力的SKU将吃到结构性红利。",
+      "procurement_insight": "智能化保险柜需求持续升温，建议增加指纹/智能锁SKU占比，匹配中高端家庭客群。"
     },
     {
-      "title": "三星 Galaxy S27 系列手机壳曝光：5 种款式，新增 Raspberry 深红色",
-      "url": "https://www.ithome.com/1/046/631.htm",
-      "source": "IT之家",
+      "title": "在眼睛上装一个「阳光闹钟」，我终于不用被刺耳的铃声吵醒了",
+      "url": "https://www.ifanr.com/1704444?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
       "sources": [
-        "IT之家"
+        "爱范儿"
       ],
       "publish_date": "2026-12-24",
       "category": "媒体新闻",
       "category_id": "ai-phone",
-      "summary": "IT之家 12 月 24 日消息，科技媒体 sammyguru 昨日（12 月 23 日）发布博文，报道称三星计划沿用 Galaxy S26 系列方案，为 Galaxy S27 系列旗舰手机推出 5 款手机壳，亮点是新增覆盆子色。 该媒体从三星分销商渠道获悉，三星计划为 Galaxy S27 系列手机推出硅胶磁吸壳、超薄磁吸壳、碳纤维磁吸壳、透明磁吸壳和透明保护壳 5 款手机壳： 款式 材质...",
+      "summary": "睡前戒不掉手机、出差在飞机上睡不着？这款带呼吸灯的眼罩给出了新解法 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "matched_keywords": [
         "手机"
       ],
-      "info_brief": "三星 Galaxy S27 系列手机壳曝光：5 种款式，新增 Raspberry 深红色。",
-      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
-      "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
-    },
-    {
-      "title": "华为第三款阔直板手机来了：nova 17 View 今起开启预订",
-      "url": "https://www.ithome.com/1/046/657.htm",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "publish_date": "2026-12-24",
-      "category": "媒体新闻",
-      "category_id": "ai-phone",
-      "summary": "IT之家 12 月 24 日消息，@华为终端 宣布，华为 nova 17 View 将于 12 月 24 日 12:08 开启预订 。官方为该机推出的宣传语为“打破边界，自成风潮，一握便‘阔’不释手”。 今天早些时候，华为终端宣布，华为 nova 17 系列及全场景新品发布会定档 2027 年 1 月 5 日 14:30 。据悉，nova 17 View 将是继 Pura X View 和星...",
-      "matched_keywords": [
-        "手机"
-      ],
-      "info_brief": "华为第三款阔直板手机来了：nova 17 View 今起开启预订。",
-      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
-      "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
-    },
-    {
-      "title": "某AI公司推「工作禁令」：员工只能干三件事，剩下必须交给AI；腾讯混元裁员40%？知情人士回应：此为谣言；曝京东拟20-30亿元注资追觅",
-      "url": "https://www.leiphone.com/category/zaobao/7Xb7afKa0bzj7OOi.html",
-      "source": "雷峰网",
-      "sources": [
-        "雷峰网"
-      ],
-      "publish_date": "2026-12-24",
-      "category": "媒体新闻",
-      "category_id": "ai-phone",
-      "summary": "要闻提示 1.某AI公司推“工作禁令”：禁止员工不用AI干活，员工只能干三件事，剩下必须交给AI 2.拖欠工资318万元！深圳某游戏代投公司被罚4.5万元 3.曝京东拟 20-30 亿元注资追觅：部分可转债、部分可能是货款 4.腾讯混元裁员40%？知情人士：此前确有架构调整，网传裁员消息为谣言 5.前昆仑行机器人CTO郎咸朋，将加盟无人车公司新石器 6.小米雷军称中国手机市场“最离谱”，竞争...",
-      "matched_keywords": [
-        "手机"
-      ],
-      "info_brief": "某AI公司推「工作禁令」：员工只能干三件事，剩下必须交给AI；腾讯混元裁员40%？知情人士回应：此为谣言；曝京东拟20-30亿元注资追觅。",
+      "info_brief": "在眼睛上装一个「阳光闹钟」，我终于不用被刺耳的铃声吵醒了。",
       "opportunity_insight": "关注该品牌在该品类的后续动态，评估其对价格带与流量节奏的边际影响。",
       "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
     },
     {
-      "title": "小米全国首家城市旗舰店官宣 12 月 31 日在武汉开业，提供热干面风味拿铁",
-      "url": "https://www.ithome.com/1/046/668.htm",
+      "title": "狼蛛 F75V2 三模机械键盘预售：屏显 + 旋钮，到手价 299 元起",
+      "url": "https://www.ithome.com/1/047/308.htm",
       "source": "IT之家",
       "sources": [
         "IT之家"
       ],
-      "publish_date": "2026-12-24",
-      "category": "媒体新闻",
-      "category_id": "ai-phone",
-      "summary": "IT之家 12 月 24 日消息，小米公司今日官宣， 小米全国首家城市旗舰店 将于 12 月 31 日在湖北武汉光谷万象天地开业，以“人车家全生态”为核心，打造专属武汉的智能生活体验空间。 小米集团高级副总裁、中国区总裁王晓雁表示，十年来，小米之家稳步升级：实现了从手机、平板、笔记本到电视、冰箱、空调的品类全覆盖，如今汽车也进驻门店，产品生态日趋完善。这一次，小米之家更进一步： 不止陈列产品...",
-      "matched_keywords": [
-        "手机"
-      ],
-      "info_brief": "小米全国首家城市旗舰店官宣 12 月 31 日在武汉开业，提供热干面风味拿铁。",
-      "opportunity_insight": "智能化升级驱动品类结构变化，具备AI/IoT能力的SKU将吃到结构性红利。",
-      "procurement_insight": "智能化保险柜需求持续升温，建议增加指纹/智能锁SKU占比，匹配中高端家庭客群。"
-    },
-    {
-      "title": "华为第三款阔直板登场？nova 17 系列及全场景新品发布会定档明年 1 月 5 日",
-      "url": "https://www.ithome.com/1/046/648.htm",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "publish_date": "2026-12-24",
-      "category": "媒体新闻",
-      "category_id": "ai-phone",
-      "summary": "IT之家 12 月 24 日消息，今天（24 日）上午，@华为终端 官微宣布，华为 nova 17 系列及全场景新品发布会定档 2027 年 1 月 5 日 14:30。 参考IT之家此前报道，最新爆料显示，华为 nova 17 系列有“三杯”：标准版和超能版搭载麒麟 9010S 处理器， 而 nova 17 View 阔直板手机疑似会首发麒麟 9015S 处理器 。 此外，爆料称 nova...",
-      "matched_keywords": [
-        "手机"
-      ],
-      "info_brief": "华为第三款阔直板登场？nova 17 系列及全场景新品发布会定档明年 1 月 5 日。",
-      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
-      "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
-    },
-    {
-      "title": "再有《CS2》赛事落地中国：StarLadder 群星联赛 S21 明年 10 月 21~24 日举行",
-      "url": "https://www.ithome.com/1/046/646.htm",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "publish_date": "2026-12-24",
+      "publish_date": "2026-12-25",
       "category": "媒体新闻",
       "category_id": "gaming-peripherals",
-      "summary": "IT之家 12 月 24 日消息，电子竞技赛事主办方 StarLadder 当地时间今日宣布，《CS2》赛事 StarSeries（群星联赛）第 21 赛季将于 2027 年 10 月 21~24 日在中国举行。 作为一家成立于 2011 年的老牌电竞赛事组织者，StarLadder 此前曾与中国电竞组织 ImbaTV 合作举办了著名的 SLi 联赛。StarSeries S21 也将是 S...",
+      "summary": "IT之家 12 月 25 日消息，狼蛛 (AULA) 近日启动了三模机械键盘新品 F75V2 的预售。其采用 75% (80) 配列， 集成多功能金属旋钮 、 小 TFT 显示屏 ，到手价为 299 / 319 / 359 元。 F75V2 机身外部拥有 360° 环绕式灯带；内部为 Gasket 固定 + 横向开槽 PC 定位板 + 6 层阻尼填充 结构，PCB 集成下灯位 LED，内置 ...",
       "matched_keywords": [
-        "电竞"
+        "机械键盘"
       ],
-      "info_brief": "再有《CS2》赛事落地中国：StarLadder 群星联赛 S21 明年 10 月 21~24 日举行。",
-      "opportunity_insight": "关注该品牌在该品类的后续动态，评估其对价格带与流量节奏的边际影响。",
-      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
+      "info_brief": "狼蛛 F75V2 三模机械键盘预售：屏显 + 旋钮，到手价 299 元起。",
+      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
+      "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
+    },
+    {
+      "title": "Pebble 智能手表迎来重大更新：新增插件功能、定时深色模式、续航暴涨...",
+      "url": "https://www.ithome.com/1/047/261.htm",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "publish_date": "2026-12-25",
+      "category": "媒体新闻",
+      "category_id": "smart-watch",
+      "summary": "IT之家 12 月 25 日消息，Pebble 创始人 Eric Migicovsky 发文，宣布为旗下智能手表引入插件功能，同时还通过软件优化显著延长了手表的电池续航时间。 据 Eric Migicovsky 介绍，插件本质上是一种更便捷的信息展示方式，允许开发者将特定信息添加到智能手表表盘中。 目前，用户可以打开手机上的 Pebble 配套应用，进入“应用（Apps）”>“插件（Plug...",
+      "matched_keywords": [
+        "智能手表",
+        "手表"
+      ],
+      "info_brief": "Pebble 智能手表迎来重大更新：新增插件功能、定时深色模式、续航暴涨...。",
+      "opportunity_insight": "智能化升级驱动品类结构变化，具备AI/IoT能力的SKU将吃到结构性红利。",
+      "procurement_insight": "智能化保险柜需求持续升温，建议增加指纹/智能锁SKU占比，匹配中高端家庭客群。"
     },
     {
       "title": "我用了一周 ChatGPT 手表，AI 让我的 Apple Watch 重获新生｜AI 器物志",
@@ -367,77 +334,76 @@
       "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
     },
     {
-      "title": "三星 Galaxy Fit4 健身手环偷跑：1.7 英寸屏幕、237mAh 电池",
-      "url": "https://www.ithome.com/1/046/639.htm",
+      "title": "荣耀手表 Fit 6 开售：5ATM 级防水、22 天续航，549 元（国补后 466 元）",
+      "url": "https://www.ithome.com/1/047/327.htm",
       "source": "IT之家",
       "sources": [
         "IT之家"
       ],
-      "publish_date": "2026-12-24",
+      "publish_date": "2026-12-25",
       "category": "媒体新闻",
       "category_id": "smart-watch",
-      "summary": "IT之家 12 月 24 日消息，科技媒体 Android Headline 昨日（12 月 23 日）发布博文，报道称 三星 Galaxy Fit4 健身手环偷跑 ，售价为 159.99 阿塞拜疆马纳特（IT之家注：当前汇率约为 631.11 元人民币）。 阿塞拜疆零售商 Seven Space 提前放出 Galaxy Fit4 商品页面，页面公布了这款健身手环黑色款的渲染图、完整规格和售...",
+      "summary": "IT之家 12 月 25 日消息，荣耀手表 Fit 6 现已在京东发售，这款手表主打“知冷知热、风雪无阻、夯级耐造、放肆玩乐”，号称军规品质， 定价为 549 元 ，部分地区国补后低至 466 元。 京东 荣耀手表 Fit6 549 元起 直达链接 据介绍，荣耀手表 Fit 6 提供苔原绿、峡湾蓝、破晓橙、碳索黑、岩壁黑 5 种配色，尺寸为 47.5×40.73×11.39mm，适配 130...",
       "matched_keywords": [
-        "手环"
+        "手表"
       ],
-      "info_brief": "三星 Galaxy Fit4 健身手环偷跑：1.7 英寸屏幕、237mAh 电池。",
+      "info_brief": "荣耀手表 Fit 6 开售：5ATM 级防水、22 天续航，549 元（国补后 466 元）。",
+      "opportunity_insight": "政策补贴窗口打开，补贴合规SKU将获得流量倾斜，建议优先上架补贴目录商品。",
+      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
+    },
+    {
+      "title": "消息称 Nothing Phone (4c) 手机为 TCL 60R 5G“换壳”：仅充电功率有所区别、摄像头排布方案大致相同",
+      "url": "https://www.ithome.com/1/047/325.htm",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "publish_date": "2026-12-25",
+      "category": "媒体新闻",
+      "category_id": "surveillance",
+      "summary": "IT之家 12 月 25 日消息，Nothing 昨晚官宣了 Nothing Phone (4c) 手机，该机将于 12 月 28 日在印度发布， 定位入门市场 。 对此，外媒 Teknovist 指出该机实为 TCL 60R 5G 手机“换壳机”，双方共享同一套硬件配置，仅充电功率有所差异，其中 Nothing Phone (4c) 支持 33W 有线充电，而 TCL 60R 5G 手机支...",
+      "matched_keywords": [
+        "摄像头"
+      ],
+      "info_brief": "消息称 Nothing Phone (4c) 手机为 TCL 60R 5G“换壳”：仅充电功率有所区别、摄像头排布方案大致相同。",
       "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
       "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
     },
     {
-      "title": "从0.1TOPS到500TOPS，星宸科技的AI野心有多大？",
-      "url": "https://www.leiphone.com/category/chips/ZHRxHSkJLQj4VlP8.html",
-      "source": "雷峰网",
+      "title": "智能眼镜面临全球范围监管“围堵”，多国针对隐私风险出台禁令或限制令",
+      "url": "https://www.ithome.com/1/047/332.htm",
+      "source": "IT之家",
       "sources": [
-        "雷峰网"
+        "IT之家"
       ],
-      "publish_date": "2026-12-24",
+      "publish_date": "2026-12-25",
       "category": "媒体新闻",
       "category_id": "surveillance",
-      "summary": "“很多朋友会问我， 星宸科技这几年是不是布局得太广？ 会不会战略不聚焦？” 12月23日，在深圳举行的2026星宸科技 Comake 开发者大会上，星宸科技董事长兼总经理林永育主动提起了外界的这一疑问。 林永育的答案是，星宸科技从一开始就不想成为某一个品类的单项冠军，而是要在端边侧主控芯片的市场，做一家平台型芯片公司。 从安防摄像头、扫地机器人、智能眼镜，到辅助驾驶、具身智能机器人和边缘侧大...",
+      "summary": "IT之家 12 月 25 日消息，据路透社报道，当地时间 24 日，荷兰法院下令 Meta 立即停止在当地销售智能眼镜，成为全球迄今对摄像头智能眼镜采取的影响范围最广的限制措施之一。 随着 Meta 旗下 Ray-Ban 智能眼镜走向普及，各国政府、法院和监管机构开始审视其隐私风险。监管机构担心，佩戴者可能利用智能眼镜 在他人毫不知情的情况下拍照、录像或录音 。 Meta 则为产品辩护，称智...",
       "matched_keywords": [
-        "摄像头",
-        "安防摄像"
+        "摄像头"
       ],
-      "info_brief": "从0.1TOPS到500TOPS，星宸科技的AI野心有多大。",
+      "info_brief": "智能眼镜面临全球范围监管“围堵”，多国针对隐私风险出台禁令或限制令。",
       "opportunity_insight": "智能化升级驱动品类结构变化，具备AI/IoT能力的SKU将吃到结构性红利。",
       "procurement_insight": "智能化保险柜需求持续升温，建议增加指纹/智能锁SKU占比，匹配中高端家庭客群。"
     },
     {
-      "title": "终于换造型：摩托罗拉新款 Moto G 手机渲染图曝光，改用圆角方形三摄",
-      "url": "https://www.ithome.com/1/046/644.htm",
-      "source": "IT之家",
+      "title": "顶不住AI的压力，手机厂商又打起了砍掉充电器的主意",
+      "url": "https://www.tmtpost.com/8252655.html",
+      "source": "钛媒体",
       "sources": [
-        "IT之家"
+        "钛媒体"
       ],
-      "publish_date": "2026-12-24",
-      "category": "媒体新闻",
-      "category_id": "surveillance",
-      "summary": "IT之家 12 月 24 日消息，消息源 Evan Blass 昨日（12 月 23 日）在 X 平台发布推文，分享了一张渲染图，展示了 Moto G 手机照片， 并表示“摩托罗拉终于改变 Moto G 系列手机设计语言”。 IT之家附上相关截图如下： 根据展示的渲染图，Moto G 第一次用上了摩托罗拉其他产品线的设计元素，采用圆角方形摄像头岛造型，此外模组上多了一块金属铭牌。 现有 Mo...",
-      "matched_keywords": [
-        "摄像头"
-      ],
-      "info_brief": "终于换造型：摩托罗拉新款 Moto G 手机渲染图曝光，改用圆角方形三摄。",
-      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
-      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
-    },
-    {
-      "title": "三星 Galaxy S27 系列手机壳曝光：5 种款式，新增 Raspberry 深红色",
-      "url": "https://www.ithome.com/1/046/631.htm",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "publish_date": "2026-12-24",
+      "publish_date": "2026-12-25",
       "category": "媒体新闻",
       "category_id": "magnetic-accessories",
-      "summary": "IT之家 12 月 24 日消息，科技媒体 sammyguru 昨日（12 月 23 日）发布博文，报道称三星计划沿用 Galaxy S26 系列方案，为 Galaxy S27 系列旗舰手机推出 5 款手机壳，亮点是新增覆盆子色。 该媒体从三星分销商渠道获悉，三星计划为 Galaxy S27 系列手机推出硅胶磁吸壳、超薄磁吸壳、碳纤维磁吸壳、透明磁吸壳和透明保护壳 5 款手机壳： 款式 材质...",
+      "summary": "AI产业在疯狂做加法，手机行业却不得不开始做减法。",
       "matched_keywords": [
-        "磁吸"
+        "充电器"
       ],
-      "info_brief": "三星 Galaxy S27 系列手机壳曝光：5 种款式，新增 Raspberry 深红色。",
-      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
-      "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
+      "info_brief": "顶不住AI的压力，手机厂商又打起了砍掉充电器的主意。",
+      "opportunity_insight": "关注该品牌在该品类的后续动态，评估其对价格带与流量节奏的边际影响。",
+      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
     }
   ]
 }
