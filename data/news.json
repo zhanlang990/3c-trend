@@ -1,8 +1,26 @@
 {
-  "generated_at": "2026-12-25 03:50:34",
-  "total": 22,
+  "generated_at": "2026-12-26 03:48:46",
+  "total": 14,
   "source_count": 8,
   "items": [
+    {
+      "title": "日本智库实探深圳机器人产业链：一小时车程内配套齐全，有时当天就能拿到样品",
+      "url": "https://www.ithome.com/1/047/790.htm",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "publish_date": "2026-12-26",
+      "category": "媒体新闻",
+      "category_id": "cnc",
+      "summary": "IT之家 12 月 26 日消息，日本智库日本损保综研（SOMPO Institute Plus）昨日（12 月 25 日）发布报告，指出人形机器人正依托各国既有产业基础加速形成产业，数据飞轮能否转得更快更大，将成为各方共同的竞争焦点。 报告指出中国凭借制造业集群和政策推动已抢占先机。据 IDC 数据，2026 年上半年全球人形机器人出货量约 2.5 万台，中国厂商占 95% 以上，出货目的...",
+      "matched_keywords": [
+        "制造业"
+      ],
+      "info_brief": "日本智库实探深圳机器人产业链：一小时车程内配套齐全，有时当天就能拿到样品。",
+      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
+      "procurement_insight": "出海动向值得关注，跨境业务可借势品牌外溢效应同步推广国内中高端线。"
+    },
     {
       "title": "Starship’s triumph in Texas this week is a victory for NASA, too",
       "url": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
@@ -40,83 +58,101 @@
       "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
     },
     {
-      "title": "智能眼镜面临全球范围监管“围堵”，多国针对隐私风险出台禁令或限制令",
-      "url": "https://www.ithome.com/1/047/332.htm",
+      "title": "用户反馈其三星 980 PRO SSD 暴毙：寿命只用标称 21.5%，健康度变 0%",
+      "url": "https://www.ithome.com/1/047/785.htm",
       "source": "IT之家",
       "sources": [
         "IT之家"
       ],
-      "publish_date": "2026-12-25",
+      "publish_date": "2026-12-26",
       "category": "媒体新闻",
-      "category_id": "ai-glasses",
-      "summary": "IT之家 12 月 25 日消息，据路透社报道，当地时间 24 日，荷兰法院下令 Meta 立即停止在当地销售智能眼镜，成为全球迄今对摄像头智能眼镜采取的影响范围最广的限制措施之一。 随着 Meta 旗下 Ray-Ban 智能眼镜走向普及，各国政府、法院和监管机构开始审视其隐私风险。监管机构担心，佩戴者可能利用智能眼镜 在他人毫不知情的情况下拍照、录像或录音 。 Meta 则为产品辩护，称智...",
+      "category_id": "ai-nas",
+      "summary": "IT之家 12 月 26 日消息，网友 u/Braynless 昨日（12 月 25 日）在 Reddit 社区发帖，反馈其 1TB 三星 980 PRO 固态硬盘的健康度突然降至 0%，Windows 系统随即弹出硬盘故障警告。 根据帖子内容，该硬盘的累计主机写入量为 129,361GB，运行温度为 55°C，固件版本为 4B2QGXA7。IT之家附上相关截图如下： 使用 CrystalD...",
       "matched_keywords": [
-        "智能眼镜"
+        "硬盘"
       ],
-      "info_brief": "智能眼镜面临全球范围监管“围堵”，多国针对隐私风险出台禁令或限制令。",
-      "opportunity_insight": "智能化升级驱动品类结构变化，具备AI/IoT能力的SKU将吃到结构性红利。",
-      "procurement_insight": "智能化保险柜需求持续升温，建议增加指纹/智能锁SKU占比，匹配中高端家庭客群。"
+      "info_brief": "用户反馈其三星 980 PRO SSD 暴毙：寿命只用标称 21.5%，健康度变 0%。",
+      "opportunity_insight": "关注该品牌在该品类的后续动态，评估其对价格带与流量节奏的边际影响。",
+      "procurement_insight": "认证合规成消费决策核心因素，详情页应强化国标/3C资质曝光，淘汰非标低质SKU。"
     },
     {
-      "title": "第二代 2nm GAA 工艺：三星电子披露 Exynos 2700 处理器已量产，换装双 4.24GHz 核心、NPU 能效暴涨 50%",
-      "url": "https://www.ithome.com/1/047/304.htm",
+      "title": "一枚多余的螺丝或导致电脑起火，惠普在英国召回两款 Chromebook 笔记本",
+      "url": "https://www.ithome.com/1/047/788.htm",
       "source": "IT之家",
       "sources": [
         "IT之家"
       ],
-      "publish_date": "2026-12-25",
+      "publish_date": "2026-12-26",
       "category": "媒体新闻",
       "category_id": "ai-pc",
-      "summary": "IT之家 12 月 25 日消息，据韩媒 The Elec 报道，三星电子现已在其网站披露新一代移动应用处理器（AP）Exynos 2700 的详细规格，该产品主要通过重新设计 AP 与 DRAM 的封装布局改善了散热表现，同步提升了 AI 运算性能与能效。 据介绍，Exynos 2700 采用第二代 2nm GAA（环绕栅极）工艺制造， 是 2025 年发布的 Exynos 2600 的继...",
-      "matched_keywords": [
-        "处理器",
-        "NPU"
-      ],
-      "info_brief": "第二代 2nm GAA 工艺：三星电子披露 Exynos 2700 处理器已量产，换装双 4.24GHz 核心、NPU 能效暴涨 50%。",
-      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
-      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
-    },
-    {
-      "title": "联想来酷 GT16 全能本新增 i5-13420H + RTX 3050 (6GB) 配置",
-      "url": "https://www.ithome.com/1/047/295.htm",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "publish_date": "2026-12-25",
-      "category": "媒体新闻",
-      "category_id": "ai-pc",
-      "summary": "IT之家 12 月 25 日消息，联想 (Lenovo) 来酷 (Lecoo) 近日推出了 GT16 独显全能笔记本电脑的新配置，从酷睿 5 205H + RTX 3050 (128bit 4GB) 调整为酷睿 i5-13420H + RTX 3050 (96bit 6GB)。 两款配置的处理器均为 4P+4E 的 8 核心 12 线程， i5-13420H 频率稍低 但有核显；独立显卡方面...",
+      "summary": "IT之家 12 月 26 日消息，当地时间 23 日，惠普在英国宣布召回 HP Fortis G1m 和 HP Fortis Flip G1m 两款 Chromebook 笔记本电脑，原因是机内一枚未固定的螺丝可能引发火灾。 惠普在 12 月早些时候发布的声明中透露，生产过程中可能有 一枚多余的螺丝遗留在笔记本电脑内部 ，时间一长就可能损坏电池。 惠普最早于 2026 年 10 月发现这一隐...",
       "matched_keywords": [
         "笔记本",
-        "电脑",
-        "处理器"
-      ],
-      "info_brief": "联想来酷 GT16 全能本新增 i5-13420H + RTX 3050 (6GB) 配置。",
-      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
-      "procurement_insight": "全能新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
-    },
-    {
-      "title": "IT之家 Windows 版 9.0 重磅上架：WinUI 重构、全功能、Win11/10 专属优化！",
-      "url": "https://www.ithome.com/1/047/297.htm",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "publish_date": "2026-12-25",
-      "category": "媒体新闻",
-      "category_id": "ai-pc",
-      "summary": "距离IT之家 UWP 客户端上一次大版本 7.0 更新，已经过去整整五年。今日，IT之家 Windows 客户端终于以全新面貌 ——9.0 全新 WinUI 重构版，再次和大家见面了，喜欢在电脑上刷IT之家的小伙伴们，快 去商店下载 吧。 抱歉，着实让大家久等了。在此也感谢所有参与内测、公测的家友 —— 大魔导和他的伙伴们 3 个月、1034 次提交，加上大家一条条宝贵的建议和反馈，才有了今...",
-      "matched_keywords": [
         "电脑"
       ],
-      "info_brief": "IT之家 Windows 版 9.0 重磅上架：WinUI 重构、全功能、Win11/10 专属优化。",
-      "opportunity_insight": "关注该品牌在该品类的后续动态，评估其对价格带与流量节奏的边际影响。",
+      "info_brief": "一枚多余的螺丝或导致电脑起火，惠普在英国召回两款 Chromebook 笔记本。",
+      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
       "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
     },
     {
-      "title": "高盛首席美国经济学家警告：明年消费电子还得涨价",
-      "url": "https://www.ithome.com/1/047/263.htm",
+      "title": "UNITCOM 饭山 PC 集成折叠支架游戏本配置上新，换装 AMD 锐龙 AI 7 450 处理器",
+      "url": "https://www.ithome.com/1/047/806.htm",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "publish_date": "2026-12-26",
+      "category": "媒体新闻",
+      "category_id": "ai-pc",
+      "summary": "IT之家 12 月 26 日消息，继今年 9 月发布的 英特尔酷睿 Ultra 9 处理器 185H 款 后，日本企业 UNITCOM 在年末的 12 月 24 日再次通过旗下 iiyama PC（饭山 PC）品牌推出集成可折叠支架的 LEVEL∞ 游戏笔记本电脑。 这一型号 搭载 AMD 锐龙 AI 7 450 处理器 ，独立显卡为 NVIDIA（英伟达）GeForce RTX 5060 ...",
+      "matched_keywords": [
+        "处理器",
+        "笔记本",
+        "电脑"
+      ],
+      "info_brief": "UNITCOM 饭山 PC 集成折叠支架游戏本配置上新，换装 AMD 锐龙 AI 7 450 处理器。",
+      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
+      "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
+    },
+    {
+      "title": "爱好者开箱 INFOBAR ZERO 手机并成功进入“工厂模式”：显示该机搭载 MT6739 处理器、安卓 12 系统",
+      "url": "https://www.ithome.com/1/047/803.htm",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "publish_date": "2026-12-26",
+      "category": "媒体新闻",
+      "category_id": "ai-pc",
+      "summary": "IT之家 12 月 26 日消息，日本电信运营商 KDDI 于昨日 12 月 25 日推出 INFOBAR ZERO 手机， 新机售价 3.278 万日元 （IT之家注：现汇率约合 1,353 元人民币） 。作为参考，KDDI 上一次发布 INFOBAR 系列手机还是 2018 年的 INFOBAR xv。 在该机发售当天，就有爱好者 kazusa2go 进行开箱，并进入了手机工厂模式。设备...",
+      "matched_keywords": [
+        "处理器"
+      ],
+      "info_brief": "爱好者开箱 INFOBAR ZERO 手机并成功进入“工厂模式”：显示该机搭载 MT6739 处理器、安卓 12 系统。",
+      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
+      "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
+    },
+    {
+      "title": "映泰推出 \"Wildcat Lake\" 工业主板，采用 Thin Mini-ITX 板型",
+      "url": "https://www.ithome.com/1/047/799.htm",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "publish_date": "2026-12-26",
+      "category": "媒体新闻",
+      "category_id": "ai-pc",
+      "summary": "IT之家 12 月 26 日消息，映泰 (BIOSTAR) 本月 24 日宣布推出 BIWCL-IHT 工业主板。其采用 Thin Mini-ITX 板型， 基于第 3 代英特尔酷睿处理器 \"Wildcat Lake\" ，支持 9~24V DC 供电，集成散热器，工作温度 0~60℃。 IT之家注： Thin Mini-ITX 板型的长宽与标准 Mini-ITX 一致，均为 170×170 ...",
+      "matched_keywords": [
+        "处理器"
+      ],
+      "info_brief": "映泰推出 \"Wildcat Lake\" 工业主板，采用 Thin Mini-ITX 板型。",
+      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
+      "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
+    },
+    {
+      "title": "“全球最大、最快商用 AI 芯片”陷入寿命争议，Cerebras 遭投资者集体诉讼",
+      "url": "https://www.ithome.com/1/047/776.htm",
       "source": "IT之家",
       "sources": [
         "IT之家"
@@ -124,67 +160,49 @@
       "publish_date": "2026-12-25",
       "category": "媒体新闻",
       "category_id": "ai-pc",
-      "summary": "IT之家 12 月 25 日消息，想等硬件降价再升级游戏电脑的消费者，恐怕还要失望一段时间。当地时间 24 日，据《商业内幕》报道，高盛预计 AI 基础设施建设带来的成本压力将 继续传导至消费电子市场 ，2027 年电脑、智能手机等产品的价格仍将上涨。 高盛首席美国经济学家戴维 · 梅里克指出，今年大规模 AI 基础设施建设是推动通胀的重要因素之一，其影响还将 进一步波及消费级硬件 。“AI...",
+      "summary": "IT之家 12 月 26 日消息，科技媒体 Tom's Hardware 昨日（12 月 25 日）发布博文，报道称一名 Cerebras 投资者已向美国北加州联邦法院提交拟议集体诉讼， 指控 Cerebras 公司的晶圆级芯片寿命远低于披露水平。 IT之家援引博文介绍，Cerebras 打造的晶圆级人工智能芯片号称“全球最大、速度最快的商用人工智能处理器”，诉讼文件称公司将数据中心设备成本...",
       "matched_keywords": [
-        "电脑"
+        "处理器"
       ],
-      "info_brief": "高盛首席美国经济学家警告：明年消费电子还得涨价。",
-      "opportunity_insight": "智能化升级驱动品类结构变化，具备AI/IoT能力的SKU将吃到结构性红利。",
+      "info_brief": "“全球最大、最快商用 AI 芯片”陷入寿命争议，Cerebras 遭投资者集体诉讼。",
+      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
       "procurement_insight": "智能化保险柜需求持续升温，建议增加指纹/智能锁SKU占比，匹配中高端家庭客群。"
     },
     {
-      "title": "顶不住AI的压力，手机厂商又打起了砍掉充电器的主意",
-      "url": "https://www.tmtpost.com/8252655.html",
-      "source": "钛媒体",
-      "sources": [
-        "钛媒体"
-      ],
-      "publish_date": "2026-12-25",
-      "category": "媒体新闻",
-      "category_id": "ai-phone",
-      "summary": "AI产业在疯狂做加法，手机行业却不得不开始做减法。",
-      "matched_keywords": [
-        "手机"
-      ],
-      "info_brief": "顶不住AI的压力，手机厂商又打起了砍掉充电器的主意。",
-      "opportunity_insight": "关注该品牌在该品类的后续动态，评估其对价格带与流量节奏的边际影响。",
-      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
-    },
-    {
-      "title": "消息称 Nothing Phone (4c) 手机为 TCL 60R 5G“换壳”：仅充电功率有所区别、摄像头排布方案大致相同",
-      "url": "https://www.ithome.com/1/047/325.htm",
+      "title": "OPPO 史上最大电量、A 系列最抗摔手机 A7 Ultra 首销：12000mAh 大电池，国补价 2379.15 元起",
+      "url": "https://www.ithome.com/1/047/807.htm",
       "source": "IT之家",
       "sources": [
         "IT之家"
       ],
-      "publish_date": "2026-12-25",
+      "publish_date": "2026-12-26",
       "category": "媒体新闻",
       "category_id": "ai-phone",
-      "summary": "IT之家 12 月 25 日消息，Nothing 昨晚官宣了 Nothing Phone (4c) 手机，该机将于 12 月 28 日在印度发布， 定位入门市场 。 对此，外媒 Teknovist 指出该机实为 TCL 60R 5G 手机“换壳机”，双方共享同一套硬件配置，仅充电功率有所差异，其中 Nothing Phone (4c) 支持 33W 有线充电，而 TCL 60R 5G 手机支...",
+      "summary": "IT之家 12 月 26 日消息，OPPO A7 Ultra 手机于今天开启首销，该机主打耐用，宣称是“OPPO 史上最抗摔的 A”，定价 3099 元起，首销回馈叠加国补到手价 2379.15 元起。 6GB + 256GB 官方零售价 3099 元，首销回馈叠加国补到手价 2379.15 元 8GB + 256GB 官方零售价 3299 元，首销回馈叠加国补到手价 2549.15 元 1...",
       "matched_keywords": [
         "手机"
       ],
-      "info_brief": "消息称 Nothing Phone (4c) 手机为 TCL 60R 5G“换壳”：仅充电功率有所区别、摄像头排布方案大致相同。",
-      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
-      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
-    },
-    {
-      "title": "荣耀 X10 Note“阔直板”手机预售：9000mAh 大电池 + 骁龙 4 Gen 4，1899 元起（国补后 1614.15 元起）",
-      "url": "https://www.ithome.com/1/047/310.htm",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "publish_date": "2026-12-25",
-      "category": "媒体新闻",
-      "category_id": "ai-phone",
-      "summary": "IT之家 12 月 25 日消息，荣耀 X10 Note“阔直板”手机现已在京东开启预售，12 月 30 日首销，定价 1899 元起，部分地区国补后低至 1614.15 元起，IT之家整理价格如下： 6GB RAM + 128GB 存储空间：1899 元 6GB RAM+256GB 存储空间：2099 元 8GB RAM + 256GB 存储空间：2399 元 8GB RAM + 512G...",
-      "matched_keywords": [
-        "手机"
-      ],
-      "info_brief": "荣耀 X10 Note“阔直板”手机预售：9000mAh 大电池 + 骁龙 4 Gen 4，1899 元起（国补后 1614.15 元起）。",
+      "info_brief": "OPPO 史上最大电量、A 系列最抗摔手机 A7 Ultra 首销：12000mAh 大电池，国补价 2379.15 元起。",
       "opportunity_insight": "政策补贴窗口打开，补贴合规SKU将获得流量倾斜，建议优先上架补贴目录商品。",
       "procurement_insight": "认证合规成消费决策核心因素，详情页应强化国标/3C资质曝光，淘汰非标低质SKU。"
+    },
+    {
+      "title": "爱好者开箱 INFOBAR ZERO 手机并成功进入“工厂模式”：显示该机搭载 MT6739 处理器、安卓 12 系统",
+      "url": "https://www.ithome.com/1/047/803.htm",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "publish_date": "2026-12-26",
+      "category": "媒体新闻",
+      "category_id": "ai-phone",
+      "summary": "IT之家 12 月 26 日消息，日本电信运营商 KDDI 于昨日 12 月 25 日推出 INFOBAR ZERO 手机， 新机售价 3.278 万日元 （IT之家注：现汇率约合 1,353 元人民币） 。作为参考，KDDI 上一次发布 INFOBAR 系列手机还是 2018 年的 INFOBAR xv。 在该机发售当天，就有爱好者 kazusa2go 进行开箱，并进入了手机工厂模式。设备...",
+      "matched_keywords": [
+        "手机"
+      ],
+      "info_brief": "爱好者开箱 INFOBAR ZERO 手机并成功进入“工厂模式”：显示该机搭载 MT6739 处理器、安卓 12 系统。",
+      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
+      "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
     },
     {
       "title": "今年最让我心动的 AI 手机，没有应用商店，连电话都打不了",
@@ -205,61 +223,6 @@
       "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
     },
     {
-      "title": "高盛首席美国经济学家警告：明年消费电子还得涨价",
-      "url": "https://www.ithome.com/1/047/263.htm",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "publish_date": "2026-12-25",
-      "category": "媒体新闻",
-      "category_id": "ai-phone",
-      "summary": "IT之家 12 月 25 日消息，想等硬件降价再升级游戏电脑的消费者，恐怕还要失望一段时间。当地时间 24 日，据《商业内幕》报道，高盛预计 AI 基础设施建设带来的成本压力将 继续传导至消费电子市场 ，2027 年电脑、智能手机等产品的价格仍将上涨。 高盛首席美国经济学家戴维 · 梅里克指出，今年大规模 AI 基础设施建设是推动通胀的重要因素之一，其影响还将 进一步波及消费级硬件 。“AI...",
-      "matched_keywords": [
-        "手机",
-        "智能手机"
-      ],
-      "info_brief": "高盛首席美国经济学家警告：明年消费电子还得涨价。",
-      "opportunity_insight": "智能化升级驱动品类结构变化，具备AI/IoT能力的SKU将吃到结构性红利。",
-      "procurement_insight": "智能化保险柜需求持续升温，建议增加指纹/智能锁SKU占比，匹配中高端家庭客群。"
-    },
-    {
-      "title": "全新 Pro Max 来了，vivo“耐用科技旗舰”官宣",
-      "url": "https://www.ithome.com/1/047/278.htm",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "publish_date": "2026-12-25",
-      "category": "媒体新闻",
-      "category_id": "ai-phone",
-      "summary": "IT之家 12 月 25 日消息，vivo 今日发布三张海报，预告了一款“ 耐用科技旗舰 ”，“全新 Pro Max，来了”。 vivo 官方没有公布新机的完整型号，IT之家小伙伴可以猜测一下。vivo 手机三大系列中，主打耐用的预计属于 Y 系列，目前最新型号为 Y600 系列。 博主 @数码闲聊站 曾在 12 月 23 日发布一条爆料信息， 一款万级大电池新机主打抗摔耐用 ，屏幕不仅上了...",
-      "matched_keywords": [
-        "手机"
-      ],
-      "info_brief": "全新 Pro Max 来了，vivo“耐用科技旗舰”官宣。",
-      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
-      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
-    },
-    {
-      "title": "Pebble 智能手表迎来重大更新：新增插件功能、定时深色模式、续航暴涨...",
-      "url": "https://www.ithome.com/1/047/261.htm",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "publish_date": "2026-12-25",
-      "category": "媒体新闻",
-      "category_id": "ai-phone",
-      "summary": "IT之家 12 月 25 日消息，Pebble 创始人 Eric Migicovsky 发文，宣布为旗下智能手表引入插件功能，同时还通过软件优化显著延长了手表的电池续航时间。 据 Eric Migicovsky 介绍，插件本质上是一种更便捷的信息展示方式，允许开发者将特定信息添加到智能手表表盘中。 目前，用户可以打开手机上的 Pebble 配套应用，进入“应用（Apps）”>“插件（Plug...",
-      "matched_keywords": [
-        "手机"
-      ],
-      "info_brief": "Pebble 智能手表迎来重大更新：新增插件功能、定时深色模式、续航暴涨...。",
-      "opportunity_insight": "智能化升级驱动品类结构变化，具备AI/IoT能力的SKU将吃到结构性红利。",
-      "procurement_insight": "智能化保险柜需求持续升温，建议增加指纹/智能锁SKU占比，匹配中高端家庭客群。"
-    },
-    {
       "title": "在眼睛上装一个「阳光闹钟」，我终于不用被刺耳的铃声吵醒了",
       "url": "https://www.ifanr.com/1704444?utm_source=rss&utm_medium=rss&utm_campaign",
       "source": "爱范儿",
@@ -278,130 +241,20 @@
       "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
     },
     {
-      "title": "狼蛛 F75V2 三模机械键盘预售：屏显 + 旋钮，到手价 299 元起",
-      "url": "https://www.ithome.com/1/047/308.htm",
+      "title": "水月雨「MM3A」五模多用途有源 3 英寸 HiFi 音箱新增京东定制黑色版本，一对定价 699.9 元",
+      "url": "https://www.ithome.com/1/047/813.htm",
       "source": "IT之家",
       "sources": [
         "IT之家"
       ],
-      "publish_date": "2026-12-25",
+      "publish_date": "2026-12-26",
       "category": "媒体新闻",
-      "category_id": "gaming-peripherals",
-      "summary": "IT之家 12 月 25 日消息，狼蛛 (AULA) 近日启动了三模机械键盘新品 F75V2 的预售。其采用 75% (80) 配列， 集成多功能金属旋钮 、 小 TFT 显示屏 ，到手价为 299 / 319 / 359 元。 F75V2 机身外部拥有 360° 环绕式灯带；内部为 Gasket 固定 + 横向开槽 PC 定位板 + 6 层阻尼填充 结构，PCB 集成下灯位 LED，内置 ...",
+      "category_id": "speaker",
+      "summary": "IT之家 12 月 26 日消息，水月雨现已为旗下「MM3A」五模多用途有源 3 英寸 HiFi 音箱新增一款“京东定制黑色版本”，一对定价为 699.9 元。 京东 水月雨 MM3A 京东定制黑色 699.9 元 直达链接 该音箱外观使用原创低衍射多曲面造型，无任何平行面，有效消除内部驻波，整体紧凑小巧，适合桌面摆放。支持 USB、光纤、3.5mm AUX、蓝牙等多种输入方式，并通过 Ap...",
       "matched_keywords": [
-        "机械键盘"
+        "音箱"
       ],
-      "info_brief": "狼蛛 F75V2 三模机械键盘预售：屏显 + 旋钮，到手价 299 元起。",
-      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
-      "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
-    },
-    {
-      "title": "Pebble 智能手表迎来重大更新：新增插件功能、定时深色模式、续航暴涨...",
-      "url": "https://www.ithome.com/1/047/261.htm",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "publish_date": "2026-12-25",
-      "category": "媒体新闻",
-      "category_id": "smart-watch",
-      "summary": "IT之家 12 月 25 日消息，Pebble 创始人 Eric Migicovsky 发文，宣布为旗下智能手表引入插件功能，同时还通过软件优化显著延长了手表的电池续航时间。 据 Eric Migicovsky 介绍，插件本质上是一种更便捷的信息展示方式，允许开发者将特定信息添加到智能手表表盘中。 目前，用户可以打开手机上的 Pebble 配套应用，进入“应用（Apps）”>“插件（Plug...",
-      "matched_keywords": [
-        "智能手表",
-        "手表"
-      ],
-      "info_brief": "Pebble 智能手表迎来重大更新：新增插件功能、定时深色模式、续航暴涨...。",
-      "opportunity_insight": "智能化升级驱动品类结构变化，具备AI/IoT能力的SKU将吃到结构性红利。",
-      "procurement_insight": "智能化保险柜需求持续升温，建议增加指纹/智能锁SKU占比，匹配中高端家庭客群。"
-    },
-    {
-      "title": "我用了一周 ChatGPT 手表，AI 让我的 Apple Watch 重获新生｜AI 器物志",
-      "url": "https://www.ifanr.com/1703895?utm_source=rss&utm_medium=rss&utm_campaign",
-      "source": "爱范儿",
-      "sources": [
-        "爱范儿"
-      ],
-      "publish_date": "2026-12-23",
-      "category": "媒体新闻",
-      "category_id": "smart-watch",
-      "summary": "Apple Watch ，完美的 AI 随身终端 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "matched_keywords": [
-        "Apple Watch",
-        "手表"
-      ],
-      "info_brief": "我用了一周 ChatGPT 手表，AI 让我的 Apple Watch 重获新生｜AI 器物志。",
-      "opportunity_insight": "关注该品牌在该品类的后续动态，评估其对价格带与流量节奏的边际影响。",
-      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
-    },
-    {
-      "title": "荣耀手表 Fit 6 开售：5ATM 级防水、22 天续航，549 元（国补后 466 元）",
-      "url": "https://www.ithome.com/1/047/327.htm",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "publish_date": "2026-12-25",
-      "category": "媒体新闻",
-      "category_id": "smart-watch",
-      "summary": "IT之家 12 月 25 日消息，荣耀手表 Fit 6 现已在京东发售，这款手表主打“知冷知热、风雪无阻、夯级耐造、放肆玩乐”，号称军规品质， 定价为 549 元 ，部分地区国补后低至 466 元。 京东 荣耀手表 Fit6 549 元起 直达链接 据介绍，荣耀手表 Fit 6 提供苔原绿、峡湾蓝、破晓橙、碳索黑、岩壁黑 5 种配色，尺寸为 47.5×40.73×11.39mm，适配 130...",
-      "matched_keywords": [
-        "手表"
-      ],
-      "info_brief": "荣耀手表 Fit 6 开售：5ATM 级防水、22 天续航，549 元（国补后 466 元）。",
-      "opportunity_insight": "政策补贴窗口打开，补贴合规SKU将获得流量倾斜，建议优先上架补贴目录商品。",
-      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
-    },
-    {
-      "title": "消息称 Nothing Phone (4c) 手机为 TCL 60R 5G“换壳”：仅充电功率有所区别、摄像头排布方案大致相同",
-      "url": "https://www.ithome.com/1/047/325.htm",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "publish_date": "2026-12-25",
-      "category": "媒体新闻",
-      "category_id": "surveillance",
-      "summary": "IT之家 12 月 25 日消息，Nothing 昨晚官宣了 Nothing Phone (4c) 手机，该机将于 12 月 28 日在印度发布， 定位入门市场 。 对此，外媒 Teknovist 指出该机实为 TCL 60R 5G 手机“换壳机”，双方共享同一套硬件配置，仅充电功率有所差异，其中 Nothing Phone (4c) 支持 33W 有线充电，而 TCL 60R 5G 手机支...",
-      "matched_keywords": [
-        "摄像头"
-      ],
-      "info_brief": "消息称 Nothing Phone (4c) 手机为 TCL 60R 5G“换壳”：仅充电功率有所区别、摄像头排布方案大致相同。",
-      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
-      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
-    },
-    {
-      "title": "智能眼镜面临全球范围监管“围堵”，多国针对隐私风险出台禁令或限制令",
-      "url": "https://www.ithome.com/1/047/332.htm",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "publish_date": "2026-12-25",
-      "category": "媒体新闻",
-      "category_id": "surveillance",
-      "summary": "IT之家 12 月 25 日消息，据路透社报道，当地时间 24 日，荷兰法院下令 Meta 立即停止在当地销售智能眼镜，成为全球迄今对摄像头智能眼镜采取的影响范围最广的限制措施之一。 随着 Meta 旗下 Ray-Ban 智能眼镜走向普及，各国政府、法院和监管机构开始审视其隐私风险。监管机构担心，佩戴者可能利用智能眼镜 在他人毫不知情的情况下拍照、录像或录音 。 Meta 则为产品辩护，称智...",
-      "matched_keywords": [
-        "摄像头"
-      ],
-      "info_brief": "智能眼镜面临全球范围监管“围堵”，多国针对隐私风险出台禁令或限制令。",
-      "opportunity_insight": "智能化升级驱动品类结构变化，具备AI/IoT能力的SKU将吃到结构性红利。",
-      "procurement_insight": "智能化保险柜需求持续升温，建议增加指纹/智能锁SKU占比，匹配中高端家庭客群。"
-    },
-    {
-      "title": "顶不住AI的压力，手机厂商又打起了砍掉充电器的主意",
-      "url": "https://www.tmtpost.com/8252655.html",
-      "source": "钛媒体",
-      "sources": [
-        "钛媒体"
-      ],
-      "publish_date": "2026-12-25",
-      "category": "媒体新闻",
-      "category_id": "magnetic-accessories",
-      "summary": "AI产业在疯狂做加法，手机行业却不得不开始做减法。",
-      "matched_keywords": [
-        "充电器"
-      ],
-      "info_brief": "顶不住AI的压力，手机厂商又打起了砍掉充电器的主意。",
+      "info_brief": "水月雨「MM3A」五模多用途有源 3 英寸 HiFi 音箱新增京东定制黑色版本，一对定价 699.9 元。",
       "opportunity_insight": "关注该品牌在该品类的后续动态，评估其对价格带与流量节奏的边际影响。",
       "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
     }
