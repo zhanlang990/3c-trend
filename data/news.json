@@ -1,26 +1,8 @@
 {
-  "generated_at": "2026-12-26 03:48:46",
-  "total": 14,
+  "generated_at": "2026-12-27 03:18:36",
+  "total": 13,
   "source_count": 8,
   "items": [
-    {
-      "title": "日本智库实探深圳机器人产业链：一小时车程内配套齐全，有时当天就能拿到样品",
-      "url": "https://www.ithome.com/1/047/790.htm",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "publish_date": "2026-12-26",
-      "category": "媒体新闻",
-      "category_id": "cnc",
-      "summary": "IT之家 12 月 26 日消息，日本智库日本损保综研（SOMPO Institute Plus）昨日（12 月 25 日）发布报告，指出人形机器人正依托各国既有产业基础加速形成产业，数据飞轮能否转得更快更大，将成为各方共同的竞争焦点。 报告指出中国凭借制造业集群和政策推动已抢占先机。据 IDC 数据，2026 年上半年全球人形机器人出货量约 2.5 万台，中国厂商占 95% 以上，出货目的...",
-      "matched_keywords": [
-        "制造业"
-      ],
-      "info_brief": "日本智库实探深圳机器人产业链：一小时车程内配套齐全，有时当天就能拿到样品。",
-      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
-      "procurement_insight": "出海动向值得关注，跨境业务可借势品牌外溢效应同步推广国内中高端线。"
-    },
     {
       "title": "Starship’s triumph in Texas this week is a victory for NASA, too",
       "url": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
@@ -58,45 +40,44 @@
       "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
     },
     {
-      "title": "用户反馈其三星 980 PRO SSD 暴毙：寿命只用标称 21.5%，健康度变 0%",
-      "url": "https://www.ithome.com/1/047/785.htm",
+      "title": "表面可能存在液态水：研究人员用 GPT-6.3 Astra 揪出一颗位于恒星宜居带的潜在系外行星",
+      "url": "https://www.ithome.com/1/048/008.htm",
       "source": "IT之家",
       "sources": [
         "IT之家"
       ],
-      "publish_date": "2026-12-26",
+      "publish_date": "2026-12-27",
       "category": "媒体新闻",
       "category_id": "ai-nas",
-      "summary": "IT之家 12 月 26 日消息，网友 u/Braynless 昨日（12 月 25 日）在 Reddit 社区发帖，反馈其 1TB 三星 980 PRO 固态硬盘的健康度突然降至 0%，Windows 系统随即弹出硬盘故障警告。 根据帖子内容，该硬盘的累计主机写入量为 129,361GB，运行温度为 55°C，固件版本为 4B2QGXA7。IT之家附上相关截图如下： 使用 CrystalD...",
+      "summary": "IT之家 12 月 27 日消息，据外媒 Skydex 报道，研究人员 Emmett Bicker 借助 GPT-6.3 Astra 分析了 NASA TESS（凌日系外行星巡天卫星）在 2018 年至 2025 年间收集的数据， 发现一颗位于恒星宜居带的潜在系外行星，其表面可能存在液态水 。 据介绍，Emmett Bicker 在分析数据时，发现编号为 TIC 38515255 的恒星亮度...",
       "matched_keywords": [
-        "硬盘"
+        "NAS"
       ],
-      "info_brief": "用户反馈其三星 980 PRO SSD 暴毙：寿命只用标称 21.5%，健康度变 0%。",
+      "info_brief": "表面可能存在液态水：研究人员用 GPT-6.3 Astra 揪出一颗位于恒星宜居带的潜在系外行星。",
       "opportunity_insight": "关注该品牌在该品类的后续动态，评估其对价格带与流量节奏的边际影响。",
-      "procurement_insight": "认证合规成消费决策核心因素，详情页应强化国标/3C资质曝光，淘汰非标低质SKU。"
+      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
     },
     {
-      "title": "一枚多余的螺丝或导致电脑起火，惠普在英国召回两款 Chromebook 笔记本",
-      "url": "https://www.ithome.com/1/047/788.htm",
+      "title": "苹果 MacBook 全机型更换触屏时间预测：14 英寸入门 Pro 机型先行，Neo 可能得 2029 年后",
+      "url": "https://www.ithome.com/1/048/006.htm",
       "source": "IT之家",
       "sources": [
         "IT之家"
       ],
-      "publish_date": "2026-12-26",
+      "publish_date": "2026-12-27",
       "category": "媒体新闻",
       "category_id": "ai-pc",
-      "summary": "IT之家 12 月 26 日消息，当地时间 23 日，惠普在英国宣布召回 HP Fortis G1m 和 HP Fortis Flip G1m 两款 Chromebook 笔记本电脑，原因是机内一枚未固定的螺丝可能引发火灾。 惠普在 12 月早些时候发布的声明中透露，生产过程中可能有 一枚多余的螺丝遗留在笔记本电脑内部 ，时间一长就可能损坏电池。 惠普最早于 2026 年 10 月发现这一隐...",
+      "summary": "IT之家 12 月 27 日消息，外媒 9To5Mac 昨日发文，预测苹果 MacBook 全系机型何时更换触屏。作为参考，苹果今秋发布首款触屏 MacBook Pro，市场反应较为平淡。一方面是内存价格持续飙升导致新机售价高昂，另一方面则是苹果并没有充分体现电脑加上触控屏的价值。 无论你是否喜欢用手指点电脑屏幕，如今触控屏已经成为 MacBook 产品线的一部分。彭博社记者马克 · 古尔曼...",
       "matched_keywords": [
-        "笔记本",
         "电脑"
       ],
-      "info_brief": "一枚多余的螺丝或导致电脑起火，惠普在英国召回两款 Chromebook 笔记本。",
+      "info_brief": "苹果 MacBook 全机型更换触屏时间预测：14 英寸入门 Pro 机型先行，Neo 可能得 2029 年后。",
       "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
       "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
     },
     {
-      "title": "UNITCOM 饭山 PC 集成折叠支架游戏本配置上新，换装 AMD 锐龙 AI 7 450 处理器",
-      "url": "https://www.ithome.com/1/047/806.htm",
+      "title": "项目始于 1999 年：去中心化网络 Freenet 1.0 正式发布，用户共同贡献带宽、存储和计算能力",
+      "url": "https://www.ithome.com/1/047/986.htm",
       "source": "IT之家",
       "sources": [
         "IT之家"
@@ -104,105 +85,67 @@
       "publish_date": "2026-12-26",
       "category": "媒体新闻",
       "category_id": "ai-pc",
-      "summary": "IT之家 12 月 26 日消息，继今年 9 月发布的 英特尔酷睿 Ultra 9 处理器 185H 款 后，日本企业 UNITCOM 在年末的 12 月 24 日再次通过旗下 iiyama PC（饭山 PC）品牌推出集成可折叠支架的 LEVEL∞ 游戏笔记本电脑。 这一型号 搭载 AMD 锐龙 AI 7 450 处理器 ，独立显卡为 NVIDIA（英伟达）GeForce RTX 5060 ...",
+      "summary": "IT之家 12 月 26 日消息，去中心化网络项目 Freenet 于当地时间 12 月 25 日正式发布 1.0 版本。 这个最初于 1999 年在爱丁堡大学启动的项目，在经历约 25 年的演进后，终于将一套无需服务器、应用运行在用户电脑上的去中心化网络推到了“正式版”阶段。不过，Freenet 虽然是去中心化网络，但是它并不能让你匿名上网。 该项目由创始人伊恩・克拉克（Ian Clark...",
       "matched_keywords": [
-        "处理器",
-        "笔记本",
         "电脑"
       ],
-      "info_brief": "UNITCOM 饭山 PC 集成折叠支架游戏本配置上新，换装 AMD 锐龙 AI 7 450 处理器。",
+      "info_brief": "项目始于 1999 年：去中心化网络 Freenet 1.0 正式发布，用户共同贡献带宽、存储和计算能力。",
       "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
-      "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
+      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
     },
     {
-      "title": "爱好者开箱 INFOBAR ZERO 手机并成功进入“工厂模式”：显示该机搭载 MT6739 处理器、安卓 12 系统",
-      "url": "https://www.ithome.com/1/047/803.htm",
+      "title": "华为手机首款万级电池容量曝光，消息称 nova 17 超能版将搭载 11200mAh 电池",
+      "url": "https://www.ithome.com/1/048/035.htm",
       "source": "IT之家",
       "sources": [
         "IT之家"
       ],
-      "publish_date": "2026-12-26",
-      "category": "媒体新闻",
-      "category_id": "ai-pc",
-      "summary": "IT之家 12 月 26 日消息，日本电信运营商 KDDI 于昨日 12 月 25 日推出 INFOBAR ZERO 手机， 新机售价 3.278 万日元 （IT之家注：现汇率约合 1,353 元人民币） 。作为参考，KDDI 上一次发布 INFOBAR 系列手机还是 2018 年的 INFOBAR xv。 在该机发售当天，就有爱好者 kazusa2go 进行开箱，并进入了手机工厂模式。设备...",
-      "matched_keywords": [
-        "处理器"
-      ],
-      "info_brief": "爱好者开箱 INFOBAR ZERO 手机并成功进入“工厂模式”：显示该机搭载 MT6739 处理器、安卓 12 系统。",
-      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
-      "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
-    },
-    {
-      "title": "映泰推出 \"Wildcat Lake\" 工业主板，采用 Thin Mini-ITX 板型",
-      "url": "https://www.ithome.com/1/047/799.htm",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "publish_date": "2026-12-26",
-      "category": "媒体新闻",
-      "category_id": "ai-pc",
-      "summary": "IT之家 12 月 26 日消息，映泰 (BIOSTAR) 本月 24 日宣布推出 BIWCL-IHT 工业主板。其采用 Thin Mini-ITX 板型， 基于第 3 代英特尔酷睿处理器 \"Wildcat Lake\" ，支持 9~24V DC 供电，集成散热器，工作温度 0~60℃。 IT之家注： Thin Mini-ITX 板型的长宽与标准 Mini-ITX 一致，均为 170×170 ...",
-      "matched_keywords": [
-        "处理器"
-      ],
-      "info_brief": "映泰推出 \"Wildcat Lake\" 工业主板，采用 Thin Mini-ITX 板型。",
-      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
-      "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
-    },
-    {
-      "title": "“全球最大、最快商用 AI 芯片”陷入寿命争议，Cerebras 遭投资者集体诉讼",
-      "url": "https://www.ithome.com/1/047/776.htm",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "publish_date": "2026-12-25",
-      "category": "媒体新闻",
-      "category_id": "ai-pc",
-      "summary": "IT之家 12 月 26 日消息，科技媒体 Tom's Hardware 昨日（12 月 25 日）发布博文，报道称一名 Cerebras 投资者已向美国北加州联邦法院提交拟议集体诉讼， 指控 Cerebras 公司的晶圆级芯片寿命远低于披露水平。 IT之家援引博文介绍，Cerebras 打造的晶圆级人工智能芯片号称“全球最大、速度最快的商用人工智能处理器”，诉讼文件称公司将数据中心设备成本...",
-      "matched_keywords": [
-        "处理器"
-      ],
-      "info_brief": "“全球最大、最快商用 AI 芯片”陷入寿命争议，Cerebras 遭投资者集体诉讼。",
-      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
-      "procurement_insight": "智能化保险柜需求持续升温，建议增加指纹/智能锁SKU占比，匹配中高端家庭客群。"
-    },
-    {
-      "title": "OPPO 史上最大电量、A 系列最抗摔手机 A7 Ultra 首销：12000mAh 大电池，国补价 2379.15 元起",
-      "url": "https://www.ithome.com/1/047/807.htm",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "publish_date": "2026-12-26",
+      "publish_date": "2026-12-27",
       "category": "媒体新闻",
       "category_id": "ai-phone",
-      "summary": "IT之家 12 月 26 日消息，OPPO A7 Ultra 手机于今天开启首销，该机主打耐用，宣称是“OPPO 史上最抗摔的 A”，定价 3099 元起，首销回馈叠加国补到手价 2379.15 元起。 6GB + 256GB 官方零售价 3099 元，首销回馈叠加国补到手价 2379.15 元 8GB + 256GB 官方零售价 3299 元，首销回馈叠加国补到手价 2549.15 元 1...",
+      "summary": "IT之家 12 月 27 日消息，华为 nova 17 系列及全场景新品发布会已官宣定档 2027 年 1 月 5 日 14:30 举行。 根据规划，华为届时将推出 nova 17 系列手机，目前 17 View 阔直板手机已确认。爆料显示，系列机型还包括 nova 17 超能版和 nova 17 标准版。 IT之家注意到，博主 @熊猫很禿然 今日发文爆料了系列新机的核心参数配置（电池容量和...",
       "matched_keywords": [
         "手机"
       ],
-      "info_brief": "OPPO 史上最大电量、A 系列最抗摔手机 A7 Ultra 首销：12000mAh 大电池，国补价 2379.15 元起。",
-      "opportunity_insight": "政策补贴窗口打开，补贴合规SKU将获得流量倾斜，建议优先上架补贴目录商品。",
+      "info_brief": "华为手机首款万级电池容量曝光，消息称 nova 17 超能版将搭载 11200mAh 电池。",
+      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
+      "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
+    },
+    {
+      "title": "华为 nova 17 View 阔直板手机全版本现身官网，最高 12GB+1TB 规格",
+      "url": "https://www.ithome.com/1/048/025.htm",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "publish_date": "2026-12-27",
+      "category": "媒体新闻",
+      "category_id": "ai-phone",
+      "summary": "IT之家 12 月 27 日消息，华为 nova 17 View 已于 12 月 24 日 12:08 开启预订。这也是华为旗下第三款阔直板手机。 在预订开启当日，nova 17 View 就现身官网，公布了部分参数信息，不过当时公布的内容并不完整。IT之家注意到，华为官网近日悄悄更新了新机详情页，披露了更多 nova 17 View 的规格参数： 颜色 零度白 摩登红 幻夜黑 版本 12G...",
+      "matched_keywords": [
+        "手机"
+      ],
+      "info_brief": "华为 nova 17 View 阔直板手机全版本现身官网，最高 12GB+1TB 规格。",
+      "opportunity_insight": "关注该品牌在该品类的后续动态，评估其对价格带与流量节奏的边际影响。",
       "procurement_insight": "认证合规成消费决策核心因素，详情页应强化国标/3C资质曝光，淘汰非标低质SKU。"
     },
     {
-      "title": "爱好者开箱 INFOBAR ZERO 手机并成功进入“工厂模式”：显示该机搭载 MT6739 处理器、安卓 12 系统",
-      "url": "https://www.ithome.com/1/047/803.htm",
+      "title": "三星 Galaxy S27 Ultra 手机配色曝光：提供蓝黑、奶油、覆盆子红等五款风格可选",
+      "url": "https://www.ithome.com/1/048/005.htm",
       "source": "IT之家",
       "sources": [
         "IT之家"
       ],
-      "publish_date": "2026-12-26",
+      "publish_date": "2026-12-27",
       "category": "媒体新闻",
       "category_id": "ai-phone",
-      "summary": "IT之家 12 月 26 日消息，日本电信运营商 KDDI 于昨日 12 月 25 日推出 INFOBAR ZERO 手机， 新机售价 3.278 万日元 （IT之家注：现汇率约合 1,353 元人民币） 。作为参考，KDDI 上一次发布 INFOBAR 系列手机还是 2018 年的 INFOBAR xv。 在该机发售当天，就有爱好者 kazusa2go 进行开箱，并进入了手机工厂模式。设备...",
+      "summary": "IT之家 12 月 27 日消息，知名爆料人士 Evan Blass 现已在 X 平台曝光了三星 Galaxy S27 Ultra 手机配色信息，相应机型预计提供以下五种配色：水蓝色（Aqua Blue）、蓝黑色（Blue Black）、奶油色（Cream）、香草粉（Pink Vanilla）和覆盆子红（Raspberry）。 IT之家注意到，这些名称与此前曝光的 Galaxy S27 Pr...",
       "matched_keywords": [
         "手机"
       ],
-      "info_brief": "爱好者开箱 INFOBAR ZERO 手机并成功进入“工厂模式”：显示该机搭载 MT6739 处理器、安卓 12 系统。",
-      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
-      "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
+      "info_brief": "三星 Galaxy S27 Ultra 手机配色曝光：提供蓝黑、奶油、覆盆子红等五款风格可选。",
+      "opportunity_insight": "关注该品牌在该品类的后续动态，评估其对价格带与流量节奏的边际影响。",
+      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
     },
     {
       "title": "今年最让我心动的 AI 手机，没有应用商店，连电话都打不了",
@@ -223,6 +166,42 @@
       "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
     },
     {
+      "title": "曝苹果 iPhone Duo 销量最新突破 68 万台，国行定价 15,999 元起",
+      "url": "https://www.ithome.com/1/048/016.htm",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "publish_date": "2026-12-27",
+      "category": "媒体新闻",
+      "category_id": "ai-phone",
+      "summary": "IT之家 12 月 27 日消息，长期关注国内手机市场份额的数码博主 @RD观测 昨日发文，曝光了苹果 iPhone Duo 折叠屏手机的最新销量数据， 截至 2026 年第 50 周（12 月 7 日-12 月 13 日）约 68.78 万台 。 IT之家注：iPhone Duo 采用可折叠设计，配备了苹果迄今面积最大的 iPhone 显示屏。展开状态下，它是迄今最薄的 iPhone，内置...",
+      "matched_keywords": [
+        "手机"
+      ],
+      "info_brief": "曝苹果 iPhone Duo 销量最新突破 68 万台，国行定价 15,999 元起。",
+      "opportunity_insight": "关注该品牌在该品类的后续动态，评估其对价格带与流量节奏的边际影响。",
+      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
+    },
+    {
+      "title": "“全太阳系首发 iOS 加屏下指纹”！小米 REDMI K90 刷入 iOS 26 最新解决 Touch ID 难题",
+      "url": "https://www.ithome.com/1/048/000.htm",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "publish_date": "2026-12-26",
+      "category": "媒体新闻",
+      "category_id": "ai-phone",
+      "summary": "IT之家 12 月 27 日消息，B站 UP 主“iiiiol”昨晚最新分享了小米 REDMI K90 刷入 iOS 26 系统的进展。 该 UP 主直接在标题宣布，这次实现了“ 全太阳系首发 iOS 加屏下指纹 ”。 据介绍，在 AI 的协助下，成功让小米 REDMI K90 手机在 iOS 26 系统下实现了屏下指纹功能，模拟机型为 iPhone 17。从画面可以看到， 这台 K90 手...",
+      "matched_keywords": [
+        "手机"
+      ],
+      "info_brief": "“全太阳系首发 iOS 加屏下指纹”！小米 REDMI K90 刷入 iOS 26 最新解决 Touch ID 难题。",
+      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
+      "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
+    },
+    {
       "title": "在眼睛上装一个「阳光闹钟」，我终于不用被刺耳的铃声吵醒了",
       "url": "https://www.ifanr.com/1704444?utm_source=rss&utm_medium=rss&utm_campaign",
       "source": "爱范儿",
@@ -241,20 +220,20 @@
       "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
     },
     {
-      "title": "水月雨「MM3A」五模多用途有源 3 英寸 HiFi 音箱新增京东定制黑色版本，一对定价 699.9 元",
-      "url": "https://www.ithome.com/1/047/813.htm",
-      "source": "IT之家",
+      "title": "这套挂在墙上的音响，装下了半个世纪的听歌史",
+      "url": "https://www.ifanr.com/1702585?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
       "sources": [
-        "IT之家"
+        "爱范儿"
       ],
       "publish_date": "2026-12-26",
       "category": "媒体新闻",
       "category_id": "speaker",
-      "summary": "IT之家 12 月 26 日消息，水月雨现已为旗下「MM3A」五模多用途有源 3 英寸 HiFi 音箱新增一款“京东定制黑色版本”，一对定价为 699.9 元。 京东 水月雨 MM3A 京东定制黑色 699.9 元 直达链接 该音箱外观使用原创低衍射多曲面造型，无任何平行面，有效消除内部驻波，整体紧凑小巧，适合桌面摆放。支持 USB、光纤、3.5mm AUX、蓝牙等多种输入方式，并通过 Ap...",
+      "summary": "复古，也可以很潮 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "matched_keywords": [
-        "音箱"
+        "音响"
       ],
-      "info_brief": "水月雨「MM3A」五模多用途有源 3 英寸 HiFi 音箱新增京东定制黑色版本，一对定价 699.9 元。",
+      "info_brief": "这套挂在墙上的音响，装下了半个世纪的听歌史。",
       "opportunity_insight": "关注该品牌在该品类的后续动态，评估其对价格带与流量节奏的边际影响。",
       "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
     }
