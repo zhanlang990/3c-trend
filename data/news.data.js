@@ -1,24 +1,24 @@
 /* Auto-loaded by index.html so the page works under file:// without a server. */
 window.__NEWS_DATA__ = {
-  "generated_at": "2026-12-30 04:06:36",
+  "generated_at": "2026-12-31 04:14:31",
   "total": 21,
   "source_count": 8,
   "items": [
     {
-      "title": "Taiwan pulls 47 rooftop satellite antennas over China missile fears",
-      "url": "https://www.tomshardware.com/tech-industry/taiwan-pulls-47-rooftop-satellite-antennas-over-china-missile-fears-stations-were-within-20-kilometers-of-about-70-military-bases",
-      "source": "Tom's Hardware",
+      "title": "A NASA Climate Change Program Is Thriving Under Trump. It’ll Also Help With Spying",
+      "url": "https://www.wired.com/story/nasa-climate-change-program-thriving-under-trump-help-with-spying/",
+      "source": "Wired",
       "sources": [
-        "Tom's Hardware"
+        "Wired"
       ],
-      "publish_date": "2026-12-28",
+      "publish_date": "2026-12-30",
       "category": "媒体新闻",
       "category_id": "ai-nas",
-      "summary": "Taiwan has removed all 47 GEODNET rooftop antennas over fears they could support China’s BeiDou satellite navigation system.",
+      "summary": "Quantum gradiometers allow scientists to track changes in groundwater and melting ice. But they also provide insights into the location of underground bunkers and other buried facilities.",
       "matched_keywords": [
         "NAS"
       ],
-      "info_brief": "Taiwan pulls 47 rooftop satellite antennas over China missile fears。",
+      "info_brief": "A NASA Climate Change Program Is Thriving Under Trump. It’ll Also Help With Spying。",
       "opportunity_insight": "关注该品牌在该品类的后续动态，评估其对价格带与流量节奏的边际影响。",
       "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
     },
@@ -41,60 +41,61 @@ window.__NEWS_DATA__ = {
       "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
     },
     {
-      "title": "本地 AI 算力暴涨 492.31%：英特尔 Nova Lake 迎史诗级 NPU 升级，支持 50MHz 逐级超频微调",
-      "url": "https://www.ithome.com/1/049/461.htm",
+      "title": "英特尔酷睿 Ultra 9 4950H 笔记本处理器跑分首秀：16 核 5.2GHz 睿频",
+      "url": "https://www.ithome.com/1/050/090.htm",
       "source": "IT之家",
       "sources": [
         "IT之家"
       ],
-      "publish_date": "2026-12-30",
+      "publish_date": "2026-12-31",
       "category": "媒体新闻",
       "category_id": "ai-pc",
-      "summary": "IT之家 12 月 30 日消息，消息源 @jaykihn0 昨日（12 月 29 日）在 X 平台发布推文，爆料称英特尔 Nova Lake（即酷睿 Ultra 4000 系列）的第六代 NPU（NPU 6）有望将支持超频， 频率可按 50 MHz 步长逐级调整。 IT之家援引推文介绍，NPU 6 配备 4 个计算单元，多数单元的运行频率为 2.35 GHz，INT8 算力最高可达 77 ...",
+      "summary": "IT之家 12 月 31 日消息，科技媒体 Wccftech 昨日（12 月 30 日）发布博文，报道称英特尔酷睿 Ultra 9 4950H 处理器现身 GeekBench 跑分库， 6.4.0 版本单核成绩为 2,676 分，多核成绩为 16,766 分。 IT之家援引博文介绍，酷睿 Ultra 9 4950H 处理器属于英特尔下一代移动平台 Nova Lake-H 家族，近期虽有大量 ...",
       "matched_keywords": [
-        "NPU"
-      ],
-      "info_brief": "本地 AI 算力暴涨 492.31%：英特尔 Nova Lake 迎史诗级 NPU 升级，支持 50MHz 逐级超频微调。",
-      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
-      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
-    },
-    {
-      "title": "20 → 24 核：英特尔酷睿 Ultra 7 4850K 处理器性能较前代暴涨 32%",
-      "url": "https://www.ithome.com/1/049/459.htm",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "publish_date": "2026-12-30",
-      "category": "媒体新闻",
-      "category_id": "ai-pc",
-      "summary": "IT之家 12 月 30 日消息，科技媒体 Wccftech 昨日（12 月 29 日）发布博文，报道称 英特尔酷睿 Ultra 7 4850K 处理器现身 GeekBench 跑分库 后，近期再次现身 BAPCo CrossMark 2 测试数据库，再度曝光性能成绩。 BAPCo 页面确认，该芯片拥有 24 个核心，由 8 个性能核心、12 个高效核心和 4 个低功耗高效核心组成。测试平台...",
-      "matched_keywords": [
+        "笔记本",
         "处理器"
       ],
-      "info_brief": "20 → 24 核：英特尔酷睿 Ultra 7 4850K 处理器性能较前代暴涨 32%。",
+      "info_brief": "英特尔酷睿 Ultra 9 4950H 笔记本处理器跑分首秀：16 核 5.2GHz 睿频。",
       "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
       "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
     },
     {
-      "title": "七彩虹 1kg 轻薄本源 Air 14 Pro 开卖：搭载 Ultra 7 256V，6299 元起",
-      "url": "https://www.ithome.com/1/049/481.htm",
+      "title": "联想拯救者 Y7000X 游戏本《鸣潮》心月狐定制版预售，14799 元",
+      "url": "https://www.ithome.com/1/050/219.htm",
       "source": "IT之家",
       "sources": [
         "IT之家"
       ],
-      "publish_date": "2026-12-30",
+      "publish_date": "2026-12-31",
       "category": "媒体新闻",
       "category_id": "ai-pc",
-      "summary": "IT之家 12 月 30 日消息，七彩虹 (Colorful) 此前上架的源 Air 14 Pro 轻薄笔记本电脑现已正式开售。其基于英特尔酷睿 Ultra 7 处理器 256V，集成 16GB 内存， 512GB 存储款 6,299 元 、 1TB 存储款 6,699 元 。 京东 七彩虹 源 Air 14 Pro 笔电 6299 元起 直达链接 源 Air 14 Pro 采用镁合金机身，...",
+      "summary": "IT之家 12 月 31 日消息，联想 (Lenovo) 现已启动拯救者 (Legion) Y7000X 游戏笔记本电脑《鸣潮》角色心月狐定制版的预售。 其拥有融入狐尾、毛流、机巧等元素的 定制 UV 喷涂 A 面心月狐纹理 ，搭配 定制 3D 可替换键帽 ，以及包含鼠标垫、立牌、徽章、挂饰、贴纸的 定制联名周边礼盒 。 这一机型采用英特尔酷睿 Ultra 7 处理器 251HX，搭配英伟达...",
       "matched_keywords": [
         "笔记本",
         "电脑",
         "处理器"
       ],
-      "info_brief": "七彩虹 1kg 轻薄本源 Air 14 Pro 开卖：搭载 Ultra 7 256V，6299 元起。",
+      "info_brief": "联想拯救者 Y7000X 游戏本《鸣潮》心月狐定制版预售，14799 元。",
       "opportunity_insight": "关注该品牌在该品类的后续动态，评估其对价格带与流量节奏的边际影响。",
-      "procurement_insight": "认证合规成消费决策核心因素，详情页应强化国标/3C资质曝光，淘汰非标低质SKU。"
+      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
+    },
+    {
+      "title": "OpenAI 硬件副总裁：模型正推动算力基础设施进化，不排除自建晶圆厂可能",
+      "url": "https://www.ithome.com/1/050/101.htm",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "publish_date": "2026-12-31",
+      "category": "媒体新闻",
+      "category_id": "ai-pc",
+      "summary": "IT之家 12 月 31 日消息，据外媒 Semafor 当地时间昨日报道，OpenAI 硬件副总裁 Richard Ho 在近日接受其采访时表示， 人工智能模型正推动该企业的算力物理基础设施的进化 。 这位副总裁表示， AI 优化芯片设计的时代刚刚开始 ： OpenAI 模型已在自有 ASIC 和 AMD 处理器的改进上展现实力 。Richard Ho 称该企业不排除与英伟达、谷歌达成类似...",
+      "matched_keywords": [
+        "处理器"
+      ],
+      "info_brief": "OpenAI 硬件副总裁：模型正推动算力基础设施进化，不排除自建晶圆厂可能。",
+      "opportunity_insight": "智能化升级驱动品类结构变化，具备AI/IoT能力的SKU将吃到结构性红利。",
+      "procurement_insight": "智能化保险柜需求持续升温，建议增加指纹/智能锁SKU占比，匹配中高端家庭客群。"
     },
     {
       "title": "Hobbyists run neural networks and DOOM inside 1985's Super Mario Bros. game",
@@ -133,23 +134,76 @@ window.__NEWS_DATA__ = {
       "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
     },
     {
-      "title": "“耐用五年”成新卖点，手机厂商为何自断财路？",
-      "url": "https://www.tmtpost.com/8257329.html",
-      "source": "钛媒体",
+      "title": "思特威推出 6800 万像素 1:1 方形手机 CMOS 传感器，明年 Q2 量产",
+      "url": "https://www.ithome.com/1/050/148.htm",
+      "source": "IT之家",
       "sources": [
-        "钛媒体"
+        "IT之家"
       ],
-      "publish_date": "2026-12-30",
+      "publish_date": "2026-12-31",
       "category": "媒体新闻",
       "category_id": "ai-phone",
-      "summary": "智能手机，告别“快消时代”。",
+      "summary": "IT之家 12 月 31 日消息，思特威今日推出 6800 万像素 1:1 方形手机应用 CMOS 图像传感器 SC612HS，目前已接受送样， 将于 2027 年第二季度实现量产 。 该传感器光学尺寸为 1/2.55 英寸，像素尺寸 0.61μm，基于思特威 SmartClarity-SL 技术平台打造，采用 Stacked BSI 工艺，搭载 SFCPixel、ColGain HDR 与...",
       "matched_keywords": [
-        "手机",
-        "智能手机"
+        "手机"
       ],
-      "info_brief": "“耐用五年”成新卖点，手机厂商为何自断财路。",
-      "opportunity_insight": "智能化升级驱动品类结构变化，具备AI/IoT能力的SKU将吃到结构性红利。",
-      "procurement_insight": "智能化保险柜需求持续升温，建议增加指纹/智能锁SKU占比，匹配中高端家庭客群。"
+      "info_brief": "思特威推出 6800 万像素 1:1 方形手机 CMOS 传感器，明年 Q2 量产。",
+      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
+      "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
+    },
+    {
+      "title": "安卓运行 iOS 体验大飞跃：iDroid 连发两版，小米 17 手机控制中心帧率提升 233%",
+      "url": "https://www.ithome.com/1/050/144.htm",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "publish_date": "2026-12-31",
+      "category": "媒体新闻",
+      "category_id": "ai-phone",
+      "summary": "IT之家 12 月 31 日消息，开源项目 iDroid 现已更新至 0.14.1 版本，针对小米等安卓手机做了多项图形与性能优化。 IT之家注：iDroid 可以让安卓手机在不刷机、不 root、也不靠模拟 CPU 的情况下，让安卓手机运行苹果的 iOS 系统。 其实现原理是安卓手机和苹果设备使用相同 arm64 CPU 架构，所以 iOS 的代码不用“翻译”，可以直接在手机芯片上跑。该项...",
+      "matched_keywords": [
+        "手机"
+      ],
+      "info_brief": "安卓运行 iOS 体验大飞跃：iDroid 连发两版，小米 17 手机控制中心帧率提升 233%。",
+      "opportunity_insight": "关注该品牌在该品类的后续动态，评估其对价格带与流量节奏的边际影响。",
+      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
+    },
+    {
+      "title": "华为首款万级电池手机今起预订！nova 17 超能版内置 12100mAh“巨鲸”",
+      "url": "https://www.ithome.com/1/050/091.htm",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "publish_date": "2026-12-31",
+      "category": "媒体新闻",
+      "category_id": "ai-phone",
+      "summary": "IT之家 12 月 31 日消息，今天（31 日）上午，华为终端官微宣布：华为 nova 17 超能版手机将拥有“超能续航 + 超强防护”，搭载 12100mAh 巨鲸超大电池 。同时，这款新机将于今天午间 12:08 开启新品预订。 官方暂时没有披露新机的更多配置信息。据IT之家了解，华为 nova 17 系列及全场景新品发布会已定档 2027 年 1 月 5 日 14:30 举行。 @数...",
+      "matched_keywords": [
+        "手机"
+      ],
+      "info_brief": "华为首款万级电池手机今起预订！nova 17 超能版内置 12100mAh“巨鲸”。",
+      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
+      "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
+    },
+    {
+      "title": "背面类 iPhone Air 设计：HMD G55 Pro 手机曝光，7000mAh 打破自家纪录",
+      "url": "https://www.ithome.com/1/050/080.htm",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "publish_date": "2026-12-31",
+      "category": "媒体新闻",
+      "category_id": "ai-phone",
+      "summary": "IT之家 12 月 31 日消息，科技媒体 Notebookcheck 昨日（12 月 30 日）发布博文， 报道称 HMD Global 计划推出 G55 系列手机，包含标准版和 Pro 版本。 其中 HMD G55 标准版内部开发代号为 Solo 2， IT之家曾于 12 月 18 日分享了该手机工程机外观谍照 。 该机型号为 TA-1771，机身正面采用 6.7 英寸 HD+ 120H...",
+      "matched_keywords": [
+        "手机"
+      ],
+      "info_brief": "背面类 iPhone Air 设计：HMD G55 Pro 手机曝光，7000mAh 打破自家纪录。",
+      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
+      "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
     },
     {
       "title": "早报｜手机平板明年退出国补/曝RTX 6090最快明年2月上市/诺兰《奥德赛》今日上线流媒体",
@@ -166,60 +220,6 @@ window.__NEWS_DATA__ = {
         "手机"
       ],
       "info_brief": "早报｜手机平板明年退出国补/曝RTX 6090最快明年2月上市/诺兰《奥德赛》今日上线流媒体。",
-      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
-      "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
-    },
-    {
-      "title": "摩托罗拉首款宽屏折叠手机 Razr Flex 27 偷跑：5000mAh 电池 + 165Hz 高刷屏",
-      "url": "https://www.ithome.com/1/049/451.htm",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "publish_date": "2026-12-29",
-      "category": "媒体新闻",
-      "category_id": "ai-phone",
-      "summary": "IT之家 12 月 30 日消息，科技媒体 GSMArena 昨日（12 月 29 日）发布博文， 报道称摩托罗拉首款宽屏折叠手机 Razr Flex 27 已偷跑现身意大利 eBay 网站。 根据页面显示本次上架产品配色为 Pantone Botanical Garden（绿色），页面只有一张产品图。页面显示 12GB+512GB 标价为 1,796 欧元 （IT之家注：现汇率约合 12,...",
-      "matched_keywords": [
-        "手机"
-      ],
-      "info_brief": "摩托罗拉首款宽屏折叠手机 Razr Flex 27 偷跑：5000mAh 电池 + 165Hz 高刷屏。",
-      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
-      "procurement_insight": "认证合规成消费决策核心因素，详情页应强化国标/3C资质曝光，淘汰非标低质SKU。"
-    },
-    {
-      "title": "IT早报 1230：2027 国补政策公布家电手机燃油车退出；96GB 显存摩尔线程 MTT S180 显卡发布；日媒称中国 AI 向华为半导体集结；美国涉军名单移除长鑫存储...",
-      "url": "https://www.ithome.com/1/049/448.htm",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "publish_date": "2026-12-29",
-      "category": "媒体新闻",
-      "category_id": "ai-phone",
-      "summary": "“IT早报”时间，大家好，现在是 2026 年 12 月 30 日星期三，今天的重要科技资讯有： 1. 2027 年“两新”政策“上新”，新闻联播明确手机等品类不再进入补贴范围 国家发展改革委、财政部于 12 月 28 日联合印发《关于 2027 年实施大规模设备更新和消费品以旧换新政策的通知》（发改环资〔2026〕1897 号），明确 2027 年“两新”政策继续实施，但消费品以旧换新的支...",
-      "matched_keywords": [
-        "手机"
-      ],
-      "info_brief": "IT早报 1230：2027 国补政策公布家电手机燃油车退出；96GB 显存摩尔线程 MTT S180 显卡发布；日媒称中国 AI 向华为半导体集结；美国涉军名单移除长鑫存储...。",
-      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
-      "procurement_insight": "认证合规成消费决策核心因素，详情页应强化国标/3C资质曝光，淘汰非标低质SKU。"
-    },
-    {
-      "title": "Galaxy S27 手机将首发：三星 One UI 9.5 帮你找好最佳构图，再也不怕把人拍丑了",
-      "url": "https://www.ithome.com/1/049/447.htm",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "publish_date": "2026-12-29",
-      "category": "媒体新闻",
-      "category_id": "ai-phone",
-      "summary": "IT之家 12 月 30 日消息，科技媒体 PhoneArena 昨日（12 月 29 日）发布博文，通过挖掘 9.5.00.35 版 Tips 应用程序， 发现了一键取景与多选文本两项 One UI 9.5 新功能，有望随 Galaxy S27 系列手机首发。 一键取景：由相机给出构图建议 报道称一键取景功能关联 Galaxy 手机相机应用中已有的“拍摄建议”设置。该功能开启后，相机会实时...",
-      "matched_keywords": [
-        "手机"
-      ],
-      "info_brief": "Galaxy S27 手机将首发：三星 One UI 9.5 帮你找好最佳构图，再也不怕把人拍丑了。",
       "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
       "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
     },
@@ -242,22 +242,22 @@ window.__NEWS_DATA__ = {
       "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
     },
     {
-      "title": "曝微信 iOS 版灰度测试云端备份聊天记录功能：加密存储、还能帮手机“瘦身”",
-      "url": "https://www.ithome.com/1/049/473.htm",
+      "title": "至高 1000 元，华为 Mate 90 手机全系限时优惠",
+      "url": "https://www.ithome.com/1/050/084.htm",
       "source": "IT之家",
       "sources": [
         "IT之家"
       ],
-      "publish_date": "2026-12-30",
+      "publish_date": "2026-12-31",
       "category": "媒体新闻",
       "category_id": "ai-phone",
-      "summary": "IT之家 12 月 30 日消息，据多名用户 / 博主爆料，微信 iOS 版现已开始灰度测试全新的 聊天记录云端备份 功能。 目前公开的信息显示，该功能可将聊天记录 加密存储至云端 ，仅当前账号可以查看已备份的内容，且支持自动备份。同时，用户还可借助该功能优化微信使用的空间。若设备空间不足，聊天中的图片、视频和文件将自动替换为适用于设备的较小版本，原始图片、视频和文件 可随时从云空间恢复 。...",
+      "summary": "IT之家 12 月 31 日消息，华为官网今日推出 Mate 90 系列新年特惠，至高可享 1000 元限时优惠，活动时间 2026 年 12 月 31 日 ~2027 年 2 月 28 日。 其中， Mate 90 Pro Max 典藏降价 1000 元 ，Mate 90 Pro Max 降价 800 元，Mate 90 Pro 降价 500 元，Mate 90 降价 500 元。此外，京...",
       "matched_keywords": [
         "手机"
       ],
-      "info_brief": "曝微信 iOS 版灰度测试云端备份聊天记录功能：加密存储、还能帮手机“瘦身”。",
-      "opportunity_insight": "关注该品牌在该品类的后续动态，评估其对价格带与流量节奏的边际影响。",
-      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
+      "info_brief": "至高 1000 元，华为 Mate 90 手机全系限时优惠。",
+      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
+      "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
     },
     {
       "title": "当 AI 成为密码学「破壁人」，手机安全的底牌是什么？",
@@ -278,110 +278,111 @@ window.__NEWS_DATA__ = {
       "procurement_insight": "出海动向值得关注，跨境业务可借势品牌外溢效应同步推广国内中高端线。"
     },
     {
-      "title": "荣耀平板 X10 Note 开售：7.5 英寸屏、9000mAh 电池加持，国补到手 1614.15 元起",
-      "url": "https://www.ithome.com/1/049/482.htm",
+      "title": "“7 天”到底怎么算？女子花 1.6 万买苹果 iPhone Duo 遇退货扯皮",
+      "url": "https://www.ithome.com/1/050/150.htm",
       "source": "IT之家",
       "sources": [
         "IT之家"
       ],
-      "publish_date": "2026-12-30",
+      "publish_date": "2026-12-31",
       "category": "媒体新闻",
       "category_id": "ai-phone",
-      "summary": "IT之家 12 月 30 日消息，荣耀平板 X10 Note 于今天（30 日）上午正式开售，新品国补到手价 1614.15 元起，官方将其定位为“小平板，更是大手机”。 6GB RAM + 128GB 存储空间：1899 元（国补到手价 1614.15 元） 6GB RAM+256GB 存储空间：2099 元（国补到手价 1784.15 元） 8GB RAM + 256GB 存储空间：23...",
+      "summary": "IT之家 12 月 31 日消息，红星新闻今天（12 月 31 日）报道，上海一位消费者花费 1.6 万余元购买 iPhone Duo， 使用不到一周就出现屏幕鼓包、机身发烫等问题。她与门店在“7 天退货期如何起算”上产生分歧，目前手机仍在返厂检测中。 刘女士于 12 月 21 日下午 1 点 35 分在佩知 Apple 授权专营店（世博源店）购买了一台 512G 版 iPhone Duo。...",
       "matched_keywords": [
         "手机"
       ],
-      "info_brief": "荣耀平板 X10 Note 开售：7.5 英寸屏、9000mAh 电池加持，国补到手 1614.15 元起。",
-      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
-      "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
-    },
-    {
-      "title": "入戏太深：30 岁夫妻沉迷短剧“狗血反转”，互相猜疑到失眠崩溃双双就医",
-      "url": "https://www.ithome.com/1/049/463.htm",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "publish_date": "2026-12-30",
-      "category": "媒体新闻",
-      "category_id": "ai-phone",
-      "summary": "IT之家 12 月 30 日消息，@荔枝新闻 昨日（12 月 29 日）发布博文，报道称一对约 30 岁的夫妻因沉迷短剧，出现互相猜疑、试探，最终失眠、情绪崩溃，双双到医院就诊。经心理医生开导后，两人的症状有所缓解。 IT之家附上相关视频如下： 报道称夫妻两人起初只是在闲暇时随手刷短剧打发时间。后来发展到吃饭、睡前都抱着手机，长时间沉浸在各类冲突、反转的剧情里，思想在潜移默化中受到影响。 此...",
-      "matched_keywords": [
-        "手机"
-      ],
-      "info_brief": "入戏太深：30 岁夫妻沉迷短剧“狗血反转”，互相猜疑到失眠崩溃双双就医。",
-      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
-      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
-    },
-    {
-      "title": "技嘉发布 7 款 CES 2027 电竞显示器新品：6 款 OLED + 1 款 IPS LCD",
-      "url": "https://www.ithome.com/1/049/518.htm",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "publish_date": "2026-12-30",
-      "category": "媒体新闻",
-      "category_id": "gaming-peripherals",
-      "summary": "IT之家 12 月 30 日消息，技嘉 (GIGABYTE) 提前发布了 7 款将于 CES 2027 正式亮相的电竞显示器新品，包括 6 款 OLED 面板型号和 1 款 IPS LCD 面板型号。 其中 6 款 OLED 显示器均获得 VESA DisplayHDR True Black 600 认证 ；3 款定位更高的 AORUS ‎FO 产品和 GIGABYTE ‎MO27Q54GP...",
-      "matched_keywords": [
-        "电竞"
-      ],
-      "info_brief": "技嘉发布 7 款 CES 2027 电竞显示器新品：6 款 OLED + 1 款 IPS LCD。",
-      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
-      "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
-    },
-    {
-      "title": "Wooting 公布全配列磁轴键盘 100HE，预计 2027 年第 3 季度推出",
-      "url": "https://www.ithome.com/1/049/588.htm",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "publish_date": "2026-12-30",
-      "category": "媒体新闻",
-      "category_id": "gaming-peripherals",
-      "summary": "IT之家 12 月 30 日消息，磁轴键盘品牌 Wooting（无停）昨日宣布 ，计划在 2027 年第 3 季度推出新一代全配列产品 100HE 。 IT之家注意到，由于触发原理上的天生电竞属性， 磁轴键盘通常采用更紧凑的小配列设计 ，采用全配列的磁轴产品相对少见。但如果一款磁轴键盘具备编辑键和数字键，那就能兼顾游戏与工作负载，实现一把键盘通用，无需双键盘切换。 Wooting 此前就推出...",
-      "matched_keywords": [
-        "电竞"
-      ],
-      "info_brief": "Wooting 公布全配列磁轴键盘 100HE，预计 2027 年第 3 季度推出。",
-      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
-      "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
-    },
-    {
-      "title": "这套挂在墙上的音响，装下了半个世纪的听歌史",
-      "url": "https://www.ifanr.com/1702585?utm_source=rss&utm_medium=rss&utm_campaign",
-      "source": "爱范儿",
-      "sources": [
-        "爱范儿"
-      ],
-      "publish_date": "2026-12-26",
-      "category": "媒体新闻",
-      "category_id": "speaker",
-      "summary": "复古，也可以很潮 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "matched_keywords": [
-        "音响"
-      ],
-      "info_brief": "这套挂在墙上的音响，装下了半个世纪的听歌史。",
+      "info_brief": "“7 天”到底怎么算？女子花 1.6 万买苹果 iPhone Duo 遇退货扯皮。",
       "opportunity_insight": "关注该品牌在该品类的后续动态，评估其对价格带与流量节奏的边际影响。",
       "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
     },
     {
-      "title": "影石 Insta360 GO Ultra 口袋相机新增 Hello Kitty 白色光变联名版，1 月 5 日发售",
-      "url": "https://www.ithome.com/1/049/452.htm",
+      "title": "华为 nova 17 系列参数曝光：麒麟 9010S/9015S，提供 6.39 英寸阔屏版",
+      "url": "https://www.ithome.com/1/050/098.htm",
       "source": "IT之家",
       "sources": [
         "IT之家"
       ],
-      "publish_date": "2026-12-29",
+      "publish_date": "2026-12-31",
+      "category": "媒体新闻",
+      "category_id": "ai-phone",
+      "summary": "IT之家 12 月 31 日消息，华为 nova 17 系列手机于 12 月 29 日开启新品预订，博主 @数码闲聊站 现已曝光标准版和阔直板机型的部分规格。 nova 17 标准版 6.68 英寸 1.5K LTPS 直屏，搭载麒麟 9010S 芯片，前置 50Mp 镜头，后置 200Mp 大底主摄 +50Mp 3.3X 潜望长焦，配备红枫多光谱镜头，内置 7200mAh 电池 +100W...",
+      "matched_keywords": [
+        "手机"
+      ],
+      "info_brief": "华为 nova 17 系列参数曝光：麒麟 9010S/9015S，提供 6.39 英寸阔屏版。",
+      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
+      "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
+    },
+    {
+      "title": "每天开合 100 次能用 39 年：苹果首款折叠 iPhone Duo 扛住 142.5 万次开合，拉线再次崩断",
+      "url": "https://www.ithome.com/1/050/096.htm",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "publish_date": "2026-12-31",
+      "category": "媒体新闻",
+      "category_id": "ai-phone",
+      "summary": "IT之家 12 月 31 日消息，CNET 实验室主管马修 · 默里（Matthew Murray）昨日（12 月 30 日）在 X 平台发布推文，称针对苹果首款折叠手机 iPhone Duo 的耐用性测试中， 该手机已开合超过 142.5 万次，用于拉开手机的开合线再次断裂。 若按每天开合 100 次来算，要攒够同样的折叠次数，需要连续使用 39 年多。不过，这只是理想状态下的推算，并未计...",
+      "matched_keywords": [
+        "手机"
+      ],
+      "info_brief": "每天开合 100 次能用 39 年：苹果首款折叠 iPhone Duo 扛住 142.5 万次开合，拉线再次崩断。",
+      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
+      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
+    },
+    {
+      "title": "649 元：努比亚智能手表 WATCH GT Pro 今日开售，30 天长续航",
+      "url": "https://www.ithome.com/1/050/093.htm",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "publish_date": "2026-12-31",
+      "category": "媒体新闻",
+      "category_id": "smart-watch",
+      "summary": "IT之家 12 月 31 日消息，努比亚 WATCH GT Pro 智能手表今日 10:00 开售，活动到手价 649 元。 IT之家从商品页面获悉，该产品采用 圆形表盘 ，表圈为金属材质，侧边设有碳纤维纹理饰板与带红色饰圈的功能旋钮。新品搭载 1.43 英寸 AMOLED 大屏，分辨率 466*466，PPI 达到 326，视觉占比 87%。 新品搭载 450mAh 电池， 最长使用续航天...",
+      "matched_keywords": [
+        "智能手表",
+        "手表"
+      ],
+      "info_brief": "649 元：努比亚智能手表 WATCH GT Pro 今日开售，30 天长续航。",
+      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
+      "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
+    },
+    {
+      "title": "苹果 iPhone Air 2 机模曝光：补上第二颗摄像头，黑白双色抢先看",
+      "url": "https://www.ithome.com/1/050/085.htm",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "publish_date": "2026-12-31",
+      "category": "媒体新闻",
+      "category_id": "surveillance",
+      "summary": "IT之家 12 月 31 日消息，数码博主 @i冰宇宙 昨日（12 月 30 日）发布微博， 分享了一组照片，展示了苹果 iPhone Air 2 的机模，共有黑色、白色两种颜色。 从曝光的机模来看，相比较初代 iPhone Air，第二代最明显的变化在于机身背部新增了第二颗摄像头，预估是一颗超广角镜头。IT之家附上相关图片如下： 延伸阅读 iPhone Air 初代于 2025 年 9 月...",
+      "matched_keywords": [
+        "摄像头"
+      ],
+      "info_brief": "苹果 iPhone Air 2 机模曝光：补上第二颗摄像头，黑白双色抢先看。",
+      "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
+      "procurement_insight": "持续关注该品牌动态，评估其对相关价格带与流量节奏的边际影响。"
+    },
+    {
+      "title": "联想来酷推出 14 合 1 雷电 5 桌面扩展坞：支持 140W 上行输出，1699 元",
+      "url": "https://www.ithome.com/1/050/212.htm",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "publish_date": "2026-12-31",
       "category": "媒体新闻",
       "category_id": "magnetic-accessories",
-      "summary": "IT之家 12 月 30 日消息，影石昨天宣布，Insta360 GO Ultra 口袋相机将推出 Hello Kitty 白色光变版，1 月 5 日 20:00 发售。 京东 影石 GO Ultra × Hello Kitty 限定版 未公布 立即预约 目前这款新品已经在电商平台开启新品预约，现阶段预约可享 GO Ultra 迷你磁吸补光灯、128GB 内存卡等赠品。 截至目前，影石暂未公...",
+      "summary": "IT之家 12 月 31 日消息，联想 (Lenovo) 来酷 (Lecoo) 本月早些时候推出了 14 合 1 雷电五桌面扩展坞， 售价 1,699 元 ，附赠 245W 充电器。 这一型号基于英特尔芯片，三维 111×111×56 (mm)，拥有铝合金机身，配备防滑脚垫， 采用 180W DC 供电 ，提供超低功耗模式开关。 其雷电 5 上行接口支持 140W USB PD 输出 ，下行...",
       "matched_keywords": [
-        "磁吸"
+        "充电器"
       ],
-      "info_brief": "影石 Insta360 GO Ultra 口袋相机新增 Hello Kitty 白色光变联名版，1 月 5 日发售。",
+      "info_brief": "联想来酷推出 14 合 1 雷电 5 桌面扩展坞：支持 140W 上行输出，1699 元。",
       "opportunity_insight": "新品周期开启，首发流量红利可期，建议跟进品牌首发节奏与种草矩阵布局。",
       "procurement_insight": "该品牌新品上市，建议跟进首发坑位与达人种草节奏，抢占新品红利期。"
     }
